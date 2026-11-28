@@ -1,6 +1,6 @@
-# 香港蟲害管理新聞每日摘要（2026-11-28）
+# 香港蟲害管理新聞每日摘要（2026-11-29）
 
-過去24小時共 19 個事件；高關注 9 個。
+過去24小時共 10 個事件；高關注 6 個。
 
 ## 【高】過去一周本港新增兩宗登革熱及一宗基孔肯雅熱個案 均屬外地傳入
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -30,26 +30,12 @@
 - 狀態：已發布
 - 來源：[中央社 CNA](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXLXViZFdMdGpRR05wb3FYQmxIR0wtdjBlYUdTRmwtZGpDdGJYSms1X0wzUjBhT25EWnBJQlBJRFVKbXRMTU9fYmxDLTl1Vy1oOVIzR3NoOTFGUjJOTDZF?oc=5)
 
-## 【高】51歲漢北上返港證染基孔 另2人染登革熱曾訪內地及泰國
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：51歲漢北上返港證染基孔 另2人染登革熱曾訪內地及泰國
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRVcxUy1ZeU5jSjhSczNpaXdxVFFIcXd5bkVRRzZrcjBFdUFxanBzeU0tY3gzbUQ4MFBTamFRMzhYZEk1bGlRWWlYd3ZFd0R2NEhsTTNScHE5QmFSdExXZGpuVUJLdzB4Y3RJdjgzeE03Z0RPc0pKalgtR2tnZkNxVW1wLWpkREdLaUFR?oc=5)
-
 ## 【高】增2宗登革熱及1宗基孔肯雅熱 均為輸入個案
 - 類別：蚊患及病媒疾病；地區：未註明
 - 摘要：增2宗登革熱及1宗基孔肯雅熱 均為輸入個案
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[商業電台](https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xemVsUmJlb3RJcDBjV3F1YTFOTTdHS0tiOW5rNllQdml3SnZIQXlQU0d3ZWFiU0hySW9RZWhaMkpuSnctVWhCS2ROU3VnNG9zeUU3UUswNEPSAVhBVV95cUxPMXplbFJiZW90SXAwY1dxdWExTk03R0tLYjluazZZUHZpd0p2SEF5UFNHd2VhYlNIcklvUWVoWjJKbkp3LVVoQktkTlN1ZzRvc3lFN1FLMDRD?oc=5)
-
-## 【高】高雄登革熱群聚擴大！再增3病例 曾逛小北百貨、高師大蘭苑民眾需注意
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：高雄登革熱群聚擴大！再增3病例 曾逛小北百貨、高師大蘭苑民眾需注意
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Ea3FQZ2s1anh4bzJBRVRjalFKUkZzWHItYXIyU09UMVQwYVlCdFJiZ0UxVldfamNjMkk0QTU1Wjl1ZnZ2dkpkVGJhNjhOYVlj0gFWQVVfeXFMTmpEcy1rY290ZHlteThLRFlKbUF4b19hUDk2NmdBYnEycjFBODJlZkNNMmRPYVN2bHR2aHFQSGJKT2dHYnBxSWs5ZDBZY2NYeFhKSktSckE?oc=5)
 
 ## 【高】香港仔商場現鼠蹤｜食環：發消除蟲鼠通知 已向涉事處所提檢控
 - 類別：鼠患、政府政策及執法；地區：未註明
@@ -58,33 +44,12 @@
 - 狀態：已發布
 - 來源：[香港01](https://news.google.com/rss/articles/CBMimgNBVV95cUxNdW1QQTBtc3pQWTlKT19KMU1BNUZJTEtvQV8xSHZuYy1waXptRHUxVk1CYlYwUFhNU3g0Y3prTGtzQU9sUkR6Y0Q5VmVPUXY1NHlPSGFZZjY1eS0xSVB0RUdyOWxRSTF0dTNLcmlYdFcyZEI0YmRXczZnbVpaYlE5YVZ4MGdCVERSaVUwUnhNQlFKd0c0MGxqLTF4czYzb1pfV3I5cGNDd1dkMlNBM1NRZWt6Um9vQWtHU0k3UXNQaDkzanNXMVluUzRKQkJsXy1OR1Z0MHZnMl9RUk01UVpndzhUZG0zQWw3OV81Nk9Oa0E5OUJlWWpDUHpaUjZWSUtKbEN5MVpvYm9kdWw5Z01pLTM2Y0hxd21XbkV0X2oxMHBSTnZmVUVDaFdNcVNieWNrOG9iaERKVVJEQXFBSnRRb2xlX3I4dmFLQXpPcUhybTNGNTVhZ0dETExNa21BZVFqekxkQnJsZEtBLS1id19HREYtZ1B2TzRHdDNKeTZ2MlJIdDZUY1lXTjUtdm9hS05tSTg5TmZQX0diQQ?oc=5)
 
-## 【高】高師大餐廳員工確診登革熱 業者未停業遭罰6萬元
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：高師大餐廳員工確診登革熱 業者未停業遭罰6萬元
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[公視新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE53UF9FVVMyNl8xeUs0ZkJGb3VkSjQyVEJPZ2stOTZiUlV2MlJCaE0tOVdrWVdRXzBlR0tNYTVSZ09OR3Q4dC1VT0xQYXR4bXM?oc=5)
-
-## 【中】廟宇木樑、匾額暗藏白蟻危機 高雄除蟲業者分享寺廟防治重點
-- 類別：白蟻及木材害蟲；地區：未註明
-- 摘要：廟宇木樑、匾額暗藏白蟻危機 高雄除蟲業者分享寺廟防治重點
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[yayanews.com.tw](https://news.google.com/rss/articles/CBMiREFVX3lxTFBhZkxGTl9PcU5PSHU2YWtkVTFUTFhpLXJMaXZOeWRJeW94QVJWbllWRklLa00yTHFPcnZFdmJFNUMzSVlN?oc=5)
-
 ## 【低】網上熱話｜女子街頭坑渠蓋放火龍果 掀餵老鼠疑雲(有片)
 - 類別：鼠患；地區：未註明
 - 摘要：網上熱話｜女子街頭坑渠蓋放火龍果 掀餵老鼠疑雲(有片)（共 2 個來源報道）
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[Yahoo](https://news.google.com/rss/articles/CBMi6wJBVV95cUxNU1V0Z3dLSXgzaE5jMk5vLUtYd2FGTGwxSXhkM2Zldi1kNDc4QXFoVFJGUWhwVWNBWDF0QUlZLWF6bzdXMGlTeDQ2QmprdUVFU1lhQ08yTXBUWTBTejAwYkh3bGRQNU9SRnE4SGNRRzQzdjR3RWZ5TEhqeDE5UExQWGV2RXN0UjU2TmpOUjhROEl2a3dMRGJmdENfVG5EdkxHdXFEaWN4QlZvZG43elcwMEY4QnRnMzdieUs2MlFqN3ZtQ1V5LUpveFVjT3pWMVJzZzMzVTVmRE5KX3Y5dWZabmxXTjZEczJTc1lESllKRXlQdkFCTjJuLW1iQTVQSXQyNGUwNUhSS1NLTGtMc1NxSm8yMUJGMG03eVloem1fdi03ZHB1eGo3X2QyZ2FzamxZdkdwZWwzN1J2S3ktc2NWd1FCakptNGVsYzREZEc5cUFLZThTbzg3ejloaG40RkpJc3FKdmR5bGFVTTA?oc=5)；[am730](https://news.google.com/rss/articles/CBMi-wJBVV95cUxNNFlWNGpHZnNBZGgxRXE5Z05Kd1BoeG9Gemx4OG83SWNYZmdxeXQ1YnVVNkdldjItbHBoNldzUHEyMUx4UklhbnFhUnQwemRRSHZzNzIwODRXdTJtR1FiUVF4UzJLUGtqZXFMYXMxU0g5cUVHaHI2dkU0SDdEYjlBRDlBN2E5YXpHMWlZeWwyeWNJdDliZEV1Z3dURUFCMmVNYmRjQWNoUmpxTmFOSkpKVUpaZl9jQU9pYlNyRVV5UDJPOGRjb1VBRjZ6THZ5aHpzY3dVZkVVMFgxdkhCY2trWHRxazEzeTFYX21XeFpFTnp1TWd4VGY3cDdzRTdYRHNqTUpHaDF1Vl9FU2lHMDBUWnVZMUxhMjNsNk5OSkU3dzdUT3pxNDM5UTF2LXFVVDc0S016MEZEM20xMUZoSFNHQmkwbENlUlU0VVpBRVE5cmpjQTc0UDNGbGltTXZ0SDIyeHZOZGcybHVKNFIyWG5fVGJzVWxveGNTM1Rj?oc=5)
-
-## 【低】白蟻食禮金｜重慶父紙箱儲20萬遭蛀爛 銀行花5小時救回近3/4
-- 類別：白蟻及木材害蟲；地區：未註明
-- 摘要：白蟻食禮金｜重慶父紙箱儲20萬遭蛀爛 銀行花5小時救回近3/4（共 2 個來源報道）
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[星島頭條](https://news.google.com/rss/articles/CBMi-wJBVV95cUxPRFI0b0dRZDJ3bk9QTE9hNDQwMWphNFV0NjlVdno0N18zcHcxYUZnRXNVcTctQjRXWmE0NnlQZlBCeFZyOFNsRGNpbHZOYWJ0R3dqRHVhNm1CUVh0YjhRWFdfSjdOcGJoWDIzS3IySzEyOFJnc184OGhocE5FaGpQX25KU1lGQnhWamJ0TlRyNXFUNWI0UkJMbXQ2STh2cGZjTEhsVUQ3VHlCLUNTWnNVUVgxUFBLRUZhOF9BLUNWdFc1WFoya3hIOHRwbFVyZlRBRUVoQW12Q2w4MEY1MFBmaVduaGhVOUpqWlVsQkR3X0ZiM1FsV09FU3RLZGJRVGdJdmo3enRhZXNUTVpoOTFqQjkwd2R1NDB2T3JJbC1yR1UxUHJKTldUZ2gzOGdLMW92QVp2elp2a0doREhiOVFyUm1ONXJXVjJtYzJkSTJHYzFISVdTOXp6d0ZLUXZ1RzJOZXA1Z3Y4el9jS1A4aThXZkwycVF2Tld2UXlN?oc=5)；[堅料網](https://news.google.com/rss/articles/CBMi3wNBVV95cUxPaWZGeWdOVkNPTUlHQ0JMTENDNFZxam5XNUd1TDB3WmEtOFFNWTBNSWhodVltV0hGd0V4U0wxanFpQkM4ckhiaWx5MFFqRmNtczMtQmNreUY5UHAyRlMzc0NWd1JPOVpyYms2UVhHZVhPU2luNXNiN201eHlvelMxSVgwS1R5UHhkbHQ5RVMxLVcwX01lQXlrMmlkZUV0T2x3UG9qMzVpODk4dHRIRFI2bjBMRnlYdmVQZkIzZ3lQeDdVMGQtVmZVN1RLNHgyeXJrb2E2UVhaSll3cURicy05SDRjZklzVjJleFk2OUxOeXlSRTZPdFVjX3NfMVpvVWlSR2tMYmhLM1M4Z243aDMzOTNiSktVVExMSTc1RTMtOHd4a0dodWVfeENrYU9sQ1hpMnc2UGhpdlZSRmxiMzl0dW5jSFF4QjViRi1XNGZxR3BHMXZyUmNIc0R2QThmUWNhOWw3ZWpNYkk3bTJ6VnRab3NwOGlteU9Hc01QZE5rUmVVU1lfajFZZUJTYjdnanZrLW1EYXBNaUdkd0E5T2hxdlRldm4xR3pzX3ZCQmdUZlNmT0N6MHNoVWdJYkk0ejJXM0pfYmxZTW5LMmZOMXptVHpwU2FQQWUyWXd2dkh3TQ?oc=5)
 
 ## 【低】《善男信女》片中的蟑螂是水溝抓的！ 導演爆笑揭幕後：不敢寫沒動物受傷
 - 類別：蟑螂及室內害蟲；地區：未註明
@@ -99,34 +64,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[東方日報](https://news.google.com/rss/articles/CBMixAJBVV95cUxQc3BiOWdudTNNZkVKUUhtQUFxZXZhbjJ6Yk44MEhQdDdCU1VLQUZHZDdYRlRVbU9JaWZDbkt0dVJnTmlUZE04V0RuejZhbmVWdU81WEZkZWxUZXNPeWZNdEZyWFVOVklHQXpiN3JPSWhabTFfQkNxcFNMU1UyUDVWeXgya2RpRHdnV3REV2o5aEZZTHdYUm5oV3R0VklqV014SlZtMmQ0Uk5fbmx0MGx3ZEhfSkZqUjRsSVFvSU9lZXAzcmU0czQ0SjVVbkdNRm5rWFRlNnhCWkNkbC1DMmpnMmdWY2xiaEw2NzRHWW9jMGp6SUIxdjFFQXI4TVg1R3RCZk1xc2JhVlZ3U3VTUXlSRHhMOVhEeHFxRGkwdkN2SF9ybWlJUGJZS21TNHYxdVhEazBHOEdnM05oQTVDeHNVVGpiTVA?oc=5)
-
-## 【低】男子替兒存結婚積蓄 紙幣慘遭白蟻蛀蝕
-- 類別：白蟻及木材害蟲；地區：未註明
-- 摘要：男子替兒存結婚積蓄 紙幣慘遭白蟻蛀蝕
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNE5oNVYzVnI5QW9Xb3I3OEpUalNWaUh1WUdWdkRWZnF6UHcydy1TcENHTTNCY2VFLTZscUtzbGtKTHRtMS1LcjFkWXRiOHFEaDI2empIWmpHbDBOVkk1MzlXS0lmeW51Nnc2SU92MzJ0UDd6Z1VFZ3BOT0hXNlREYVBWX09MYlp4TWxJ?oc=5)
-
-## 【低】Hong Kong Reports New Dengue and Chikungunya Cases; Public Urged to Prevent Mosquito Bites and Breeding
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：Hong Kong Reports New Dengue and Chikungunya Cases; Public Urged to Prevent Mosquito Bites and Breeding
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[巴士的報](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb2doYWdlM2xIREpJbmV0N2o1QUF0Zks1ZTZVcDdpT2NrWG1WcnlSM1FWYVFJdGZWLUVmTjk1R3F5YUJBb3hBOVU0VEU0Q1Aya0VGZ3MtQ3RrV1lERHU2cnI3aUI4cU04WVU2aXk0RFU3MENGOUNGMmFBUWZUUVAyRzc5SHBZbzRkQlBWQWVCNGI5RmZEbV8zQnUtZUV0clNWdmk3VnNqb3hfaHluaFRIeU9QbnRLcHR4cFFWYnhFMjkzX1lyM0ZxV3BpVlBlRHFUSXlCNU9ZVFQ4THl6SkFGZXN3UkJkVmY2Wmc?oc=5)
-
-## 【低】老鼠鑽褲強裝鎮定 「敬業老師」帳號突轉私密被疑擺拍
-- 類別：鼠患；地區：未註明
-- 摘要：老鼠鑽褲強裝鎮定 「敬業老師」帳號突轉私密被疑擺拍
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[星島頭條](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNLXI4c2lzMFRHSVhEMkVacWtoRTZ0UDFCcmNGa1lwOHVNSHdBVDVzeGtvU1A5U2ZGNzl6QS1WRmpMY1gyOHA3cWhMZlFjZWp4VzBkTkVlT0FOeXlVSnFkekZWWWZjZUFWUmFrT19XcFVWd1FGWXFvWlRJYVJlMzhlTWtFcV9MaEE0bUs5eTBDamhLLUxrTzV1LVJLVDZNTXd6NVpKSHpYOTQ1MzFOYjdPWUhBc1ZkZHNOQWxPd0hJY1FxNFRsY0pnQ090Umx2bi1ETjZrSUhQdWZMb2NMd0ZoMUhqRUFqNk8tejBFR2c0UEpGN09DVjg0Tk5jZERuMUd4ZUFKTGlpb3Z1bXNIdUJqRlRYXzMtX2phVWhTZC15NDhmWFBmNy1fV21nYmVmM1dOS0JJQTNWa2FVTVFVcVhqd2hlaWg3OFZEZ3NlQk1Lb05VTGNhLWh4SDJIVDVpR0psNGt6UHItY2g?oc=5)
-
-## 【低】高雄海青工商營養午餐有蟑螂 本月7度發現異物、校方將調查
-- 類別：蟑螂及室內害蟲；地區：未註明
-- 摘要：高雄海青工商營養午餐有蟑螂 本月7度發現異物、校方將調查
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[公視新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vVk9SZDZaYzBWRWk2aFhPNnVjYXdyZFFsWWwwVnA0aVBHc0FBLXY1Tk9xNEk2dUt2SGpYNENrU1BLdFhqUUZwYVZPRmRVX0U?oc=5)
 
 ## 【低】報章要聞｜星島：食環署雷霆行動滅鼠／大公：國醫大師推動中西醫協作治腫瘤
 - 類別：鼠患、政府政策及執法；地區：未註明
