@@ -1,13 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-11-29）
 
-過去24小時共 10 個事件；高關注 1 個。
-
-## 【高】高雄本土登革熱+3 再發3千簡訊 | 中華日報
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：高雄本土登革熱+3 再發3千簡訊 | 中華日報（共 2 個來源報道）
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LbjM5bnRYQkw2MTlVZm1tdjQ4b2pXZjNnTEc4RlhpMWtlM3VFeWpGb2xwaFFXZEFGeWd6RUs0R2ZBdDVnZFdaUHUyRDJ6SHNoTDV6bWVn?oc=5)；[三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5XLS02YXZDS2RlZ1hnNzRSWTQzN1drQ3E0d0JmcldrWUQ0eEtzSVdPQ0FhWDhDSFZ1ZmJzSC1ZdG5tNC14a0puaw?oc=5)
+過去24小時共 7 個事件；高關注 0 個。
 
 ## 【低】理大3處有鼠蹤包括餐廳內 老鼠橫行陪食 目擊者呻：反胃｜有片
 - 類別：鼠患；地區：未註明
@@ -57,17 +50,3 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[香港01](https://news.google.com/rss/articles/CBMijwNBVV95cUxPcFB2d3d0ZkdFQmdtbGxycDFjRzRHd3VveGtkQmdIazVGSUV2YjFDMGdwX05yOWJxTGpWQjE3cTVBREU5amRzOWNfQlJGSnZoMDVxaElLZ0JUaUFVWUg4VG5tb29GZ3lKX003NU0tcjQzakdtSnRPYzZPa21PRFRQV0FaUEdTa2UtV0NSLUhFTjMxQkhTN0NkaElsaXN1Tk5NNmx4YlZySG5Vb2ptZUFPNTdycU9SY00tVGc1c255VXlDSHQ4d2NRMUJPZ0ZCYnpjQlh1d1d1bG1veXVhaEFPazlyU05LSGY3djFycVkxeWpRdW9Eam1QSENDLUo1UjFfWDNJWTR3RmFpcFBjMnFQZkJVZWNNZGJRa2NYeWdTTWlPbHJoN25ZdVFPbDlWTzVULWhOZzZueDNnbGNnWFAzUU9fajhqeFVObWo3aEpTYnA3MHhoQTE4TnFQRHgtOW82bTAySFMyOXlacV9yNlVDaWR4N2ozZjhjV05ZNDRlLTk2N3ExMHFqLVhUQlR1UHM?oc=5)
-
-## 【低】《善男信女》片中的蟑螂是水溝抓的！ 導演爆笑揭幕後：不敢寫沒動物受傷
-- 類別：蟑螂及室內害蟲；地區：未註明
-- 摘要：《善男信女》片中的蟑螂是水溝抓的！ 導演爆笑揭幕後：不敢寫沒動物受傷
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[ETtoday星光雲| ETtoday新聞雲](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBnMFpKS0c4N3hUNjRJRlJIandhVXJuaGswSVQ4ZWh4WjRFWENqSHhsN1JWY0NSNm44QnE3WG5naEZHOHdvekE0NWc1SnJSQdIBTEFVX3lxTFA0VERlTkRxWmxxRzB6TXNWLWl4eDZPcWpndldwSV9PdzRtaFZCbzRzVUVZU1VZSVpxM01tRkMyaGszUVVJdjd6NFlkUm0?oc=5)
-
-## 【低】父為子儲逾23萬現金 遭白蟻蛀蝕
-- 類別：白蟻及木材害蟲；地區：未註明
-- 摘要：父為子儲逾23萬現金 遭白蟻蛀蝕
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[東方日報](https://news.google.com/rss/articles/CBMixAJBVV95cUxQc3BiOWdudTNNZkVKUUhtQUFxZXZhbjJ6Yk44MEhQdDdCU1VLQUZHZDdYRlRVbU9JaWZDbkt0dVJnTmlUZE04V0RuejZhbmVWdU81WEZkZWxUZXNPeWZNdEZyWFVOVklHQXpiN3JPSWhabTFfQkNxcFNMU1UyUDVWeXgya2RpRHdnV3REV2o5aEZZTHdYUm5oV3R0VklqV014SlZtMmQ0Uk5fbmx0MGx3ZEhfSkZqUjRsSVFvSU9lZXAzcmU0czQ0SjVVbkdNRm5rWFRlNnhCWkNkbC1DMmpnMmdWY2xiaEw2NzRHWW9jMGp6SUIxdjFFQXI4TVg1R3RCZk1xc2JhVlZ3U3VTUXlSRHhMOVhEeHFxRGkwdkN2SF9ybWlJUGJZS21TNHYxdVhEazBHOEdnM05oQTVDeHNVVGpiTVA?oc=5)
