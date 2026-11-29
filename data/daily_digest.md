@@ -1,6 +1,20 @@
-# 香港蟲害管理新聞每日摘要（2026-11-29）
+# 香港蟲害管理新聞每日摘要（2026-11-30）
 
-過去24小時共 7 個事件；高關注 0 個。
+過去24小時共 9 個事件；高關注 1 個。
+
+## 【高】高雄鼓山登革熱群聚＋1累計11例 警戒範圍社區擴大採檢無症狀感染
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：高雄鼓山登革熱群聚＋1累計11例 警戒範圍社區擴大採檢無症狀感染
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[很角色時報](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMZXVhdXRKZC1aVVF5a1FVeFpjbmp0ZXV5OWplQjdVYkU3cHR6MEdENlRSUFVVb09RZjdQb3diSGlQekJOTHJndjZ5SzB2LWw1?oc=5)
+
+## 【中】正論：老鼠為患已失控清潔香港淪笑柄｜評論｜港澳｜on.cc東網
+- 類別：鼠患；地區：未註明
+- 摘要：正論：老鼠為患已失控清潔香港淪笑柄｜評論｜港澳｜on.cc東網（共 2 個來源報道）
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMikwFBVV95cUxQNWsweTk2dl9vUzVSS2xzNTBwd1BSYXMyTzMzck5MRTRHRnc1VzgyX3lzQ2tVWkNMME1wQjFKZ0d6MWYzcEdjMWxjSW1Gek9oZUNPdDYyT0VEUDFzQ1F5a2dNRHZ2Q1lnMDBTRklDSGo4c3FVSk9pMGdQcnNuMk00U2YwejVyOG94RzZjLWZMMGRQWDQ?oc=5)；[東方日報](https://news.google.com/rss/articles/CBMizgJBVV95cUxPWGRDM1NOb1BpWFJoOWtTc19HZ1hBNG0xTUtfa1pxUzhITlhteGpaelNLd0tCalJ0aUdLX1RnenlTaENvZHdjWlZOalpGcDlCYTVXSFpyWjJiYmRzVlpYOG5xcld3anBjSVlaVWw2SE4zcm40MTAtelZqMnVFU1cxYzdUeUNETkdyQTZqcElLS19ZYWJZYVNJRXpuWkM0V2tQYnp6RWNNbDllUlhPVFZJUDJxdXJhQnEzckZicnZ2ZDBaMWV0elIyWktkWWpSRjhkMXcySHRITWtISFA5S1NDcEh5WmdPWS1YYXpLdFhFV1JUbUpUdUFkdnpTcFR3UDNGZkpKZUQ5cVNveXdKUFY1WXBIaFpJME9vaUxoSVFfMG40TFlBNHplOGZBSXM1emNvQm9odFNJaFJ1T0JNVXI0Z0RscjRMb1ZqM1FTRUt3?oc=5)
 
 ## 【低】理大3處有鼠蹤包括餐廳內 老鼠橫行陪食 目擊者呻：反胃｜有片
 - 類別：鼠患；地區：未註明

@@ -1,7 +1,60 @@
 {
-  "generated": "2026-11-29T11:39:50.042812+00:00",
-  "count": 139,
+  "generated": "2026-11-29T22:45:02.297787+00:00",
+  "count": 141,
   "items": [
+    {
+      "id": "f3a7afc3bf2c",
+      "title": "正論：老鼠為患已失控清潔香港淪笑柄｜評論｜港澳｜on.cc東網",
+      "summary": "正論：老鼠為患已失控清潔香港淪笑柄｜評論｜港澳｜on.cc東網（共 2 個來源報道）",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "中",
+      "priority_reason": "清潔",
+      "districts": [],
+      "first_seen": "2026-11-29T19:08:43+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "正論：老鼠為患已失控清潔香港淪笑柄｜評論｜港澳｜on.cc東網",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNWsweTk2dl9vUzVSS2xzNTBwd1BSYXMyTzMzck5MRTRHRnc1VzgyX3lzQ2tVWkNMME1wQjFKZ0d6MWYzcEdjMWxjSW1Gek9oZUNPdDYyT0VEUDFzQ1F5a2dNRHZ2Q1lnMDBTRklDSGo4c3FVSk9pMGdQcnNuMk00U2YwejVyOG94RzZjLWZMMGRQWDQ?oc=5",
+          "media": "on.cc東網",
+          "published": "2026-11-29T19:08:43+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "老鼠為患已失控 清潔香港淪笑柄",
+          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPWGRDM1NOb1BpWFJoOWtTc19HZ1hBNG0xTUtfa1pxUzhITlhteGpaelNLd0tCalJ0aUdLX1RnenlTaENvZHdjWlZOalpGcDlCYTVXSFpyWjJiYmRzVlpYOG5xcld3anBjSVlaVWw2SE4zcm40MTAtelZqMnVFU1cxYzdUeUNETkdyQTZqcElLS19ZYWJZYVNJRXpuWkM0V2tQYnp6RWNNbDllUlhPVFZJUDJxdXJhQnEzckZicnZ2ZDBaMWV0elIyWktkWWpSRjhkMXcySHRITWtISFA5S1NDcEh5WmdPWS1YYXpLdFhFV1JUbUpUdUFkdnpTcFR3UDNGZkpKZUQ5cVNveXdKUFY1WXBIaFpJME9vaUxoSVFfMG40TFlBNHplOGZBSXM1emNvQm9odFNJaFJ1T0JNVXI0Z0RscjRMb1ZqM1FTRUt3?oc=5",
+          "media": "東方日報",
+          "published": "2026-11-29T19:40:11+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "5a323a7ce0b8",
+      "title": "高雄鼓山登革熱群聚＋1累計11例 警戒範圍社區擴大採檢無症狀感染",
+      "summary": "高雄鼓山登革熱群聚＋1累計11例 警戒範圍社區擴大採檢無症狀感染",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱",
+      "districts": [],
+      "first_seen": "2026-11-29T12:45:35+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "高雄鼓山登革熱群聚＋1累計11例 警戒範圍社區擴大採檢無症狀感染",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMZXVhdXRKZC1aVVF5a1FVeFpjbmp0ZXV5OWplQjdVYkU3cHR6MEdENlRSUFVVb09RZjdQb3diSGlQekJOTHJndjZ5SzB2LWw1?oc=5",
+          "media": "很角色時報",
+          "published": "2026-11-29T12:45:35+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "ce51fe4667fc",
       "title": "理大校園多處發現老鼠 飯堂枱底現蹤跡 食客感不安",
