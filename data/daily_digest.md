@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-11-30）
 
-過去24小時共 4 個事件；高關注 1 個。
+過去24小時共 5 個事件；高關注 1 個。
 
 ## 【高】高雄鼓山登革熱群聚＋1累計11例 警戒範圍社區擴大採檢無症狀感染
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -15,6 +15,13 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[on.cc東網](https://news.google.com/rss/articles/CBMikwFBVV95cUxQNWsweTk2dl9vUzVSS2xzNTBwd1BSYXMyTzMzck5MRTRHRnc1VzgyX3lzQ2tVWkNMME1wQjFKZ0d6MWYzcEdjMWxjSW1Gek9oZUNPdDYyT0VEUDFzQ1F5a2dNRHZ2Q1lnMDBTRklDSGo4c3FVSk9pMGdQcnNuMk00U2YwejVyOG94RzZjLWZMMGRQWDQ?oc=5)；[東方日報](https://news.google.com/rss/articles/CBMizgJBVV95cUxPWGRDM1NOb1BpWFJoOWtTc19HZ1hBNG0xTUtfa1pxUzhITlhteGpaelNLd0tCalJ0aUdLX1RnenlTaENvZHdjWlZOalpGcDlCYTVXSFpyWjJiYmRzVlpYOG5xcld3anBjSVlaVWw2SE4zcm40MTAtelZqMnVFU1cxYzdUeUNETkdyQTZqcElLS19ZYWJZYVNJRXpuWkM0V2tQYnp6RWNNbDllUlhPVFZJUDJxdXJhQnEzckZicnZ2ZDBaMWV0elIyWktkWWpSRjhkMXcySHRITWtISFA5S1NDcEh5WmdPWS1YYXpLdFhFV1JUbUpUdUFkdnpTcFR3UDNGZkpKZUQ5cVNveXdKUFY1WXBIaFpJME9vaUxoSVFfMG40TFlBNHplOGZBSXM1emNvQm9odFNJaFJ1T0JNVXI0Z0RscjRMb1ZqM1FTRUt3?oc=5)
+
+## 【中】食安中心公布十月份食物安全報告
+- 類別：技術及藥劑、政府政策及執法；地區：未註明
+- 摘要：食物環境衞生署食物安全中心（中心）今日（十一月三十日）公布上月食物安全報告，結果顯示在約六千三百個檢測的食物樣本中（包括網購食品），除較早前公布的十三個樣本外，其餘樣本全部通過檢測，整體合格率為百分之九十九點八。 中…
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202611/30/P2026112700513.htm)
 
 ## 【低】東張西望跟進｜科大飯堂「第三寶」現身繼老鼠螺絲後餐廳現死曱甴蹤影- 東張+
 - 類別：鼠患、蟑螂及室內害蟲；地區：未註明
