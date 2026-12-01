@@ -1,6 +1,41 @@
-# 香港蟲害管理新聞每日摘要（2026-12-01）
+# 香港蟲害管理新聞每日摘要（2026-12-02）
 
-過去24小時共 8 個事件；高關注 0 個。
+過去24小時共 13 個事件；高關注 3 個。
+
+## 【高】2男女確診登革熱列輸入病例 多處須滅蚊
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：2男女確診登革熱列輸入病例 多處須滅蚊
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[TDM](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcnVDaUt5VGZzbk9ZZTFscVdiYmprem1yYVFKOFVlSEVtWmtxdTZ4dktSRU1vdjVybE9XLTV4RzJFMC0yTTlMRUZyc1g2NGRlejNrRmZiRG5CUmNRLXc1cTVXM1E3RFo1eURNRmo2N3AzZXJfaGdXTnZOdmVBbFZScWJmR1ZlMjc5M3UxRm5YakdFTHVxNjJYYzUtcGNVRkZV?oc=5)
+
+## 【高】高雄登革熱單日零新增，鼓山11例研判同鏈、擴大採檢近3千人仍見孳生源- 最懂妳的女性風格誌
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：高雄登革熱單日零新增，鼓山11例研判同鏈、擴大採檢近3千人仍見孳生源- 最懂妳的女性風格誌
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[www.twjinmedia.com](https://news.google.com/rss/articles/CBMi3wJBVV95cUxONmFQSnNNOHh0emV5VGJuZDh6aGRFMC1jc281cWNiT2I1elRfNWZXb1doR2FJOENpcW9Ca015WlRJeVNFX3NoUi1iR3lSVURLMk85TXNOM3luVUk0eXJhZHozYkgtWVU5VHR6dnFYRXZMaHI4Ni1YVmo5NEpyZ0w3aFEyWkFvNmNtdi1neFJFSHVZekNXa1p6Q3BISlZ3OThVczZFdUJ5VXEtNnZHMnVlSjl2X2dOUlJkLVJsTlZGVEVzRlp4OGNKWmk2WVVyVV9aYjYwRDdpNmcyQ0lHZVdjWHB1R1NrdTVsbTlPc3Y3d09JOUQwUEJvbjdCamJMRkRreFRfVkFYZmpKVlgweXhpckpJa2VCeTVYWG5Memh0SGVfNVRQeVBic2VfcUhTSUpCNkkzUjVwTWRwRG0zb1k0MExCNTdNRER3S1F6MVRfSnVzR1RDbmdOb2pLUTFvQ0U?oc=5)
+
+## 【高】基孔肯雅熱患者曾訪澳 威尼斯人酒店風險區將滅蚊
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：基孔肯雅熱患者曾訪澳 威尼斯人酒店風險區將滅蚊
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[TDM](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQlcwWmstUm02ZUN0d0ZGeXg2cWNTd3VrRjVXb0ZNeHJ0cnA5ZGdrbHM4c1JjaVQ5Sm1hT1kwczRYTW5XWWd5WmZhYm4xZkR2dENFNlJfZ2hXOWlUaG50ZHRuUEtKSWkyV2ZpTHZiVmN1S3haMzFOTUlFZ1pvX1NGc3phSFU3dTlYVWtTeXE2bXNxb0k?oc=5)
+
+## 【低】黃大仙老鼠爬管潛單位 求自保門窗緊閉
+- 類別：鼠患；地區：黃大仙
+- 摘要：黃大仙老鼠爬管潛單位 求自保門窗緊閉
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[東方日報](https://news.google.com/rss/articles/CBMi8AJBVV95cUxNOHFONDBTRGJJREhxaGw3LV92TUl2R1lxTW9KOGNDdTZQSGpYeE5OUkJ1MFJya09ybERJbUVPdmhEMHRFQVNNVG9vNHNJUXQ2dThzY0p1b04wS1FiU2l2X0JqUDlQYk9GckxIYXZESTE5XzExU2ZaZ0dhUGJISjdZaldnbVUzS1lucGlZNldmd19NRVQ1RjJWbldUMlhGbXVkZVJtcHctQk9jdkFGMGVGbGwyVzNFLXdMblJfRG51OU5EVjZZOXJ4b3RBaVVISEttTjJpS3pFdjd4SEtIWkd5Q05NVXN6WHNwamlUeTB6d2Z1Y0sxckFhOGUybDJMS05xcU5MbEhFdUNueHNSUzJRcXl1MTJsMV9mbXlkX0xRdXZRMW9BODJjNzNZRzIyM0VxY2YyV2NxTHpLYjgwTTNPQ3hBX1VCREs0LUd3SlR2bkRTRFVZWGM2WFdzZ0x3NjhYR1MxSEtpTm43dVpTYmtPMQ?oc=5)
+
+## 【低】Abell Pest Control Celebrates Sixth Annual '12 Days of Giving' with a $500 Holiday Gift Card for Every Team Member
+- 類別：技術及藥劑；地區：未註明
+- 摘要：Abell Pest Control Celebrates Sixth Annual '12 Days of Giving' with a $500 Holiday Gift Card for Every Team …
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[The Manila Times](https://news.google.com/rss/articles/CBMimAJBVV95cUxQOTNBTllpRGJydGVyOTBmbndOdVFhWDlQZ0hndk5uR3FiQTRYWmJQbWJoejE1VFVOT0ZKbHFtc2s0WDJOVVFKTWJGZ0t4NjFVNHFMQ3VDdmhqM05xdURHSUZWMHNzc2p3U084ZDZXUUMtWWdjMVJTV0NJVGtoQTZuRnVxUnR2Y1hlc3duR3ZueW1mb3h1SGtQWjFtbFJiNmthaUZ3a0dsYXF3Sm9POW1VdEVBMmxTZUZ0NG5sYXpLY2sza1NweVhVeWFPc2dRWUxmMnNXaHdJaTgwSHo0WC1aVThEbmJPMkZWbHdmdTdLMmpvR1o5alVWN1BsaVN2b3pMdnZjN2M5TDN6TGU1WU5FZENnQzczWnNV0gGYAkFVX3lxTFA5M0FOWWlEYnJ0ZXI5MGZud051UWFYOVBnSGd2Tm5HcWJBNFhaYlBtYmh6MTVUVU5PRkpscW1zazRYMk5VUUpNYkZnS3g2MVU0cUxDdUN2aGozTnF1REdJRlYwc3NzandTTzhkNldRQy1ZZ2MxUlNXQ0lUa2hBNm5GdXFSdHZjWGVzd25Hdm55bWZveHVIa1BaMW1sUmI2a2FpRndrR2xhcXdKb085bVV0RUEybFNlRnQ0bmxhektjazNrU3B5WFV5YU9zZ1FZTGYyc1dod0lpODBIejRYLVpVOERuYk8yRlZsd2Z1N0syam9HWjlqVVY3UGxpU3Zvekx2dmM3YzlMM3pMZTVZTkVkQ2dDNzNac1U?oc=5)
 
 ## 【低】老鼠闖電桿釀饋線跳脫！高雄大社904戶停電 高雄前鎮鼠患也延燒
 - 類別：鼠患；地區：未註明
