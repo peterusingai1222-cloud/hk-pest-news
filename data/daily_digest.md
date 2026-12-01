@@ -2,12 +2,12 @@
 
 過去24小時共 8 個事件；高關注 0 個。
 
-## 【中】食安中心公布十月份食物安全報告
-- 類別：技術及藥劑、政府政策及執法；地區：未註明
-- 摘要：食物環境衞生署食物安全中心（中心）今日（十一月三十日）公布上月食物安全報告，結果顯示在約六千三百個檢測的食物樣本中（包括網購食品），除較早前公布的十三個樣本外，其餘樣本全部通過檢測，整體合格率為百分之九十九點八。 中…
+## 【低】老鼠闖電桿釀饋線跳脫！高雄大社904戶停電 高雄前鎮鼠患也延燒
+- 類別：鼠患；地區：未註明
+- 摘要：老鼠闖電桿釀饋線跳脫！高雄大社904戶停電 高雄前鎮鼠患也延燒
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202611/30/P2026112700513.htm)
+- 來源：[LIFE 生活網](https://news.google.com/rss/articles/CBMi-gJBVV95cUxNME1fTWpDcXQxQzFFakNJWXVBcTJ0UjNhSXc2NDJ5XzBHUVBHbUhMNGpqY1gtc0x6by1GbGRONzg3YkpVTTJUSnlnaHdGQnNwVHdiWC10RzBSaTYwN2k2cE1sZWUxbnhxMDZJRjhmbEpSYkJNU0YtUG42OTluSHFGYm04dlFWS0ZKTTQxWWpzelJ4d0JhTm9wVXNfVm5ZT1FCU0h0LWVlanRteDQya0x4MlJYX3MwU0RHbGM2RzJ1V1J2WWJvSFloM3AteVlobkVFQVZPQlczME8zN2RQb0JoLWpnMWdqdXY0V0FqXzBIYW9mZzBIVDFQQjBPYTltWldQRldnNlNBTUVycXl0dDFrMmRqNFo0SVotMWN0V3hWVHlzNUx1NGRJM0Z6YnVDaV9WMDlTUHAtZGpIVFM5TXJxT1c2TC1oRi1ZLTZIdzV0MG9JMHBVRnY4VlFWdlpEemdUcXdfN0lnTnNVeGNWekg5XzFhTmZnNjlwOFE?oc=5)
 
 ## 【低】東張西望報料｜科大食堂連環爆衛生風波繼老鼠曱甴螺絲後再有膠紙加料- 東張+
 - 類別：鼠患、蟑螂及室內害蟲；地區：未註明

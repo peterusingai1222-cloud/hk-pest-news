@@ -1,5 +1,34 @@
 [
   {
+    "id": "46dfde6a44bd",
+    "title": "老鼠闖電桿釀饋線跳脫！高雄大社904戶停電 高雄前鎮鼠患也延燒",
+    "description": "",
+    "first_seen": "2026-12-01T10:06:43+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "老鼠闖電桿釀饋線跳脫！高雄大社904戶停電 高雄前鎮鼠患也延燒",
+        "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNME1fTWpDcXQxQzFFakNJWXVBcTJ0UjNhSXc2NDJ5XzBHUVBHbUhMNGpqY1gtc0x6by1GbGRONzg3YkpVTTJUSnlnaHdGQnNwVHdiWC10RzBSaTYwN2k2cE1sZWUxbnhxMDZJRjhmbEpSYkJNU0YtUG42OTluSHFGYm04dlFWS0ZKTTQxWWpzelJ4d0JhTm9wVXNfVm5ZT1FCU0h0LWVlanRteDQya0x4MlJYX3MwU0RHbGM2RzJ1V1J2WWJvSFloM3AteVlobkVFQVZPQlczME8zN2RQb0JoLWpnMWdqdXY0V0FqXzBIYW9mZzBIVDFQQjBPYTltWldQRldnNlNBTUVycXl0dDFrMmRqNFo0SVotMWN0V3hWVHlzNUx1NGRJM0Z6YnVDaV9WMDlTUHAtZGpIVFM5TXJxT1c2TC1oRi1ZLTZIdzV0MG9JMHBVRnY4VlFWdlpEemdUcXdfN0lnTnNVeGNWekg5XzFhTmZnNjlwOFE?oc=5",
+        "media": "LIFE 生活網",
+        "published": "2026-12-01T10:06:43+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 6,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "老鼠闖電桿釀饋線跳脫！高雄大社904戶停電 高雄前鎮鼠患也延燒",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-01T12:59:21.472807+00:00"
+  },
+  {
     "id": "7cea33f7f9fd",
     "title": "東張西望報料｜科大食堂連環爆衛生風波繼老鼠曱甴螺絲後再有膠紙加料- 東張+",
     "description": "",
