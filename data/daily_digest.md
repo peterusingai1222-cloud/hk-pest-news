@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-02）
 
-過去24小時共 13 個事件；高關注 3 個。
+過去24小時共 15 個事件；高關注 3 個。
 
 ## 【高】2男女確診登革熱列輸入病例 多處須滅蚊
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -22,6 +22,20 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[TDM](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQlcwWmstUm02ZUN0d0ZGeXg2cWNTd3VrRjVXb0ZNeHJ0cnA5ZGdrbHM4c1JjaVQ5Sm1hT1kwczRYTW5XWWd5WmZhYm4xZkR2dENFNlJfZ2hXOWlUaG50ZHRuUEtKSWkyV2ZpTHZiVmN1S3haMzFOTUlFZ1pvX1NGc3phSFU3dTlYVWtTeXE2bXNxb0k?oc=5)
+
+## 【低】國家藥監局將驅蚊酯納入化妝品禁用原料目錄 新增三項准用染髮劑
+- 類別：技術及藥劑；地區：未註明
+- 摘要：國家藥監局將驅蚊酯納入化妝品禁用原料目錄 新增三項准用染髮劑
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[Now 新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTFBxV3pFMnRfdmwydWZsSnBMWGRhQ1RucGpMbTlqNm9vR00yUEZpSXRScG9XUV9wZlhvN3ltMlZCMGJyYnVwRVFJVkFTQlhyVmN6SmFOdXNOWTlOSXkxZzladVNkSl9iamFqeGhFUg?oc=5)
+
+## 【低】Nanoimprint fabrication of mosquito-eye-inspired hydrophobic metasurfaces | Newswise
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：Nanoimprint fabrication of mosquito-eye-inspired hydrophobic metasurfaces | Newswise
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[Newswise](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ1ZhbkVLY1E3T1B0MHdaUVZrazNUOE5QSGtKQ3lGbXNuR25sX1h0SlJTcUtxXzFkNFhocEFKanQ2dE41UE02MU1OSFhJZmlMVHpDNTlNeGl5U04ydDVHVVR2ZFpLaUxXMVl4Zk91b1BfaTNvc3FsMXRFTmx3QzdxX0dQaWs1Zkw0MkMtTTluM05WUWxBZGpNaU4yRFhsams5X2hhWXZvUUJ4RlnSAasBQVVfeXFMTWdWYW5FS2NRN09QdDB3WlFWa2szVDhOUEhrSkN5Rm1zbkdubF9YdEpSU3FLcV8xZDRYaHBBSmp0NnRONVBNNjFNTkhYSWZpTFR6QzU5TXhpeVNOMnQ1R1VUdmRaS2lMVzFZeGZPdW9QX2kzb3NxbDF0RU5sd0M3cV9HUGlrNWZMNDJDLU05bjNOVlFsQWRqTWlOMkRYbGprOV9oYVl2b1FCeEZZ?oc=5)
 
 ## 【低】黃大仙老鼠爬管潛單位 求自保門窗緊閉
 - 類別：鼠患；地區：黃大仙

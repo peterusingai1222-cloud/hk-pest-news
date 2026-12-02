@@ -1,5 +1,63 @@
 [
   {
+    "id": "b574ba2bab55",
+    "title": "國家藥監局將驅蚊酯納入化妝品禁用原料目錄 新增三項准用染髮劑",
+    "description": "",
+    "first_seen": "2026-12-02T02:28:23+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "國家藥監局將驅蚊酯納入化妝品禁用原料目錄 新增三項准用染髮劑",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxV3pFMnRfdmwydWZsSnBMWGRhQ1RucGpMbTlqNm9vR00yUEZpSXRScG9XUV9wZlhvN3ltMlZCMGJyYnVwRVFJVkFTQlhyVmN6SmFOdXNOWTlOSXkxZzladVNkSl9iamFqeGhFUg?oc=5",
+        "media": "Now 新聞",
+        "published": "2026-12-02T02:28:23+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "categories": [
+      "技術及藥劑"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "國家藥監局將驅蚊酯納入化妝品禁用原料目錄 新增三項准用染髮劑",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-02T07:11:25.479393+00:00"
+  },
+  {
+    "id": "5b7e8131932c",
+    "title": "Nanoimprint fabrication of mosquito-eye-inspired hydrophobic metasurfaces | Newswise",
+    "description": "",
+    "first_seen": "2026-12-02T02:10:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "Nanoimprint fabrication of mosquito-eye-inspired hydrophobic metasurfaces | Newswise",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ1ZhbkVLY1E3T1B0MHdaUVZrazNUOE5QSGtKQ3lGbXNuR25sX1h0SlJTcUtxXzFkNFhocEFKanQ2dE41UE02MU1OSFhJZmlMVHpDNTlNeGl5U04ydDVHVVR2ZFpLaUxXMVl4Zk91b1BfaTNvc3FsMXRFTmx3QzdxX0dQaWs1Zkw0MkMtTTluM05WUWxBZGpNaU4yRFhsams5X2hhWXZvUUJ4RlnSAasBQVVfeXFMTWdWYW5FS2NRN09QdDB3WlFWa2szVDhOUEhrSkN5Rm1zbkdubF9YdEpSU3FLcV8xZDRYaHBBSmp0NnRONVBNNjFNTkhYSWZpTFR6QzU5TXhpeVNOMnQ1R1VUdmRaS2lMVzFZeGZPdW9QX2kzb3NxbDF0RU5sd0M3cV9HUGlrNWZMNDJDLU05bjNOVlFsQWRqTWlOMkRYbGprOV9oYVl2b1FCeEZZ?oc=5",
+        "media": "Newswise",
+        "published": "2026-12-02T02:10:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "categories": [
+      "蚊患及病媒疾病"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "Nanoimprint fabrication of mosquito-eye-inspired hydrophobic metasurfaces | Newswise",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-02T07:11:25.479393+00:00"
+  },
+  {
     "id": "00b1ce7bbeee",
     "title": "黃大仙老鼠爬管潛單位 求自保門窗緊閉",
     "description": "",
@@ -57,7 +115,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-01T23:40:40.943982+00:00"
+    "updated": "2026-12-02T07:11:25.479393+00:00"
   },
   {
     "id": "8031d4a95f32",
@@ -144,7 +202,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-01T23:40:40.943982+00:00"
+    "updated": "2026-12-02T07:11:25.479393+00:00"
   },
   {
     "id": "46dfde6a44bd",
