@@ -30,6 +30,35 @@
     "updated": "2026-12-02T12:51:27.803393+00:00"
   },
   {
+    "id": "791815abe9af",
+    "title": "高雄鼓山登革熱群聚再增1例 累計12例防疫人員也染疫",
+    "description": "",
+    "first_seen": "2026-12-02T09:38:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "高雄鼓山登革熱群聚再增1例 累計12例防疫人員也染疫",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOOGh6akF3U0pEcGVLT0c2d2ZPMk1LVEZmdUNSdzhiMm91YlZxQlB0aUZKb2l6ZGVjN01pd3I2THNNUUp1YlpVZ1RuXzhjcXJYTTZmZGJaal9YVkFLLWtwUDFjSFlVWnIzZkRBM21uMm4wVUE1b0VkX3k0YWRYWG8?oc=5",
+        "media": "壹蘋新聞網",
+        "published": "2026-12-02T09:38:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "categories": [
+      "蚊患及病媒疾病"
+    ],
+    "districts": [],
+    "priority": "高",
+    "priority_reason": "登革熱",
+    "summary": "高雄鼓山登革熱群聚再增1例 累計12例防疫人員也染疫",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-02T23:51:51.777249+00:00"
+  },
+  {
     "id": "b09312af3c4b",
     "title": "政務司副司長主持地區治理專組第十四次會議（附圖）",
     "description": "政務司副司長卓永興今日（十二月二日）主持「地區治理專組」第十四次會議，按照「地區治理領導委員會」交付的工作，統籌各部門就地區關注的議題制定具體落實措施，並持續檢視工作進度和績效。 卓永興表示：「在『領導委員會』及『專組』的統籌和指揮下，各部門制定的政策措施進展良好、落實有序。兩個高層委員會會繼續在中央層面主動識別市民關注的地區問題，並督導各部門制定具體應對方案，透過跨部門協作着力解決各項民生事宜，進一步增進市民福祉。」 由政務司司長主持的「領導委員會」已先後為十二個地區議題（註）制定策略方針，涵蓋多項加強社區支援和提升地區環境的措施，為市民建設更美好的家園。「專組」在是次會議跟進有關項目的實施進度及成果。 在社區支援方面，截至二○二六年十月底，共有341間小學合共超過14 000名學生參與在校課後託管服務計劃。截至二○二六年九月底，各區地區服務及關愛隊伍（關愛隊）已合共探訪或接觸超過134 000名獨居和雙老住戶、護老者及殘疾人士照顧者（高風險住戶）。共有超過4 800個住戶（超過5 400名長者或殘疾人士）經關愛隊轉介安裝平安鐘並獲得資助。為加強支援更多長者，社會福利署已由二○二六年九月中起，將關愛隊探訪高風險全長者戶的對象年齡由75歲下調至70歲。康樂及文化事務署亦已在全港18區超過50個康樂場地增設適合長者使用的健身設施，以便長者進行帶氧運動和阻力訓練，促進他們的身心健康。此外，數字政策辦公室推出的「友智識」數碼共融計劃由二○二四年十二月推出至二○二六年九月，已服務長者超過25萬人次。為協助少數族裔人士認識和掌握數碼科技，由二○二六年七月至十月底，計劃下的推行機構在各區舉辦超過10場活動，包括數碼培訓班、義工招募及流動數碼服務支援點，共服務或接觸超過180名少數族裔人士。 為慶祝香港特別行政區成立30周年，路政署選定七座位於顯眼位置的公共行人天橋進行美化，其中位於中西區橫跨干諾道西連接威利蔴街與中山紀念公園的行人天橋已於二○二六年十月完成工程。此外，房屋署繼續為多條公共屋邨進行改善工程，目前已完成10條屋邨的外牆粉飾項目。 卓永興感謝各部門用心推動上述工作，令各項利民措施成效顯著。他敦促各部門繼續秉持「想市民所想、急市民所急」的理念，時刻關注市民所需和地區變化，並以實際行動回應市民訴求，確保所推行的政策措施落到實處、日益完善。 註：十二個地區議題包括：（一）擴大課後託管服務、加強支援家長；（二）關愛長者、加強社區支援；（三）打造潔淨街市、起動全城滅鼠；（四）提升治安水平、全面打擊罪案；（五）改善行人設施、確保道路安全；（六）提升社區環境、強化地方特色；（七）優化公共屋邨環境、締造舒適家園；（八）關愛長者、促進數碼共融；（九）改善公共運輸交匯處候車環境、提升出行體驗；（十）打擊大廈冷氣機滴水、改善社區環境；（十一）潔淨行人路、提升市容；及（十二）強化主題種植。",
@@ -102,6 +131,13 @@
         "media": "Newswise",
         "published": "2026-12-02T02:10:00+00:00",
         "tier": "media"
+      },
+      {
+        "title": "Nanoimprinting creates hydrophobic metasurfaces inspired by mosquito eyes",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mSTNJdTN5c3FNZnRDU0ZBOFVGN2d6Zkp0bWRZRWVUOGdZdHVjRFVnbTZ0OTZ1eF84dDU4OENNc1FhV180SXBWWTh0VVJqT0lkaDhraHRIbVZYMnRkRDFRSFZ5dUZ4WGJCc1FEZDZuOA?oc=5",
+        "media": "Nanowerk",
+        "published": "2026-12-02T10:45:35+00:00",
+        "tier": "media"
       }
     ],
     "needs_resummary": false,
@@ -112,11 +148,11 @@
     "districts": [],
     "priority": "低",
     "priority_reason": "一般資訊",
-    "summary": "Nanoimprint fabrication of mosquito-eye-inspired hydrophobic metasurfaces | Newswise",
+    "summary": "Nanoimprint fabrication of mosquito-eye-inspired hydrophobic metasurfaces | Newswise（共 2 個來源報道）",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-02T07:11:25.479393+00:00"
+    "updated": "2026-12-02T23:51:51.777249+00:00"
   },
   {
     "id": "00b1ce7bbeee",
