@@ -1,13 +1,48 @@
 # 香港蟲害管理新聞每日摘要（2026-12-04）
 
-過去24小時共 7 個事件；高關注 1 個。
+過去24小時共 10 個事件；高關注 2 個。
 
-## 【高】全球登革熱病例暴增12倍！台灣恐成下一個疫情熱區？專家揭境外移入風險 | 信傳媒
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：全球登革熱病例暴增12倍！台灣恐成下一個疫情熱區？專家揭境外移入風險 | 信傳媒
+## 【高】蚊傳疾病登革熱和基孔肯雅熱的最新情況
+- 類別：蚊患及病媒疾病、政府政策及執法；地區：未註明
+- 摘要：衞生署衞生防護中心（中心）今日（十二月四日）公布登革熱和基孔肯雅熱的最新情況。中心提醒市民不論是身處本港或前往受蚊傳疾病影響的地區，均應採取適當防蚊措施，避免被蚊叮咬，以預防感染蚊傳疾病。 登革熱 ——— 由十一月二…（共 2 個來源報道）
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xLWpNVHU0ZVQxZWZzOEgybzdfb1lVRGNKWGdHZHBRajJrazI2SXdnSFpQa0tjM1BrV2N6UDFkTFpGWGhNRVhPMlkyQWxwMGxwVWE4ZlZn?oc=5)
+- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/04/P2026120400368.htm)；[香港政府資訊中心](https://news.google.com/rss/articles/CBMickFVX3lxTFBLNk5PeUptUHduZTdpS1FHTmxHREVRZkxHSUVHbEtjSjYwRnF0UU1kMnp5d2t4MUpvRWZjZ0xXWTU0MHZPUG5TNDRndGtyM3lfaWpWWHlfa3RnYk5FZ1VucVlIRDRWcGN3VEhKYS1tZ2NxUQ?oc=5)
+
+## 【高】增3宗外地傳入登革熱 患者潛伏期曾到馬爾代夫、菲律賓及越南
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：增3宗外地傳入登革熱 患者潛伏期曾到馬爾代夫、菲律賓及越南
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[香港電台新聞網](https://news.google.com/rss/articles/CBMib0FVX3lxTE9KZkxXZVpoLUI4RXpUdjY0ZGJzb0syVkMxZjBGUEhmQ3JhRFM0NUxRNUdrc2puTGQ1dnFmRXVJeldBdzdBX3JGS19INWZRSzRYMlJrSHVEbnR2Qy1GQjRualVmbk1nRXh5VVBPQzVvSQ?oc=5)
+
+## 【低】Hong Kong reports three imported dengue cases, global incidence rises sharply
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：Hong Kong reports three imported dengue cases, global incidence rises sharply
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[clb.org.hk](https://news.google.com/rss/articles/CBMioAFBVV95cUxOQUVSQ1l5UkV1Smhua29OaWhZOVU3Ynl5ZUdpTks4d29OVnppQ0VCMlQycWVUNHVZWG1ibEZvY01CN3o4QXNxTF8zbVZaMzNGS2pqYk9VZWxkR0hTX1B6VnNRNWplSld3YW1UZzhKQjdJMkMwOWlwTkNxaUlSZjUtbWZFRjZ1WjRZQ29USm56UGJEU2g3YnZOVHE2MHoxbkZ2?oc=5)
+
+## 【低】Hong Kong Reports Dengue and Chikungunya Cases; Public Urged to Prevent Mosquito Bites
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：Hong Kong Reports Dengue and Chikungunya Cases; Public Urged to Prevent Mosquito Bites
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[巴士的報](https://news.google.com/rss/articles/CBMi0wFBVV95cUxONGRacVFQWW1nbk43TV96LXYweGJhMUM4eEpDek1nQUZRUlVDM2VkSFJObWUteE9QVVZodnJlZG14MG8tdWtYaE5laVZwWnRUTW9RZTRSUkN5eUlrWDRWcTE4X1ZfbGJuOXdPMU5kR2w2aVROclhLQ3c3ZFdRSHlRTHc5S0V2UEhKNm82T1ZyVzlRcEJyZ3lCaE5yaU9PQ3EzWXlYVlU3RThRQzQwVExjLVlwX056SkdXZDNaTkF3VVlTZUpIN1hVeW00b1ZSOGJDVFdn?oc=5)
+
+## 【低】老鼠咬奶嘴事件😱🐭
+- 類別：鼠患；地區：未註明
+- 摘要：老鼠咬奶嘴事件😱🐭
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[U Lifestyle](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVlgyam5LY3RTUDNYeE9sSVpCWnNDVThTNmF0UVpXbjNvNDN5cmhEcHl4cUpiRE5lVkNxQlNqTTFpWk9NRWE5WmV0UTAyWGZ0a0dqZHI4Q2pJZ2hOZl9sbjQ3X2VfMEV2eHJ5eVdKUnZuMXFQLVlKakduQVRKbmxWdG1pem5TMUpNbVh0aHdUenIxb2NvcHNvNVhsTkxkd1Fxd2M2eVpmbTgzV0drMnNVLVB3cjM3NE12c0NLUGRrTEdaN2xm?oc=5)
+
+## 【低】婚禮老鼠！內地男子混入婚宴偷茅台紅酒 重返同一酒店欲再犯被捕
+- 類別：鼠患；地區：未註明
+- 摘要：婚禮老鼠！內地男子混入婚宴偷茅台紅酒 重返同一酒店欲再犯被捕
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[香港01](https://news.google.com/rss/articles/CBMiyANBVV95cUxOUlNsV0ZORnd6cHBzVTFhZG1KUXV3Mkk2bUZVbjh5UFRqTFBSYVRSUlN3Qno1TTlQT3QtanhWX0ZUUnZlSmNmaDA5UUhDYmNIUWxkV0paT0dXaTRHdjZnQ1dqLWVHV2FGY3lQUlBvZ2YtZlp2dXRwTnB6eUpaY2cyYnpjSjhvbFdlOXpZWGZOYU5EeGRDNURsalhLOVRUNDdNTGRwQ2F4bjRTbjIySkN2NnJoT0dqSlozN2ttYU9Hc1l5Z3JDWldLRFpLUWNnTExEV0FQZlJoYVBSVGxFbnJvQms4WFJZaGx6Rzh2RFlRRk1LOEpvQnVIbWJYRDNuQnFyN0tzbFYtcEhhVmc4TGp6X1RPZnZsb2t5THB0YUpoRFk5UEhCQ2V4R2tOY1k3SlVDU2ZQbWFFbDlzOVJHbXNKWUl6aGRReVJYc3BoLWFYTTBRWERRWVZBc2dVOWxQU3owVTd1LXNVVFZMdXAwQTUtZ09sMVpLLUVzUGF2bnRtUzZmemRuTlNVYXdUZVRTaGMtVDFDdlJEdUVIeU5pNFhJc2xXRlZwXzVvRlF1U0tabDVfNHF5UW80WVVYNFdJMGthMlZmdTNVckQ?oc=5)
 
 ## 【低】結業潮︱火炭AEON $12蚊店結業限時7日全場半價 1公斤裝白米低至$6/蟑螂公仔$10
 - 類別：蟑螂及室內害蟲；地區：未註明
@@ -36,17 +71,3 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE05UTREZFdzOXFJUVhGRkpaR29UYmVMbndaTmFvQ0JoOHpIRzNlaVRTb1VKcXN0ZGRZNzlabmpMOG9VVnR2Y0EzREcyam5DdlRKTTBxN3N6VHZ1ZUdMMlVlanNtU2t4b3JaUl9saXkxNllFbTE1WFhB?oc=5)
-
-## 【低】專家揭示你家有老鼠的5個跡象 應如何防範？
-- 類別：鼠患；地區：未註明
-- 摘要：專家揭示你家有老鼠的5個跡象 應如何防範？
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[大紀元](https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxTUd3M0RqeHVJZXBCcjVTaEQxUVVSZERYb01teXNtWUxsOEdpLWxmaFZJV0U1Q0VRZjdpRTZSOGlHWUpvZHJjenZZRUNndXBsV1FGdXFROVZuYnpTbk5kaDJUSkFnZ9IBZkFVX3lxTFAxTUd3M0RqeHVJZXBCcjVTaEQxUVVSZERYb01teXNtWUxsOEdpLWxmaFZJV0U1Q0VRZjdpRTZSOGlHWUpvZHJjenZZRUNndXBsV1FGdXFROVZuYnpTbk5kaDJUSkFnZw?oc=5)
-
-## 【低】女子街頭逐個坑渠蓋放火龍果疑餵老鼠 網笑：等佢哋可以屙靚屎！
-- 類別：鼠患；地區：未註明
-- 摘要：女子街頭逐個坑渠蓋放火龍果疑餵老鼠 網笑：等佢哋可以屙靚屎！
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[巴士的報](https://news.google.com/rss/articles/CBMi7wJBVV95cUxOZzlfZ1YwS05KSTI4QkJnQjgxakpFYjk1V3BCTDVlbTY4WXBzRnpDVXFlX1loa2VHRTVJc3pDN05XQV93cFpMN0JrMUZ2aGo2T2ZveC14Z2pXUzRQUzhjNl9xTFBZODRNUDM1d08xeDBHWEZ4YURDeHRrS2Zvb2VvZWpBRmNzQjJ3bXI5Wkc4dWg3UVZGTXFyNFFPM3FwcWNpYXFURG9VTjVjNmZBRjI4clc2R3FzMEw1MEJ0c2FmampvRHpyektsNXZXUGxvX1J4MlRGR0FtdDRiem40OE5BcG1GS2JMZENOQkV5SFVabk16MThZUUpqMnhoZjFIVHZVb1VSOHZ6ZDFlYUpfZ29CSlFCMGFwaFE1ekpETFcwalloci1hb1AybzVxak1hZl91ZUMzTnFXa0tIeXQ1cm5lVWhaby1KdDc5dVlMMUlfVXU0YUhIMG5yTWhnalFyQkRLbV80UWEtSjF1UmZ5dVVZ?oc=5)

@@ -1,7 +1,153 @@
 {
-  "generated": "2026-12-04T05:57:57.640154+00:00",
-  "count": 169,
+  "generated": "2026-12-04T11:49:31.735375+00:00",
+  "count": 175,
   "items": [
+    {
+      "id": "71fb69325595",
+      "title": "增3宗外地傳入登革熱 患者潛伏期曾到馬爾代夫、菲律賓及越南",
+      "summary": "增3宗外地傳入登革熱 患者潛伏期曾到馬爾代夫、菲律賓及越南",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱",
+      "districts": [],
+      "first_seen": "2026-12-04T10:11:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "增3宗外地傳入登革熱 患者潛伏期曾到馬爾代夫、菲律賓及越南",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KZkxXZVpoLUI4RXpUdjY0ZGJzb0syVkMxZjBGUEhmQ3JhRFM0NUxRNUdrc2puTGQ1dnFmRXVJeldBdzdBX3JGS19INWZRSzRYMlJrSHVEbnR2Qy1GQjRualVmbk1nRXh5VVBPQzVvSQ?oc=5",
+          "media": "香港電台新聞網",
+          "published": "2026-12-04T10:11:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "235842b660f3",
+      "title": "Hong Kong reports three imported dengue cases, global incidence rises sharply",
+      "summary": "Hong Kong reports three imported dengue cases, global incidence rises sharply",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-04T09:30:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "Hong Kong reports three imported dengue cases, global incidence rises sharply",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQUVSQ1l5UkV1Smhua29OaWhZOVU3Ynl5ZUdpTks4d29OVnppQ0VCMlQycWVUNHVZWG1ibEZvY01CN3o4QXNxTF8zbVZaMzNGS2pqYk9VZWxkR0hTX1B6VnNRNWplSld3YW1UZzhKQjdJMkMwOWlwTkNxaUlSZjUtbWZFRjZ1WjRZQ29USm56UGJEU2g3YnZOVHE2MHoxbkZ2?oc=5",
+          "media": "clb.org.hk",
+          "published": "2026-12-04T09:30:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "5e12dc60d5c8",
+      "title": "Hong Kong Reports Dengue and Chikungunya Cases; Public Urged to Prevent Mosquito Bites",
+      "summary": "Hong Kong Reports Dengue and Chikungunya Cases; Public Urged to Prevent Mosquito Bites",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-04T09:30:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "Hong Kong Reports Dengue and Chikungunya Cases; Public Urged to Prevent Mosquito Bites",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONGRacVFQWW1nbk43TV96LXYweGJhMUM4eEpDek1nQUZRUlVDM2VkSFJObWUteE9QVVZodnJlZG14MG8tdWtYaE5laVZwWnRUTW9RZTRSUkN5eUlrWDRWcTE4X1ZfbGJuOXdPMU5kR2w2aVROclhLQ3c3ZFdRSHlRTHc5S0V2UEhKNm82T1ZyVzlRcEJyZ3lCaE5yaU9PQ3EzWXlYVlU3RThRQzQwVExjLVlwX056SkdXZDNaTkF3VVlTZUpIN1hVeW00b1ZSOGJDVFdn?oc=5",
+          "media": "巴士的報",
+          "published": "2026-12-04T09:30:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "8d99d1709ab0",
+      "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+      "summary": "衞生署衞生防護中心（中心）今日（十二月四日）公布登革熱和基孔肯雅熱的最新情況。中心提醒市民不論是身處本港或前往受蚊傳疾病影響的地區，均應採取適當防蚊措施，避免被蚊叮咬，以預防感染蚊傳疾病。 登革熱 ——— 由十一月二…（共 2 個來源報道）",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病",
+        "政府政策及執法"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱、基孔肯雅熱、本地個案",
+      "districts": [],
+      "first_seen": "2026-12-04T09:30:00+00:00",
+      "tier": "official",
+      "sources": [
+        {
+          "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+          "url": "https://www.info.gov.hk/gia/general/202612/04/P2026120400368.htm",
+          "media": "政府新聞公報 RSS",
+          "published": "2026-12-04T09:30:00+00:00",
+          "tier": "official"
+        },
+        {
+          "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLNk5PeUptUHduZTdpS1FHTmxHREVRZkxHSUVHbEtjSjYwRnF0UU1kMnp5d2t4MUpvRWZjZ0xXWTU0MHZPUG5TNDRndGtyM3lfaWpWWHlfa3RnYk5FZ1VucVlIRDRWcGN3VEhKYS1tZ2NxUQ?oc=5",
+          "media": "香港政府資訊中心",
+          "published": "2026-12-04T09:30:48+00:00",
+          "tier": "official"
+        }
+      ]
+    },
+    {
+      "id": "d14962f4a782",
+      "title": "老鼠咬奶嘴事件😱🐭",
+      "summary": "老鼠咬奶嘴事件😱🐭",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-04T09:24:47+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "老鼠咬奶嘴事件😱🐭",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVlgyam5LY3RTUDNYeE9sSVpCWnNDVThTNmF0UVpXbjNvNDN5cmhEcHl4cUpiRE5lVkNxQlNqTTFpWk9NRWE5WmV0UTAyWGZ0a0dqZHI4Q2pJZ2hOZl9sbjQ3X2VfMEV2eHJ5eVdKUnZuMXFQLVlKakduQVRKbmxWdG1pem5TMUpNbVh0aHdUenIxb2NvcHNvNVhsTkxkd1Fxd2M2eVpmbTgzV0drMnNVLVB3cjM3NE12c0NLUGRrTEdaN2xm?oc=5",
+          "media": "U Lifestyle",
+          "published": "2026-12-04T09:24:47+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "7ae56f6b8bcc",
+      "title": "婚禮老鼠！內地男子混入婚宴偷茅台紅酒 重返同一酒店欲再犯被捕",
+      "summary": "婚禮老鼠！內地男子混入婚宴偷茅台紅酒 重返同一酒店欲再犯被捕",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-04T07:30:17+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "婚禮老鼠！內地男子混入婚宴偷茅台紅酒 重返同一酒店欲再犯被捕",
+          "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxOUlNsV0ZORnd6cHBzVTFhZG1KUXV3Mkk2bUZVbjh5UFRqTFBSYVRSUlN3Qno1TTlQT3QtanhWX0ZUUnZlSmNmaDA5UUhDYmNIUWxkV0paT0dXaTRHdjZnQ1dqLWVHV2FGY3lQUlBvZ2YtZlp2dXRwTnB6eUpaY2cyYnpjSjhvbFdlOXpZWGZOYU5EeGRDNURsalhLOVRUNDdNTGRwQ2F4bjRTbjIySkN2NnJoT0dqSlozN2ttYU9Hc1l5Z3JDWldLRFpLUWNnTExEV0FQZlJoYVBSVGxFbnJvQms4WFJZaGx6Rzh2RFlRRk1LOEpvQnVIbWJYRDNuQnFyN0tzbFYtcEhhVmc4TGp6X1RPZnZsb2t5THB0YUpoRFk5UEhCQ2V4R2tOY1k3SlVDU2ZQbWFFbDlzOVJHbXNKWUl6aGRReVJYc3BoLWFYTTBRWERRWVZBc2dVOWxQU3owVTd1LXNVVFZMdXAwQTUtZ09sMVpLLUVzUGF2bnRtUzZmemRuTlNVYXdUZVRTaGMtVDFDdlJEdUVIeU5pNFhJc2xXRlZwXzVvRlF1U0tabDVfNHF5UW80WVVYNFdJMGthMlZmdTNVckQ?oc=5",
+          "media": "香港01",
+          "published": "2026-12-04T07:30:17+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "d8a5ce52e29d",
       "title": "結業潮︱火炭AEON $12蚊店結業限時7日全場半價 1公斤裝白米低至$6/蟑螂公仔$10",
