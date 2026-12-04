@@ -1,11 +1,103 @@
 {
-  "generated": "2026-12-04T11:49:31.735375+00:00",
-  "count": 175,
+  "generated": "2026-12-04T22:51:37.715927+00:00",
+  "count": 179,
   "items": [
+    {
+      "id": "a3ed59faffe9",
+      "title": "中證監首次徵求意見 統一「老鼠倉」認定罰則",
+      "summary": "中證監首次徵求意見 統一「老鼠倉」認定罰則",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-04T16:29:55+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "中證監首次徵求意見 統一「老鼠倉」認定罰則",
+          "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNVk1FNlZYOTZsQ29janBQbU1zbnZfSFJvUXM4SmE1MFFNVkZLVmtDRUJQQTBDa3N2SWp0TTNHU2JaeTYyWGktcWRfbTFTQ0NMZl96YmVCMUs1OGlhSGd2dW55a3JQNVdzQTctU3Q1YjNmSFRDQVZiVUJSdDVUUmNJRWxJQUVXNzNmMEMyRm9QNFhuYWgzUGx0eDh2UmJhZHpHeFVKdW1lX1lkV2JUOGVDd2lGd2pzMzRtY2ZrVkM4d0RraDFRNWs5WVBYYTJ1T2ZWd1JiUmdQRklQZVJ0S29FNlBIMTZUTDV5T1Y2YnB1YWdxZXVkaXJEYXJrUXc1T0NkWm85NlB6ckU3dkpIYnJhX2RFaEwxd2p2T1JzVGxLeUlPRmpSc2Z4Q1pqS0tCVUF1dDl3X0hYNWZsajFIcVRfaGFUZDdtU2lYSW5uX3I2SllOQQ?oc=5",
+          "media": "香港經濟日報HKET",
+          "published": "2026-12-04T16:29:55+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "c8306b0a7a72",
+      "title": "中證監將嚴打「老鼠倉」 起草行政罰則徵求意見",
+      "summary": "中證監將嚴打「老鼠倉」 起草行政罰則徵求意見",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-04T13:22:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "中證監將嚴打「老鼠倉」 起草行政罰則徵求意見",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52dFFhUVNMNGMxcGN5ZDFTQl9kSmdYZ2lnaERqSUJuMGZVOXpQbEZ2cklDTEw0V1FBQjJVbEhSYVQwd055clRjazV0bTIxdTJJbzh3X3hEem5NSDDSAVtBVV95cUxOdnRRYVFTTDRjMXBjeWQxU0JfZEpnWGdpZ2hEaklCbjBmVTl6UGxGdnJJQ0xMNFdRQUIyVWxIUmFUMHdOeXJUY2s1dG0yMXUySW84d194RHpuTUgw?oc=5",
+          "media": "商業電台",
+          "published": "2026-12-04T13:22:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "6c8e88af3f22",
+      "title": "中證監擬定打擊「老鼠倉」罰則 程序化交易算法納未公開信息",
+      "summary": "中證監擬定打擊「老鼠倉」罰則 程序化交易算法納未公開信息",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-04T13:10:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "中證監擬定打擊「老鼠倉」罰則 程序化交易算法納未公開信息",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbHc2OWZoaW5Del84dWpndmxybTVHNTdhN0RzWXRHN2ZlN2pQeWtJTU5aTC1mMG1VX2dZc1M2MG15eWhpNnRZUmFia2tlbVhrTkM5cXlPQ2ZQQmNjVTlwYjBnODIyZWFIbk8zSGctbUJLMUp2SjlCbWtzQ2JGMXRRd0pPSl93ZXMzQmlXLXhqWUgxdHNJ?oc=5",
+          "media": "新城廣播",
+          "published": "2026-12-04T13:10:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "dd87f2c64a22",
+      "title": "新增3宗登革熱輸入個案 今年累計47宗病例",
+      "summary": "新增3宗登革熱輸入個案 今年累計47宗病例",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱",
+      "districts": [],
+      "first_seen": "2026-12-04T10:22:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "新增3宗登革熱輸入個案 今年累計47宗病例",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90MnVHS01JWnNhaGpITDJhblJtX25xSVk0VzJSaWc3V19wa3VLY2hWdVhtTkJFbW9Ya3M2eGJrTFhBclRGMno2bDljd3J4VnNLQjJfZHZpWFPSAVhBVV95cUxPdDJ1R0tNSVpzYWhqSEwyYW5SbV9ucUlZNFcyUmlnN1dfcGt1S2NoVnVYbU5CRW1vWGtzNnhia0xYQXJURjJ6Nmw5Y3dyeFZzS0IyX2R2aVhT?oc=5",
+          "media": "商業電台",
+          "published": "2026-12-04T10:22:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "71fb69325595",
       "title": "增3宗外地傳入登革熱 患者潛伏期曾到馬爾代夫、菲律賓及越南",
-      "summary": "增3宗外地傳入登革熱 患者潛伏期曾到馬爾代夫、菲律賓及越南",
+      "summary": "增3宗外地傳入登革熱 患者潛伏期曾到馬爾代夫、菲律賓及越南（共 2 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "蚊患及病媒疾病"
@@ -21,6 +113,13 @@
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KZkxXZVpoLUI4RXpUdjY0ZGJzb0syVkMxZjBGUEhmQ3JhRFM0NUxRNUdrc2puTGQ1dnFmRXVJeldBdzdBX3JGS19INWZRSzRYMlJrSHVEbnR2Qy1GQjRualVmbk1nRXh5VVBPQzVvSQ?oc=5",
           "media": "香港電台新聞網",
           "published": "2026-12-04T10:11:00+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "本港新增3宗外地傳入登革熱個案",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSTRKZnVOamt5NUJmS2xFWkgtSXdfWHJlclpWR0M3UnVDRGZ1dU40QUxmMUctbjlCR1lYTnBzSlV1eE15QVZMbEwtVkhwM0hWdGVQLWc4ZXJDZUkyR25mZ0RnMWlPU0trZkE0a3puVFJXUi13TjFxcFl1NHR2UEl4VFNn?oc=5",
+          "media": "新城廣播",
+          "published": "2026-12-04T10:48:00+00:00",
           "tier": "media"
         }
       ]
@@ -105,7 +204,7 @@
     {
       "id": "d14962f4a782",
       "title": "老鼠咬奶嘴事件😱🐭",
-      "summary": "老鼠咬奶嘴事件😱🐭",
+      "summary": "老鼠咬奶嘴事件😱🐭（共 2 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -121,6 +220,13 @@
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVlgyam5LY3RTUDNYeE9sSVpCWnNDVThTNmF0UVpXbjNvNDN5cmhEcHl4cUpiRE5lVkNxQlNqTTFpWk9NRWE5WmV0UTAyWGZ0a0dqZHI4Q2pJZ2hOZl9sbjQ3X2VfMEV2eHJ5eVdKUnZuMXFQLVlKakduQVRKbmxWdG1pem5TMUpNbVh0aHdUenIxb2NvcHNvNVhsTkxkd1Fxd2M2eVpmbTgzV0drMnNVLVB3cjM3NE12c0NLUGRrTEdaN2xm?oc=5",
           "media": "U Lifestyle",
           "published": "2026-12-04T09:24:47+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "老鼠咬奶嘴事件😱🐭 | U Community 社群平台",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSkNCM3FTaURaVlBxcU1zSVpGb1hjME5oam1CTWwxWmlzaWdMcnlVTUhfVzNRMURLQ3ptZHoxZ19LOW1hdm1nRlNYdFBURTBzSkM1SDJXcmFCM0FTQlE4LVdTYlBkZ0phWFRQcG5BMF9sVjM0U0tRdzhnOW9yOEgzTlFyNDFjbnZMWXI0Z0R5WnBmeFVTZUI4SUlXNTlweDA4S09KTXNzQmdwTVJha1dtSFpwZEVybTdPb2Q5NEpmeXNwak9G?oc=5",
+          "media": "U Lifestyle",
+          "published": "2026-12-04T09:32:06+00:00",
           "tier": "media"
         }
       ]

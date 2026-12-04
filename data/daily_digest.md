@@ -1,6 +1,13 @@
-# 香港蟲害管理新聞每日摘要（2026-12-04）
+# 香港蟲害管理新聞每日摘要（2026-12-05）
 
-過去24小時共 10 個事件；高關注 2 個。
+過去24小時共 12 個事件；高關注 3 個。
+
+## 【高】增3宗外地傳入登革熱 患者潛伏期曾到馬爾代夫、菲律賓及越南
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：增3宗外地傳入登革熱 患者潛伏期曾到馬爾代夫、菲律賓及越南（共 2 個來源報道）
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[香港電台新聞網](https://news.google.com/rss/articles/CBMib0FVX3lxTE9KZkxXZVpoLUI4RXpUdjY0ZGJzb0syVkMxZjBGUEhmQ3JhRFM0NUxRNUdrc2puTGQ1dnFmRXVJeldBdzdBX3JGS19INWZRSzRYMlJrSHVEbnR2Qy1GQjRualVmbk1nRXh5VVBPQzVvSQ?oc=5)；[新城廣播](https://news.google.com/rss/articles/CBMiggFBVV95cUxNSTRKZnVOamt5NUJmS2xFWkgtSXdfWHJlclpWR0M3UnVDRGZ1dU40QUxmMUctbjlCR1lYTnBzSlV1eE15QVZMbEwtVkhwM0hWdGVQLWc4ZXJDZUkyR25mZ0RnMWlPU0trZkE0a3puVFJXUi13TjFxcFl1NHR2UEl4VFNn?oc=5)
 
 ## 【高】蚊傳疾病登革熱和基孔肯雅熱的最新情況
 - 類別：蚊患及病媒疾病、政府政策及執法；地區：未註明
@@ -9,12 +16,40 @@
 - 狀態：已發布
 - 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/04/P2026120400368.htm)；[香港政府資訊中心](https://news.google.com/rss/articles/CBMickFVX3lxTFBLNk5PeUptUHduZTdpS1FHTmxHREVRZkxHSUVHbEtjSjYwRnF0UU1kMnp5d2t4MUpvRWZjZ0xXWTU0MHZPUG5TNDRndGtyM3lfaWpWWHlfa3RnYk5FZ1VucVlIRDRWcGN3VEhKYS1tZ2NxUQ?oc=5)
 
-## 【高】增3宗外地傳入登革熱 患者潛伏期曾到馬爾代夫、菲律賓及越南
+## 【高】新增3宗登革熱輸入個案 今年累計47宗病例
 - 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：增3宗外地傳入登革熱 患者潛伏期曾到馬爾代夫、菲律賓及越南
+- 摘要：新增3宗登革熱輸入個案 今年累計47宗病例
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[香港電台新聞網](https://news.google.com/rss/articles/CBMib0FVX3lxTE9KZkxXZVpoLUI4RXpUdjY0ZGJzb0syVkMxZjBGUEhmQ3JhRFM0NUxRNUdrc2puTGQ1dnFmRXVJeldBdzdBX3JGS19INWZRSzRYMlJrSHVEbnR2Qy1GQjRualVmbk1nRXh5VVBPQzVvSQ?oc=5)
+- 來源：[商業電台](https://news.google.com/rss/articles/CBMiWEFVX3lxTE90MnVHS01JWnNhaGpITDJhblJtX25xSVk0VzJSaWc3V19wa3VLY2hWdVhtTkJFbW9Ya3M2eGJrTFhBclRGMno2bDljd3J4VnNLQjJfZHZpWFPSAVhBVV95cUxPdDJ1R0tNSVpzYWhqSEwyYW5SbV9ucUlZNFcyUmlnN1dfcGt1S2NoVnVYbU5CRW1vWGtzNnhia0xYQXJURjJ6Nmw5Y3dyeFZzS0IyX2R2aVhT?oc=5)
+
+## 【低】老鼠咬奶嘴事件😱🐭
+- 類別：鼠患；地區：未註明
+- 摘要：老鼠咬奶嘴事件😱🐭（共 2 個來源報道）
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[U Lifestyle](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVlgyam5LY3RTUDNYeE9sSVpCWnNDVThTNmF0UVpXbjNvNDN5cmhEcHl4cUpiRE5lVkNxQlNqTTFpWk9NRWE5WmV0UTAyWGZ0a0dqZHI4Q2pJZ2hOZl9sbjQ3X2VfMEV2eHJ5eVdKUnZuMXFQLVlKakduQVRKbmxWdG1pem5TMUpNbVh0aHdUenIxb2NvcHNvNVhsTkxkd1Fxd2M2eVpmbTgzV0drMnNVLVB3cjM3NE12c0NLUGRrTEdaN2xm?oc=5)；[U Lifestyle](https://news.google.com/rss/articles/CBMixAFBVV95cUxNSkNCM3FTaURaVlBxcU1zSVpGb1hjME5oam1CTWwxWmlzaWdMcnlVTUhfVzNRMURLQ3ptZHoxZ19LOW1hdm1nRlNYdFBURTBzSkM1SDJXcmFCM0FTQlE4LVdTYlBkZ0phWFRQcG5BMF9sVjM0U0tRdzhnOW9yOEgzTlFyNDFjbnZMWXI0Z0R5WnBmeFVTZUI4SUlXNTlweDA4S09KTXNzQmdwTVJha1dtSFpwZEVybTdPb2Q5NEpmeXNwak9G?oc=5)
+
+## 【低】中證監首次徵求意見 統一「老鼠倉」認定罰則
+- 類別：鼠患；地區：未註明
+- 摘要：中證監首次徵求意見 統一「老鼠倉」認定罰則
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[香港經濟日報HKET](https://news.google.com/rss/articles/CBMi0gJBVV95cUxNVk1FNlZYOTZsQ29janBQbU1zbnZfSFJvUXM4SmE1MFFNVkZLVmtDRUJQQTBDa3N2SWp0TTNHU2JaeTYyWGktcWRfbTFTQ0NMZl96YmVCMUs1OGlhSGd2dW55a3JQNVdzQTctU3Q1YjNmSFRDQVZiVUJSdDVUUmNJRWxJQUVXNzNmMEMyRm9QNFhuYWgzUGx0eDh2UmJhZHpHeFVKdW1lX1lkV2JUOGVDd2lGd2pzMzRtY2ZrVkM4d0RraDFRNWs5WVBYYTJ1T2ZWd1JiUmdQRklQZVJ0S29FNlBIMTZUTDV5T1Y2YnB1YWdxZXVkaXJEYXJrUXc1T0NkWm85NlB6ckU3dkpIYnJhX2RFaEwxd2p2T1JzVGxLeUlPRmpSc2Z4Q1pqS0tCVUF1dDl3X0hYNWZsajFIcVRfaGFUZDdtU2lYSW5uX3I2SllOQQ?oc=5)
+
+## 【低】中證監將嚴打「老鼠倉」 起草行政罰則徵求意見
+- 類別：鼠患；地區：未註明
+- 摘要：中證監將嚴打「老鼠倉」 起草行政罰則徵求意見
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[商業電台](https://news.google.com/rss/articles/CBMiW0FVX3lxTE52dFFhUVNMNGMxcGN5ZDFTQl9kSmdYZ2lnaERqSUJuMGZVOXpQbEZ2cklDTEw0V1FBQjJVbEhSYVQwd055clRjazV0bTIxdTJJbzh3X3hEem5NSDDSAVtBVV95cUxOdnRRYVFTTDRjMXBjeWQxU0JfZEpnWGdpZ2hEaklCbjBmVTl6UGxGdnJJQ0xMNFdRQUIyVWxIUmFUMHdOeXJUY2s1dG0yMXUySW84d194RHpuTUgw?oc=5)
+
+## 【低】中證監擬定打擊「老鼠倉」罰則 程序化交易算法納未公開信息
+- 類別：鼠患；地區：未註明
+- 摘要：中證監擬定打擊「老鼠倉」罰則 程序化交易算法納未公開信息
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[新城廣播](https://news.google.com/rss/articles/CBMilAFBVV95cUxPbHc2OWZoaW5Del84dWpndmxybTVHNTdhN0RzWXRHN2ZlN2pQeWtJTU5aTC1mMG1VX2dZc1M2MG15eWhpNnRZUmFia2tlbVhrTkM5cXlPQ2ZQQmNjVTlwYjBnODIyZWFIbk8zSGctbUJLMUp2SjlCbWtzQ2JGMXRRd0pPSl93ZXMzQmlXLXhqWUgxdHNJ?oc=5)
 
 ## 【低】Hong Kong reports three imported dengue cases, global incidence rises sharply
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -29,13 +64,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[巴士的報](https://news.google.com/rss/articles/CBMi0wFBVV95cUxONGRacVFQWW1nbk43TV96LXYweGJhMUM4eEpDek1nQUZRUlVDM2VkSFJObWUteE9QVVZodnJlZG14MG8tdWtYaE5laVZwWnRUTW9RZTRSUkN5eUlrWDRWcTE4X1ZfbGJuOXdPMU5kR2w2aVROclhLQ3c3ZFdRSHlRTHc5S0V2UEhKNm82T1ZyVzlRcEJyZ3lCaE5yaU9PQ3EzWXlYVlU3RThRQzQwVExjLVlwX056SkdXZDNaTkF3VVlTZUpIN1hVeW00b1ZSOGJDVFdn?oc=5)
-
-## 【低】老鼠咬奶嘴事件😱🐭
-- 類別：鼠患；地區：未註明
-- 摘要：老鼠咬奶嘴事件😱🐭
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[U Lifestyle](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVlgyam5LY3RTUDNYeE9sSVpCWnNDVThTNmF0UVpXbjNvNDN5cmhEcHl4cUpiRE5lVkNxQlNqTTFpWk9NRWE5WmV0UTAyWGZ0a0dqZHI4Q2pJZ2hOZl9sbjQ3X2VfMEV2eHJ5eVdKUnZuMXFQLVlKakduQVRKbmxWdG1pem5TMUpNbVh0aHdUenIxb2NvcHNvNVhsTkxkd1Fxd2M2eVpmbTgzV0drMnNVLVB3cjM3NE12c0NLUGRrTEdaN2xm?oc=5)
 
 ## 【低】婚禮老鼠！內地男子混入婚宴偷茅台紅酒 重返同一酒店欲再犯被捕
 - 類別：鼠患；地區：未註明
@@ -57,17 +85,3 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[am730](https://news.google.com/rss/articles/CBMicEFVX3lxTE1BVVVJY25iUmtqSENOWURZT05ZTTNOWl9tS2lTaUhjN2ZYNVoyYTROdUtpRHNhVXo4WEhWbVZ4ZkhPdjd6X1hGbmVFUnItTWdvU1djV1BGM1J5N21zM1VvMEtBUWxfTmFOYnZUeko2RkQ?oc=5)
-
-## 【低】曱甴粉變蛋白粉替身？ 網傳曱甴粉平價又可增肌😨
-- 類別：蟑螂及室內害蟲；地區：未註明
-- 摘要：曱甴粉變蛋白粉替身？ 網傳曱甴粉平價又可增肌😨
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[新假期](https://news.google.com/rss/articles/CBMijgJBVV95cUxOWmg0M3kzamJ5T254R3BzczV2c3hmRnFHSDJjWkhGc0thOFRjUE9vMUNkT1dxbzBzT3JQUWdBRnpjSy1rOUhBU3J6M0ZoaXJ5azJlcVdSUTNvQTZ2dUhTZTRYN29jNWdUZE4xcHpIYjZ1amFfY2pKZlkxLU9LaE1YSmE5d3FQYVplc2F1eHJCZEZ4YkE2eGtpM3BwRXh1ejRyUEJtSlRWajh5WkFaREZ5TVNhNzJ4WXp5VlNEODVheXZsak5UR0h0Rm04QXVEc3VVVU1YbUpfcm9iWFliRVFMc0VSMHlVS19tQURmOXJJUzhTeXplV2lZbEIwX1B3NURlRUFCZ2l2VTkwOTExQWc?oc=5)
-
-## 【低】（有片）來點知識｜蚊患竟改寫港島布局？富豪為何集中在半山？跑馬地差點成為市中心？
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：（有片）來點知識｜蚊患竟改寫港島布局？富豪為何集中在半山？跑馬地差點成為市中心？
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE05UTREZFdzOXFJUVhGRkpaR29UYmVMbndaTmFvQ0JoOHpIRzNlaVRTb1VKcXN0ZGRZNzlabmpMOG9VVnR2Y0EzREcyam5DdlRKTTBxN3N6VHZ1ZUdMMlVlanNtU2t4b3JaUl9saXkxNllFbTE1WFhB?oc=5)
