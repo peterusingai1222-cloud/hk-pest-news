@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-04）
 
-過去24小時共 7 個事件；高關注 2 個。
+過去24小時共 7 個事件；高關注 1 個。
 
 ## 【高】全球登革熱病例暴增12倍！台灣恐成下一個疫情熱區？專家揭境外移入風險 | 信傳媒
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -9,19 +9,19 @@
 - 狀態：已發布
 - 來源：[LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xLWpNVHU0ZVQxZWZzOEgybzdfb1lVRGNKWGdHZHBRajJrazI2SXdnSFpQa0tjM1BrV2N6UDFkTFpGWGhNRVhPMlkyQWxwMGxwVWE4ZlZn?oc=5)
 
-## 【高】高雄鼓山登革熱群聚再增1例 累計12例防疫人員也染疫
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：高雄鼓山登革熱群聚再增1例 累計12例防疫人員也染疫
+## 【低】結業潮︱火炭AEON $12蚊店結業限時7日全場半價 1公斤裝白米低至$6/蟑螂公仔$10
+- 類別：蟑螂及室內害蟲；地區：未註明
+- 摘要：結業潮︱火炭AEON $12蚊店結業限時7日全場半價 1公斤裝白米低至$6/蟑螂公仔$10
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[壹蘋新聞網](https://news.google.com/rss/articles/CBMif0FVX3lxTFBOOGh6akF3U0pEcGVLT0c2d2ZPMk1LVEZmdUNSdzhiMm91YlZxQlB0aUZKb2l6ZGVjN01pd3I2THNNUUp1YlpVZ1RuXzhjcXJYTTZmZGJaal9YVkFLLWtwUDFjSFlVWnIzZkRBM21uMm4wVUE1b0VkX3k0YWRYWG8?oc=5)
+- 來源：[香港經濟日報HKET](https://news.google.com/rss/articles/CBMixgNBVV95cUxNWTk0UktkaV9qVFJzZ0lxa1dncG1sYlZoUUFjaVJPRE11cVJIZVhQRDRwUGw4U3Bkd1NJUDhJb2lnd0hXQmMyVjY4Ym0tUFdSLWJ2MW9FQ1RXY2lmaGZ2dVppR1NNcVhYWFFuOHZoLUhvRkFRU01iYXI5cGtiQmlOcnZXMDN4YXljVTUybFB6OGdlbDdQLUpjU1Y3QXo5YlJvRzQ2bTNIanU0Q1dwc19yT0tuNHpZRk0zWVlUV3dOcmwzcGdsbkF4TkJjY0pnSHd6alNXMkhrcTFzX2ljZWRjSTdkYVMwdXlTdTViczA1ampOUTZ0RzJNVmRkb2V0d3JCZnlsRFdobmJWT1VkbjlsSzRvY1hjci1kNjM0U0ZHMU5oc2l2RkVJMGJOVk90aGFOeUV4MERzWFJmWmxzLWprVVdYVE1SRU44ZW43b2RWX0RqblNDbFViY25jZUl3eXpWaEZCaTRvWUVNS3E5ZWsxblRqUXlEcENsYTVHa3dfMHo0N2hueVZTQmVsT0hEUXdaTmpnYjVwZHU0bmZzTmRxYUE3RzRtd1E5cWRrY3VsVGUwYlBTNlpBSGpmcDBVc1MzNkJfb2ln?oc=5)
 
-## 【低】Nanoimprint fabrication of mosquito-eye-inspired hydrophobic metasurfaces | Newswise
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：Nanoimprint fabrication of mosquito-eye-inspired hydrophobic metasurfaces | Newswise（共 2 個來源報道）
+## 【低】水曱甴
+- 類別：蟑螂及室內害蟲；地區：未註明
+- 摘要：水曱甴
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[Newswise](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ1ZhbkVLY1E3T1B0MHdaUVZrazNUOE5QSGtKQ3lGbXNuR25sX1h0SlJTcUtxXzFkNFhocEFKanQ2dE41UE02MU1OSFhJZmlMVHpDNTlNeGl5U04ydDVHVVR2ZFpLaUxXMVl4Zk91b1BfaTNvc3FsMXRFTmx3QzdxX0dQaWs1Zkw0MkMtTTluM05WUWxBZGpNaU4yRFhsams5X2hhWXZvUUJ4RlnSAasBQVVfeXFMTWdWYW5FS2NRN09QdDB3WlFWa2szVDhOUEhrSkN5Rm1zbkdubF9YdEpSU3FLcV8xZDRYaHBBSmp0NnRONVBNNjFNTkhYSWZpTFR6QzU5TXhpeVNOMnQ1R1VUdmRaS2lMVzFZeGZPdW9QX2kzb3NxbDF0RU5sd0M3cV9HUGlrNWZMNDJDLU05bjNOVlFsQWRqTWlOMkRYbGprOV9oYVl2b1FCeEZZ?oc=5)；[Nanowerk](https://news.google.com/rss/articles/CBMib0FVX3lxTE1mSTNJdTN5c3FNZnRDU0ZBOFVGN2d6Zkp0bWRZRWVUOGdZdHVjRFVnbTZ0OTZ1eF84dDU4OENNc1FhV180SXBWWTh0VVJqT0lkaDhraHRIbVZYMnRkRDFRSFZ5dUZ4WGJCc1FEZDZuOA?oc=5)
+- 來源：[am730](https://news.google.com/rss/articles/CBMicEFVX3lxTE1BVVVJY25iUmtqSENOWURZT05ZTTNOWl9tS2lTaUhjN2ZYNVoyYTROdUtpRHNhVXo4WEhWbVZ4ZkhPdjd6X1hGbmVFUnItTWdvU1djV1BGM1J5N21zM1VvMEtBUWxfTmFOYnZUeko2RkQ?oc=5)
 
 ## 【低】曱甴粉變蛋白粉替身？ 網傳曱甴粉平價又可增肌😨
 - 類別：蟑螂及室內害蟲；地區：未註明
