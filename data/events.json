@@ -1,5 +1,34 @@
 [
   {
+    "id": "c98dd384689f",
+    "title": "疾管署調整國際旅遊疫情建議等級 印度孟加拉登革熱列第二級 日本泰國麻疹解除",
+    "description": "",
+    "first_seen": "2026-12-05T02:49:24+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "疾管署調整國際旅遊疫情建議等級 印度孟加拉登革熱列第二級 日本泰國麻疹解除",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zNW9OLWQtRWU3WTU2T1IxanFvZnlsYk9nM25HTDdyZ1FsOXBKcmRoUmNnX1IxZFRLQnpTc201dVlDR3JRQkVtelV2SEZZc1ZINnc?oc=5",
+        "media": "蕃新聞",
+        "published": "2026-12-05T02:49:24+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "categories": [
+      "蚊患及病媒疾病"
+    ],
+    "districts": [],
+    "priority": "高",
+    "priority_reason": "登革熱",
+    "summary": "疾管署調整國際旅遊疫情建議等級 印度孟加拉登革熱列第二級 日本泰國麻疹解除",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-05T05:56:11.390210+00:00"
+  },
+  {
     "id": "a3ed59faffe9",
     "title": "中證監首次徵求意見 統一「老鼠倉」認定罰則",
     "description": "",
@@ -135,6 +164,13 @@
         "media": "新城廣播",
         "published": "2026-12-04T10:48:00+00:00",
         "tier": "media"
+      },
+      {
+        "title": "香港增三宗登革熱 患者潛伏期曾訪馬爾代夫菲律賓等地",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9id3lrQ0lTYnpUM3NyYVJqbVVuMWFDMGROTHdTYzh2V1JPTHFiZUxaQWJBeEM2bzYyckJJdW1hRE02d3hYZlhMMVc1TnFIY3NXemU3QnNDZ3FwemZseVRsbHMzVzBnU3Z4MkNlaEJtRQ?oc=5",
+        "media": "www.hkcna.hk",
+        "published": "2026-12-04T13:43:00+00:00",
+        "tier": "media"
       }
     ],
     "needs_resummary": false,
@@ -145,11 +181,11 @@
     "districts": [],
     "priority": "高",
     "priority_reason": "登革熱",
-    "summary": "增3宗外地傳入登革熱 患者潛伏期曾到馬爾代夫、菲律賓及越南（共 2 個來源報道）",
+    "summary": "增3宗外地傳入登革熱 患者潛伏期曾到馬爾代夫、菲律賓及越南（共 3 個來源報道）",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-04T22:51:37.715927+00:00"
+    "updated": "2026-12-05T05:56:11.390210+00:00"
   },
   {
     "id": "235842b660f3",
@@ -229,6 +265,13 @@
         "media": "香港政府資訊中心",
         "published": "2026-12-04T09:30:48+00:00",
         "tier": "official"
+      },
+      {
+        "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYU1V6NUZPeE1mUnRYTFZ4LUoxODFXYUY3cmRkbG9KSzhQWjE5dm5mWW9IMEFrN0tiVzMyZU04bzFSUTNYcGlkXzJhSmhxVV81RWVXN3hLQXNVY2NkZ05fTTB2X29XMEI5MkFLaEJud2JfeEU?oc=5",
+        "media": "www.info.gov.hk",
+        "published": "2026-12-04T12:08:06+00:00",
+        "tier": "official"
       }
     ],
     "needs_resummary": false,
@@ -240,11 +283,11 @@
     "districts": [],
     "priority": "高",
     "priority_reason": "登革熱、基孔肯雅熱、本地個案",
-    "summary": "衞生署衞生防護中心（中心）今日（十二月四日）公布登革熱和基孔肯雅熱的最新情況。中心提醒市民不論是身處本港或前往受蚊傳疾病影響的地區，均應採取適當防蚊措施，避免被蚊叮咬，以預防感染蚊傳疾病。 登革熱 ——— 由十一月二…（共 2 個來源報道）",
+    "summary": "衞生署衞生防護中心（中心）今日（十二月四日）公布登革熱和基孔肯雅熱的最新情況。中心提醒市民不論是身處本港或前往受蚊傳疾病影響的地區，均應採取適當防蚊措施，避免被蚊叮咬，以預防感染蚊傳疾病。 登革熱 ——— 由十一月二…（共 3 個來源報道）",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-04T11:49:31.735375+00:00"
+    "updated": "2026-12-05T05:56:11.390210+00:00"
   },
   {
     "id": "d14962f4a782",
@@ -309,7 +352,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-04T22:51:37.715927+00:00"
+    "updated": "2026-12-05T05:56:11.390210+00:00"
   },
   {
     "id": "d8a5ce52e29d",
