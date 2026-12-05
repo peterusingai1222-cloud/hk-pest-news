@@ -1,6 +1,6 @@
-# 香港蟲害管理新聞每日摘要（2026-12-05）
+# 香港蟲害管理新聞每日摘要（2026-12-06）
 
-過去24小時共 14 個事件；高關注 4 個。
+過去24小時共 13 個事件；高關注 4 個。
 
 ## 【高】增3宗外地傳入登革熱 患者潛伏期曾到馬爾代夫、菲律賓及越南
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -78,13 +78,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[新城廣播](https://news.google.com/rss/articles/CBMilAFBVV95cUxPbHc2OWZoaW5Del84dWpndmxybTVHNTdhN0RzWXRHN2ZlN2pQeWtJTU5aTC1mMG1VX2dZc1M2MG15eWhpNnRZUmFia2tlbVhrTkM5cXlPQ2ZQQmNjVTlwYjBnODIyZWFIbk8zSGctbUJLMUp2SjlCbWtzQ2JGMXRRd0pPSl93ZXMzQmlXLXhqWUgxdHNJ?oc=5)
-
-## 【低】Hong Kong reports three imported dengue cases, global incidence rises sharply
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：Hong Kong reports three imported dengue cases, global incidence rises sharply
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[clb.org.hk](https://news.google.com/rss/articles/CBMioAFBVV95cUxOQUVSQ1l5UkV1Smhua29OaWhZOVU3Ynl5ZUdpTks4d29OVnppQ0VCMlQycWVUNHVZWG1ibEZvY01CN3o4QXNxTF8zbVZaMzNGS2pqYk9VZWxkR0hTX1B6VnNRNWplSld3YW1UZzhKQjdJMkMwOWlwTkNxaUlSZjUtbWZFRjZ1WjRZQ29USm56UGJEU2g3YnZOVHE2MHoxbkZ2?oc=5)
 
 ## 【低】婚禮老鼠！內地男子混入婚宴偷茅台紅酒 重返同一酒店欲再犯被捕
 - 類別：鼠患；地區：未註明
