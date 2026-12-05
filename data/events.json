@@ -1,5 +1,70 @@
 [
   {
+    "id": "107923402202",
+    "title": "蟑螂沖馬桶恐繁殖 環境部授1招滅全巢",
+    "description": "",
+    "first_seen": "2026-12-05T09:42:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "蟑螂沖馬桶恐繁殖 環境部授1招滅全巢",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxNnVyclotRWxzeVJoVm9zdGlzazlpZGJxdWg4eGZCM0ZteXlZZGJMTnVWRGxEQzdlcVg1S2ZoWWo3NVktcmhuLTRjamw0R21xQVBqNUEzeVc0VUhw?oc=5",
+        "media": "鏡週刊Mirror Media",
+        "published": "2026-12-05T09:42:00+00:00",
+        "tier": "media"
+      },
+      {
+        "title": "蟑螂沖馬桶殺不死蟲卵！環境部授滅全巢關鍵 「做錯1事」恐害藥效失靈",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5pT202cmd1NTdKYWptclFYdnhGcEdCV0NGTE5WMXFyOFE5UEJUcTZhOUhqN05pRHZxZGFFODcyY2VPRXZBaTNLSNIBTEFVX3lxTE9MRmpWbVFSa0E1c2xzNUpqWUJXbmhqdmd6RURLdk81Z1RBUVJTSkFkZW40U2R2TUlfWHlZWjNlNVVtTW02YWRMV0E0R0Q?oc=5",
+        "media": "三立新聞",
+        "published": "2026-12-05T09:42:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "categories": [
+      "蟑螂及室內害蟲"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "蟑螂沖馬桶恐繁殖 環境部授1招滅全巢（共 2 個來源報道）",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-05T11:41:18.091616+00:00"
+  },
+  {
+    "id": "8b4d3a1b478e",
+    "title": "清潔公司於青衣邨擺放恐怖老鼠夾 有白鴿慘遭夾死",
+    "description": "",
+    "first_seen": "2026-12-05T07:16:10+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "清潔公司於青衣邨擺放恐怖老鼠夾 有白鴿慘遭夾死",
+        "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQYmhFZ1JOMjdPQjdsRXJkWHF3NkJoVmJ0aFFjZ0dvTU5aTXYwb2U3dW96SGFubVBuUkNZQWZXWkNUekdLSF80V1RCSS0xaWs4UEp1R3l1LWkyc1Y4alI0bWg0WURSS25DcEJ5Y1FmeHYtT2dYZ19fdjctUUVfX2lGWG83aWJEdXhwcDdvTmZiV185T3lNaTVDM1BlcjVabDFyNG1GT2tWVXEtS2RsQTRQUkhaRnFLTDhTdmlpU1ZGckplOV9McWp1TVoxeGgxbTBNUUVMcFBBT2ZHaHVicHhkTTBXRXZXNkZsdm1iZ1RaLWtTQXdXZVhuaVh3eEYySmpwbXE2aER3TXdWS0JzWmV5MFFoWlJ3VjBtOHdqbF9iVzNIcmExYlFsR0ZTaHhEME1BbUVQVmY2Q2hWSkotTmx1YzBDMjg0c1dpTlA0LUoxZnJzTHdBOHpYdUJVWUU?oc=5",
+        "media": "Yahoo",
+        "published": "2026-12-05T07:16:10+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "中",
+    "priority_reason": "清潔",
+    "summary": "清潔公司於青衣邨擺放恐怖老鼠夾 有白鴿慘遭夾死",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-05T11:41:18.091616+00:00"
+  },
+  {
     "id": "c98dd384689f",
     "title": "疾管署調整國際旅遊疫情建議等級 印度孟加拉登革熱列第二級 日本泰國麻疹解除",
     "description": "",
@@ -229,6 +294,13 @@
         "media": "巴士的報",
         "published": "2026-12-04T09:30:00+00:00",
         "tier": "media"
+      },
+      {
+        "title": "CHP Reports Dengue and Chikungunya Cases; Public Urged to Prevent Mosquito Bites",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTXNsOEVyUVV5NkV1ejlqRXdveDZXNHFUVFNXNGRJLWg3dXZCMFhpRDRoRzZKOHdUZE1BMFRZSTRBeVRmMklUZmcxLXdIamMySUNMbFBGUUZqTzNDOUpMRGRjNUJieUpvV2QxWlBseWZEQlpVQWVvWEJiMlF6VW1KazVuRUtNTjVhcTBHQ1lwRGlwVDJhb1A2TlBCLUxlNTZ4NjB5Sm5lMkFyNWZ5dTVBTzdUNVZfSWJyaXlWeEc5ejBWOXlmZjlNS3p0MA?oc=5",
+        "media": "巴士的報",
+        "published": "2026-12-05T08:45:46+00:00",
+        "tier": "media"
       }
     ],
     "needs_resummary": false,
@@ -239,11 +311,11 @@
     "districts": [],
     "priority": "低",
     "priority_reason": "一般資訊",
-    "summary": "Hong Kong Reports Dengue and Chikungunya Cases; Public Urged to Prevent Mosquito Bites",
+    "summary": "Hong Kong Reports Dengue and Chikungunya Cases; Public Urged to Prevent Mosquito Bites（共 2 個來源報道）",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-04T11:49:31.735375+00:00"
+    "updated": "2026-12-05T11:41:18.091616+00:00"
   },
   {
     "id": "8d99d1709ab0",
