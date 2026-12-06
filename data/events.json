@@ -1,5 +1,37 @@
 [
   {
+    "id": "ca28ea40c65a",
+    "title": "沙田小區滅鼠行動@利安邨",
+    "description": "",
+    "first_seen": "2026-12-06T04:22:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "沙田小區滅鼠行動@利安邨",
+        "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQQnN5QWF3Z1FjYWsycmR0dHNPZVdsUGZ5LXhrYnE0ZjlvZ2hnMEFRMGo2cWVGNTFxN3JKNnd1N1dUQkNYQUpNRW5HcFRVcG5LZHprUWNtb1BrYy1sNnk5bWU3eUhQd0VyS1hOa2dRMnhnQlgxWi1tZEFYODQyMmZQV0h2MWxobjk0dE5aRDhwZW5sZURuRzFXMERBNjk2aU9UQXl1RWRPR2c0Uk0wOVV6UzlDdWdMckdnT0lKb0RiY2FUamM5cU5vbWhheGRDaWljb0ZlMmpxVWtLTWlQNUhXeEFSeHU2UGFHcjUwODB1dWhRT2VyTjJfSGlYSEhXSkdaaTl3WEdrektYamJRLXdfYVJkZmZMcEhjWlFZTWJnektqeEtsTnY1dTNrR19OSldGWVhudXEtM0V2eG1DLVNTVTB6eWxkb01MZGxF?oc=5",
+        "media": "堅料網",
+        "published": "2026-12-06T04:22:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "categories": [
+      "鼠患",
+      "政府政策及執法"
+    ],
+    "districts": [
+      "沙田"
+    ],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "沙田小區滅鼠行動@利安邨",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-06T05:55:25.581665+00:00"
+  },
+  {
     "id": "107923402202",
     "title": "蟑螂沖馬桶恐繁殖 環境部授1招滅全巢",
     "description": "",
