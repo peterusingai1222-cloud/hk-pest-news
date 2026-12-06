@@ -1,27 +1,6 @@
-# 香港蟲害管理新聞每日摘要（2026-12-06）
+# 香港蟲害管理新聞每日摘要（2026-12-07）
 
-過去24小時共 4 個事件；高關注 0 個。
-
-## 【中】清潔公司於青衣邨擺放恐怖老鼠夾 有白鴿慘遭夾死
-- 類別：鼠患；地區：未註明
-- 摘要：清潔公司於青衣邨擺放恐怖老鼠夾 有白鴿慘遭夾死
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[Yahoo](https://news.google.com/rss/articles/CBMi3AJBVV95cUxQYmhFZ1JOMjdPQjdsRXJkWHF3NkJoVmJ0aFFjZ0dvTU5aTXYwb2U3dW96SGFubVBuUkNZQWZXWkNUekdLSF80V1RCSS0xaWs4UEp1R3l1LWkyc1Y4alI0bWg0WURSS25DcEJ5Y1FmeHYtT2dYZ19fdjctUUVfX2lGWG83aWJEdXhwcDdvTmZiV185T3lNaTVDM1BlcjVabDFyNG1GT2tWVXEtS2RsQTRQUkhaRnFLTDhTdmlpU1ZGckplOV9McWp1TVoxeGgxbTBNUUVMcFBBT2ZHaHVicHhkTTBXRXZXNkZsdm1iZ1RaLWtTQXdXZVhuaVh3eEYySmpwbXE2aER3TXdWS0JzWmV5MFFoWlJ3VjBtOHdqbF9iVzNIcmExYlFsR0ZTaHhEME1BbUVQVmY2Q2hWSkotTmx1YzBDMjg0c1dpTlA0LUoxZnJzTHdBOHpYdUJVWUU?oc=5)
-
-## 【低】蟑螂沖馬桶恐繁殖 環境部授1招滅全巢
-- 類別：蟑螂及室內害蟲；地區：未註明
-- 摘要：蟑螂沖馬桶恐繁殖 環境部授1招滅全巢（共 2 個來源報道）
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxNnVyclotRWxzeVJoVm9zdGlzazlpZGJxdWg4eGZCM0ZteXlZZGJMTnVWRGxEQzdlcVg1S2ZoWWo3NVktcmhuLTRjamw0R21xQVBqNUEzeVc0VUhw?oc=5)；[三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5pT202cmd1NTdKYWptclFYdnhGcEdCV0NGTE5WMXFyOFE5UEJUcTZhOUhqN05pRHZxZGFFODcyY2VPRXZBaTNLSNIBTEFVX3lxTE9MRmpWbVFSa0E1c2xzNUpqWUJXbmhqdmd6RURLdk81Z1RBUVJTSkFkZW40U2R2TUlfWHlZWjNlNVVtTW02YWRMV0E0R0Q?oc=5)
-
-## 【低】Hong Kong Reports Dengue and Chikungunya Cases; Public Urged to Prevent Mosquito Bites
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：Hong Kong Reports Dengue and Chikungunya Cases; Public Urged to Prevent Mosquito Bites（共 2 個來源報道）
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[巴士的報](https://news.google.com/rss/articles/CBMi0wFBVV95cUxONGRacVFQWW1nbk43TV96LXYweGJhMUM4eEpDek1nQUZRUlVDM2VkSFJObWUteE9QVVZodnJlZG14MG8tdWtYaE5laVZwWnRUTW9RZTRSUkN5eUlrWDRWcTE4X1ZfbGJuOXdPMU5kR2w2aVROclhLQ3c3ZFdRSHlRTHc5S0V2UEhKNm82T1ZyVzlRcEJyZ3lCaE5yaU9PQ3EzWXlYVlU3RThRQzQwVExjLVlwX056SkdXZDNaTkF3VVlTZUpIN1hVeW00b1ZSOGJDVFdn?oc=5)；[巴士的報](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTXNsOEVyUVV5NkV1ejlqRXdveDZXNHFUVFNXNGRJLWg3dXZCMFhpRDRoRzZKOHdUZE1BMFRZSTRBeVRmMklUZmcxLXdIamMySUNMbFBGUUZqTzNDOUpMRGRjNUJieUpvV2QxWlBseWZEQlpVQWVvWEJiMlF6VW1KazVuRUtNTjVhcTBHQ1lwRGlwVDJhb1A2TlBCLUxlNTZ4NjB5Sm5lMkFyNWZ5dTVBTzdUNVZfSWJyaXlWeEc5ejBWOXlmZjlNS3p0MA?oc=5)
+過去24小時共 1 個事件；高關注 0 個。
 
 ## 【低】沙田小區滅鼠行動@利安邨
 - 類別：鼠患、政府政策及執法；地區：沙田
