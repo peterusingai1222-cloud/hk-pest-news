@@ -1,6 +1,13 @@
 # 香港蟲害管理新聞每日摘要（2026-12-07）
 
-過去24小時共 2 個事件；高關注 0 個。
+過去24小時共 3 個事件；高關注 0 個。
+
+## 【低】網上熱話｜30歲中三學歷男友慘遭裁員欲轉行做殮房服務員月薪$29K 女友質疑：曱甴都驚點搬屍體？
+- 類別：蟑螂及室內害蟲；地區：未註明
+- 摘要：網上熱話｜30歲中三學歷男友慘遭裁員欲轉行做殮房服務員月薪$29K 女友質疑：曱甴都驚點搬屍體？
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[am730](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVZjZmQmVfOEJBaGR2R2hkajVaa2lWc0c1eWhoZzZpUGN2YVdNYXNGbGV1blpGVlVnc1UwY1NCZWJQcmpubThFeTBDSmY1dmFYU1E?oc=5)
 
 ## 【低】美狠母獨留6童在家被捕 雪櫃遭上鎖不給吃喝 屋內曱甴遍地亂爬
 - 類別：蟑螂及室內害蟲；地區：未註明
