@@ -1,7 +1,122 @@
 {
-  "generated": "2026-12-07T11:44:37.502615+00:00",
-  "count": 185,
+  "generated": "2026-12-07T22:58:57.883267+00:00",
+  "count": 190,
   "items": [
+    {
+      "id": "8d1cc1bc5a67",
+      "title": "黃樂是燕子還是白蟻",
+      "summary": "黃樂是燕子還是白蟻",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "白蟻及木材害蟲"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-07T22:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "黃樂是燕子還是白蟻",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVX0lVeTBySDhyMklJWWtNb0dXaFRmUXhISVQtTGppWDcta2pNVjV5Ul9wbXJZbmtrTUg1dFQyYkZKWTV5T1ptSlVZc3hWaFRrUUdkeF96TjN6c2xtRDY3enJidDE4R2t0?oc=5",
+          "media": "上報",
+          "published": "2026-12-07T22:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "a3ccf50053b5",
+      "title": "中三學歷男友失業應徵29K殮房員港女潑冷水嫌「見蟑螂都尖叫」 網民反撐：有擔當- 港聞",
+      "summary": "中三學歷男友失業應徵29K殮房員港女潑冷水嫌「見蟑螂都尖叫」 網民反撐：有擔當- 港聞",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蟑螂及室內害蟲"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-07T13:40:54+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "中三學歷男友失業應徵29K殮房員港女潑冷水嫌「見蟑螂都尖叫」 網民反撐：有擔當- 港聞",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFMlF5RnlpcFp2clN1LU9NVzB1S0pVcEJGRUFHa0N0YVc3Z043aDg4TFFQQVpWelZWTGZ1d1g3bG02RGNMaGFmXzBsWkNlS1RCN1NXMEpvZnp3UDBHX3dBbkdOMVZNbWdDbTYyVmNqS2pZTEJfVWVRNTB3?oc=5",
+          "media": "dotdotnews",
+          "published": "2026-12-07T13:40:54+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "51828a8b9a22",
+      "title": "高雄本土登革熱今日＋0 防疫團隊鼓山區清除廢棄回收物2400公斤",
+      "summary": "高雄本土登革熱今日＋0 防疫團隊鼓山區清除廢棄回收物2400公斤",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱",
+      "districts": [],
+      "first_seen": "2026-12-07T12:58:47+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "高雄本土登革熱今日＋0 防疫團隊鼓山區清除廢棄回收物2400公斤",
+          "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPcDMzSW1uTlBsamJNOUJRMnhrcUNFQnUwYzhiRlFramwzRFZ5cmJGdzRYTkE3QkhSVG9mTS1uRk90U3QxcUFSb3hNV0NIanNCUDllY1J2ZVFUUU5zMzFNQzkwVGVDRnFpQWNRUll4QnlPaWlFODlORWRGNmN5bjR2Y3FBWl96ZGZTaXBOLUdHdDJibGE4dEtCNFY4SEZzUkp5VlgxOTdZRHVEYklGQ2FSdDY0b0Q4MHdETGhjR3JLSnNiSy1feDFvc0p4VnE0THZLeWE5R0ZETi1iam9DS0hGdE5TVGxKX19CNUtzbjh3REk5VUV1Z1NuUWYyMkdWRWJYWmYwVE9JWFpoUUw5dlNwX09oeVdOdW1PYXZZOTVtaEdyQWlYRFVyX3UyNjhseVRIMDB2NE1aRUgyelowRTJPTmRhb0R3N1pGLW1FdGcxWDVsZ0s1SnNhbjVlRnVtbnlBX21CWXlkSk54clhRT3Rv?oc=5",
+          "media": "LIFE 生活網",
+          "published": "2026-12-07T12:58:47+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "0e98c7d4e851",
+      "title": "Groups urge bee relocation over insecticide as urban sightings surge",
+      "summary": "Groups urge bee relocation over insecticide as urban sightings surge",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "技術及藥劑"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-07T12:52:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "Groups urge bee relocation over insecticide as urban sightings surge",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONnNGMHFETXA0U2xISlk5S29LcUNuMEtGTjhVTGp3UGxLdUEzRXZwd0dEeGJBeTdqeW9CVE9EbWlHeHFZZ1l3UXRKYk5XUUNqTXl1WExCX1RzMDFGdXB0M0VLd2FhcDlfdndxblNGSlhicmlvNnlvRFI2MG1ibEMza0NFbnpyaS1zRzk3dFBpdnFabERua2c?oc=5",
+          "media": "TVB",
+          "published": "2026-12-07T12:52:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "c46107e72ed9",
+      "title": "中國成功將四隻老鼠送入太空進行無線腦電活動監測任務",
+      "summary": "中國成功將四隻老鼠送入太空進行無線腦電活動監測任務",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-07T12:07:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "中國成功將四隻老鼠送入太空進行無線腦電活動監測任務",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WdUNpSGo5a2JNcHV1NGxxaUkwRzZuTld1RHJYcy13T3R1SEJfT091ZTl5SUZteHJMajFmQlp1WHg0Nmw2Z1Q4TklianptcEpxY0lRWDMySG0?oc=5",
+          "media": "Techritual",
+          "published": "2026-12-07T12:07:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "c806d417a601",
       "title": "網上熱話｜30歲中三學歷男友慘遭裁員欲轉行做殮房服務員月薪$29K 女友質疑：曱甴都驚點搬屍體？",
