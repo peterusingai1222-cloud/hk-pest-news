@@ -1,6 +1,13 @@
 # 香港蟲害管理新聞每日摘要（2026-12-07）
 
-過去24小時共 1 個事件；高關注 0 個。
+過去24小時共 2 個事件；高關注 0 個。
+
+## 【低】美狠母獨留6童在家被捕 雪櫃遭上鎖不給吃喝 屋內曱甴遍地亂爬
+- 類別：蟑螂及室內害蟲；地區：未註明
+- 摘要：美狠母獨留6童在家被捕 雪櫃遭上鎖不給吃喝 屋內曱甴遍地亂爬
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[香港01](https://news.google.com/rss/articles/CBMivgNBVV95cUxPTy1IS05UdGNkSGNjMVFIRlUzTnhXOG5Kd1lNZlhqa1V6NVBmd2RacmxUVDlyY2VldGRwOFNnVXh0MjRxODJPNlVWSjJSUnYtQzBnb19VbWVxZ3diVlhtcTRpd3pVakFKM1hjZzdpczNydjVTQW1tTDU4djRmZ0NPNDJzeklXdllGNU1mVGR1NWUxSmhQNVRSeDFlN01zYWctNndKN2VDZ3o1OXdMUUMyeGhtRHhUaVExMEM1UWhITzliZW9aLWJtbEJsNEszaVUxczlqVUlKMl9kbG5yaUN3QzhPaUN2ek13aTZRSXd0TW9HcXJQX1l4bnFHOEdtMk16STVuQXZaOWU1NmJDUzloXzI2NzRSN2pvV0lCSXpvNVIyUUFhdkhldEhuaktQQ3dxejBnWUN5OHQ1MDlHV3dUU2ZzQ0RlLTFQTTc1c1JEbEdVM3RXQjBfLTR4cWRaUGtrWlJSVEFlUlV6eFM5RkJ4M0V6X0xMeVZ4eWd6cmRFWkJKYzV6TG9xbUJvc09UeFFGdnI2Z3RqNW5vQXZfUENRQmtORGZ5Qjl3dXh2cmJrLW1pbDh1Z3VNc2hGUnRYZw?oc=5)
 
 ## 【低】沙田小區滅鼠行動@利安邨
 - 類別：鼠患、政府政策及執法；地區：沙田
