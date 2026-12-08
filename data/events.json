@@ -1,5 +1,92 @@
 [
   {
+    "id": "da2d5f228e5c",
+    "title": "自助洗衣店疑現床蝨？返屋企前後3步防床蝨隔離衣物行李",
+    "description": "",
+    "first_seen": "2026-12-08T08:28:51+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "自助洗衣店疑現床蝨？返屋企前後3步防床蝨隔離衣物行李",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5SM3AxTm5yME9OMmQ0S2MtakxwelRJS0hSczNVTGhySzBKN2p6YkNUSl9sZGRDSXZfcEhHVWJPdzZXaUtKWFNMZngyZG8?oc=5",
+        "media": "新假期",
+        "published": "2026-12-08T08:28:51+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "categories": [
+      "蟑螂及室內害蟲"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "自助洗衣店疑現床蝨？返屋企前後3步防床蝨隔離衣物行李",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-08T11:47:50.705515+00:00"
+  },
+  {
+    "id": "7fc1d76fcedb",
+    "title": "冬天也別大意！國內2起登革熱群聚尚未解除 暖冬恐助病媒蚊繁殖",
+    "description": "",
+    "first_seen": "2026-12-08T04:49:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "冬天也別大意！國內2起登革熱群聚尚未解除 暖冬恐助病媒蚊繁殖",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBrVDN3cnFwcGtZZ1gzTE9MUnNFVEsxMHptcURsRElJTXRWbk5CTzFmYVNrWkQ2dEo0TVJ2TE1PX1lXdnJJV084OWNTLUVrd2ZiMXZzaU1sS0Z2Mm15aTRlakdPUF8wS0dXUFc5UzFtMENIa3YxZ09Ic3l5LWF1QQ?oc=5",
+        "media": "壹蘋新聞網",
+        "published": "2026-12-08T04:49:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "categories": [
+      "蚊患及病媒疾病"
+    ],
+    "districts": [],
+    "priority": "高",
+    "priority_reason": "登革熱",
+    "summary": "冬天也別大意！國內2起登革熱群聚尚未解除 暖冬恐助病媒蚊繁殖",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-08T11:47:50.705515+00:00"
+  },
+  {
+    "id": "3ecf8cb8d8f1",
+    "title": "足球場驚見「老鼠亂入」 球員一腳踢飛慘吞紅牌- 社會",
+    "description": "",
+    "first_seen": "2026-12-07T22:30:30+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "足球場驚見「老鼠亂入」 球員一腳踢飛慘吞紅牌- 社會",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2TFZxanVwYk8tYnk0M2swX2p2RzdmQ0lXZzdhYW91ZF9wX1VtOFdxeENGNFZ2akl0M0F1TnhkcjR4YUZlZG1TSkQ4LXlycXBiMXZKUW9VakV5QXpFaU93d295NHowQVdrLTVzRUZ3?oc=5",
+        "media": "中時新聞網",
+        "published": "2026-12-07T22:30:30+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "足球場驚見「老鼠亂入」 球員一腳踢飛慘吞紅牌- 社會",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-08T11:47:50.705515+00:00"
+  },
+  {
     "id": "8d1cc1bc5a67",
     "title": "黃樂是燕子還是白蟻",
     "description": "",
