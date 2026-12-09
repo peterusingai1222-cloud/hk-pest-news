@@ -1,7 +1,54 @@
 {
-  "generated": "2026-12-08T22:56:24.218748+00:00",
-  "count": 197,
+  "generated": "2026-12-09T06:38:52.831485+00:00",
+  "count": 200,
   "items": [
+    {
+      "id": "33616a23d0a0",
+      "title": "天氣轉冷市民應注意健康",
+      "summary": "衞生署今日（十二月九日）表示，由於本港氣溫將顯著下降，市民特別是重點人群包括長者、長期病患者、戶外工作人士、孕婦、嬰幼兒和兒童應採取適當措施，保障健康。 長者和長期病患者 ———————— 一般而言，長者皮下脂肪較少…",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "技術及藥劑",
+        "政府政策及執法"
+      ],
+      "priority": "高",
+      "priority_reason": "熟食",
+      "districts": [],
+      "first_seen": "2026-12-09T04:45:00+00:00",
+      "tier": "official",
+      "sources": [
+        {
+          "title": "天氣轉冷市民應注意健康",
+          "url": "https://www.info.gov.hk/gia/general/202612/09/P2026120900360.htm",
+          "media": "政府新聞公報 RSS",
+          "published": "2026-12-09T04:45:00+00:00",
+          "tier": "official"
+        }
+      ]
+    },
+    {
+      "id": "982ffe886e3a",
+      "title": "邁克爾·伯裏稱比特幣為“老鼠藥”，並做空派拓網絡和 CrowdStrike，後者因後量子加密擔憂而估值走高",
+      "summary": "邁克爾·伯裏稱比特幣為“老鼠藥”，並做空派拓網絡和 CrowdStrike，後者因後量子加密擔憂而估值走高",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-09T01:46:54+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "邁克爾·伯裏稱比特幣為“老鼠藥”，並做空派拓網絡和 CrowdStrike，後者因後量子加密擔憂而估值走高",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rLUtIOEZCb2h2NXg3NXBZN1RKVFY3LTJKb1d0dEZLcjd6VHVDR3l0LUtpYTd4MTU4M0p6Y21DTDQ3X1VmaEFoT0FCci1MdmlrSDRCN3pR?oc=5",
+          "media": "Longbridge",
+          "published": "2026-12-09T01:46:54+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "ca1c052b6d25",
       "title": "旺角通菜街渠蓋老鼠東張西望 途人反應各異影片引大量留言",
@@ -71,6 +118,29 @@
           "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxQU1B6QnFIV0w1ekZPOUFlS1oxYmdJTnNHUDFLSWZGYm40ckNUdVU5RlFjY25EOGtsRVVjSVNEVHBOV00wdWQ4MTZtYmdLZXZrWEJBeUYyZmpMMG90d3YwdktEdWM0M3FyLVh2alMxZUNaZFpqMmtDWDhGam1sVVhnbHByemFEd1dKOWJPdFZmUXNRWkItb2ctbm1ZN25UUk1EZWx1ZFhpZXhoaDhDQ2J5V2c0YWZpVlZ6RnVzay13eFJhMjhfbENOT19vSUlmSm1ycHVCaWRuRl93bFo4RGd2UjJRUkdRQ0J3QWVMQzMyalFZb3lwN2Z2emZyN1RZTU5fbWxwRVFoYUNzMDFHdjNDT3VYd2hoU2ZodkU3cmoySVlDX1pHbjl3Tnd1SnRfVDhnZjRNTWdsS3VtZ3NVYlM1cEphOGJTUUxsREJFcG10RTNibUNla0pJX0dicEFaUGdGTGtmWmVzdnk5N096NEdZOHRUcmdvT2NhSktsM2ZJVUNDaDFLSUFtUjhIQ1JvTHlnbGtrQzFiSDFYa2x0ZlNURTBSVzJ5am1VaE5YODJRS3pJQ3NWZHljdkxTc1Z5Z3dLWUNLdGJsTk8?oc=5",
           "media": "星島頭條",
           "published": "2026-12-08T19:15:04+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "e920152911a9",
+      "title": "白晝街頭「老鼠橫行」 圍板垃圾堆成溫床",
+      "summary": "白晝街頭「老鼠橫行」 圍板垃圾堆成溫床",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-08T18:50:07+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "白晝街頭「老鼠橫行」 圍板垃圾堆成溫床",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOXVrWVhCSUtHbFdtaWtBZXlMWG9lTWNTMHhoTXc3S0RtMloxTXFLOE1oOWItZUFJQ09uY1Y5T2hydVBmSFExQUlvWnA4XzBteEt3RnhBNm56VTNEeExpT3d6eF9ldVJTb3pXd19GaFBZNFl6UVpaTlpyeXVJRVg1LXAzYlhTQ0FGSERn?oc=5",
+          "media": "on.cc東網",
+          "published": "2026-12-08T18:50:07+00:00",
           "tier": "media"
         }
       ]
