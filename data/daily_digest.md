@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-09）
 
-過去24小時共 11 個事件；高關注 2 個。
+過去24小時共 10 個事件；高關注 1 個。
 
 ## 【高】天氣轉冷市民應注意健康
 - 類別：技術及藥劑、政府政策及執法；地區：未註明
@@ -9,19 +9,19 @@
 - 狀態：已發布
 - 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/09/P2026120900360.htm)
 
-## 【高】冬天也別大意！國內2起登革熱群聚尚未解除 暖冬恐助病媒蚊繁殖
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：冬天也別大意！國內2起登革熱群聚尚未解除 暖冬恐助病媒蚊繁殖
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTFBrVDN3cnFwcGtZZ1gzTE9MUnNFVEsxMHptcURsRElJTXRWbk5CTzFmYVNrWkQ2dEo0TVJ2TE1PX1lXdnJJV084OWNTLUVrd2ZiMXZzaU1sS0Z2Mm15aTRlakdPUF8wS0dXUFc5UzFtMENIa3YxZ09Ic3l5LWF1QQ?oc=5)
-
 ## 【低】黃樂是燕子還是白蟻
 - 類別：白蟻及木材害蟲；地區：未註明
 - 摘要：黃樂是燕子還是白蟻（共 2 個來源報道）
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[上報](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVX0lVeTBySDhyMklJWWtNb0dXaFRmUXhISVQtTGppWDcta2pNVjV5Ul9wbXJZbmtrTUg1dFQyYkZKWTV5T1ptSlVZc3hWaFRrUUdkeF96TjN6c2xtRDY3enJidDE4R2t0?oc=5)；[LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XanZLZDlNQVVYc0pOdHE5cWRlQ3ZvaU1ObVZZM1NsREVGX0hfSnhvSEg2OTBxdHl0OHNGNWJodWRDOW5oWTVkMlBhbUplYUVncVpkZDZn?oc=5)
+
+## 【低】東張西望跟進｜炮台山姨姨徒手擒鼠夾住老鼠全過程一覽街坊睇到拍爛手掌- 東張+
+- 類別：鼠患；地區：未註明
+- 摘要：東張西望跟進｜炮台山姨姨徒手擒鼠夾住老鼠全過程一覽街坊睇到拍爛手掌- 東張+
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[myTV SUPER](https://news.google.com/rss/articles/CBMirARBVV95cUxPcm4xYzVUcGZQamdXWk9tSFI0ZUNwVmw1QzRkWW5NdjhWQWhVc0ROSTBCQkRZdUFLZWtqZzg0Ykg0ckNYQU9zYXh3ejQxeXlHcG5MTktodDFsSE5faGFiczJfT1YzaXlIZ1BTcVhmU1FlbWowSncyUE5UcVQyYnFtRjdmc1pZVmtxTFp1S1RwcmFTS2xwOUxlcnB3YlFiTS1WQ2h1a2dpQy1yRUw5WFJTMlowOXlZWUs5UGVRakEzTFN4UjRwYmJ5Y2NLdl9IWDF0ZFZkY2pUQWNNM0I4WHEzRXRMR0xDTGFIb21YSHBkZmEtRkZkcVI2bFBqSmVsenZtdFJ2UkwyeW13UmpsZkZoc2NSTDlENFhGQUl4LUp2OW1oU29BR3dKYndVeFFMYWRSYXpidmRsOXRhQ09haC1FMldrSTkxeVR1emNwWWh0Z01JMExlNnNzUUhyeXhYRW00dXNoNllvbExfSFNtdjd2UjBiQUR2cFZQeFItdFNJc19KazFCMDJZelVaRnl3NkY3YkhIQXh2MEpOdTdLZmV4VllDM2FHLWttWGkyWDlkS1BGUndtVnhRNEdTM3R5SXc0dzViZktWWDlleC1tOEh6aVhtOUN0Z1RNTnItdjJ6VmNxa19wUTJZU1FHQ2lYcnRmbU85VGxQSDM0TlVwOGJTbnpzWFBuTUZQMWlnYVUzcWt5QlJKNi02SEo3TXcwMFR3UVYyNnExX3hnc3Uy?oc=5)
 
 ## 【低】邁克爾·伯裏稱比特幣為“老鼠藥”，並做空派拓網絡和 CrowdStrike，後者因後量子加密擔憂而估值走高
 - 類別：鼠患；地區：未註明
@@ -71,10 +71,3 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[新假期](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5SM3AxTm5yME9OMmQ0S2MtakxwelRJS0hSczNVTGhySzBKN2p6YkNUSl9sZGRDSXZfcEhHVWJPdzZXaUtKWFNMZngyZG8?oc=5)
-
-## 【低】足球場驚見「老鼠亂入」 球員一腳踢飛慘吞紅牌- 社會
-- 類別：鼠患；地區：未註明
-- 摘要：足球場驚見「老鼠亂入」 球員一腳踢飛慘吞紅牌- 社會
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFA2TFZxanVwYk8tYnk0M2swX2p2RzdmQ0lXZzdhYW91ZF9wX1VtOFdxeENGNFZ2akl0M0F1TnhkcjR4YUZlZG1TSkQ4LXlycXBiMXZKUW9VakV5QXpFaU93d295NHowQVdrLTVzRUZ3?oc=5)
