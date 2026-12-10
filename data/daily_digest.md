@@ -1,6 +1,20 @@
 # 香港蟲害管理新聞每日摘要（2026-12-10）
 
-過去24小時共 6 個事件；高關注 2 個。
+過去24小時共 10 個事件；高關注 4 個。
+
+## 【高】十一月份全港白紋伊蚊誘蚊器指數進一步回落
+- 類別：蚊患及病媒疾病、技術及藥劑、政府政策及執法；地區：未註明
+- 摘要：食物環境衞生署（食環署）今日（十二月十日）公布，十一月份全港白紋伊蚊誘蚊器指數為百分之二點一，較十月份的百分之二點九為低，反映食環署及相關政府部門加緊採取防蚊及滅蚊行動，令本月的整體蚊患情況較上月進一步改善。 十一月…（共 2 個來源報道）
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/10/P2026121000394.htm)；[香港政府資訊中心](https://news.google.com/rss/articles/CBMickFVX3lxTE13MXpacW1weGNWZllORnpiSUMxeUhQWUhsY0lleWJiQzEtTWI5cV9HWXJsQ2h5ZFo2a2cxSENHRHl2LS1KRUJBSVRteEZOUUdwaHQ0cGxQZHVZajl1c0stZ0hwaW52WU1lZUFVSmRzQ0Z1dw?oc=5)
+
+## 【高】新北食品公司鼠患風波引學校食安疑慮 新北市府：複查合格、嚴查校園供餐安全
+- 類別：鼠患；地區：未註明
+- 摘要：新北食品公司鼠患風波引學校食安疑慮 新北市府：複查合格、嚴查校園供餐安全
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[台灣好新聞](https://news.google.com/rss/articles/CBMi9gNBVV95cUxOUjl2UHAyOGpaejlHeFpuY2xoSDdjTUxxTkEydzVUTXVFZ1lycE5LaUZFckc5TTFlV0RiN2hVLUZVbXVtNHFESGJQelVENm1qcm9weGs5RlhLMzVkNGN2MmNKZkxoY1BZTjlXZ1l0cUxHNlpkVmdMemVEUUpqd1ZSTHdRdno4dy1uX0ZIOHRHbkM5UzV1VnMzc0ZpOHVyZlN4VHpyUFlNbU9aWUdoY0hCVGFvLVgxVkc0bk55dFhubERYMUpaMGltUWJHcnZMaXQ4enJicWw3NVV6bWJLZUhFc29CSnJiX3pSOS1OdFN5YU5uOUxwVkN3V3I1d0g0b1N5a0syYzRrckhmTjlqUXU5RWFaUG5ZLUstRHo5Ml95c0E3TmJoOHZaRGxETHhDc0xXOHlfN2dRdWpYX2NNUE5nZFNnZ1pyblFrRzNESWtPLVVMeF9SNXJxVjZWRk1VWjhCWjRKMkdyeUVkQkNkbjBqNE5UMVl6Uk16SVdCXzVjbGRrR0ZGME1GSDhNU1NUclZCNk9GSjZjWjQzQ3VOZmZjQmVxZlJVSFhveWJmaVVGdE5jTjAzcXlQdnllU3dLdG1iQkxORVNqdnRSR19qaU5keG9lcjZZZmlsSksyOElQQ1BhTDVlMlYtMEw0VFNBRHhYUEs4al9B?oc=5)
 
 ## 【高】入冬仍有本土登革熱病例！疾管署示警：超強聖嬰恐增加疫情傳播風險
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -15,6 +29,27 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[www.twjinmedia.com](https://news.google.com/rss/articles/CBMi3gJBVV95cUxQQlplMkhFTF9ZYndrTUdJX3ZsVlREdGpUYlVvMVBwaXp2ZGxuMWVRbDRmZVN2RG5PV0owa25hNExqSldDZzB3YjJxSDFfMDhTanVsS2RFc0I4eHdxOGZvVTlkaHRQNk00N3ZERXJ5c05TM2tKLW1YODJKdDdqWXBYR2kwelRTVzV5ZlliNS12Rjd1UHpIaG5yYzZ0MjY5M252WjJfcFdSOEhpYkVHTm1SSk05cWJUR2JtQlBqN2lYUW1WV2UxcVlVSHhhU1pmU3hSWWdJN2ZrTjdqVVlFVWhvdFZXRDVqV3p1RndCS0JNY291UjJtTzhQU0VaQ19OOU5XdnNlTEpjeUZPczh6bk9lZ3p0SzlvdWFPbGZ5S01HM01kS1VXVGNJVkQyNDlXcTdiWkgxRWJJdjA2dW9aSlpNd19XNFpydklEQ042RGkwdlZBanZlUXpRQVZOdTVDdw?oc=5)
+
+## 【低】網傳國泰航班有床蝨 網民紛爆中招經歷 即睇防蝨自保手冊
+- 類別：蟑螂及室內害蟲；地區：未註明
+- 摘要：網傳國泰航班有床蝨 網民紛爆中招經歷 即睇防蝨自保手冊
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[星島頭條](https://news.google.com/rss/articles/CBMihANBVV95cUxOZ2pKVDNCUFRhcExHeXNCTmtfcExxN0lHeFVzU2pQM3lKSTE5NGMxNmNaYlFGMkhmUUNFWkhCWndLRjJpSGw0ZnJnb0hyRTE0LWR0UjlwcVAyUlR4SmlEYl9jVUdWS3VFYzJKdndYWktxQ3lBX2U1UWNMZHdBNUxSWjE0OU56dmM0SkVMSkxPRFAweTBGU3dxYWRPUnZSR3RzaDdxOS1sSW9wb2ZGV05IVHVJanNxM19TczIxUEtLRVhkWWFrRzNueGMyZ0phTEs1MG9FdGNCWFY1d3g4YWZNVlo4Z2p3aFRrRmNvZ1lzb2Y4U2JxVnpzdVB1VFFzcUdJaGZzelFkUnRwYmRlSUZFN01yZTBoZHpMS040MnpwNWM4NDdGU1pmUmpKNEVUbUhoTExZYTFrdzc2amtjU3FncDA4U0dLWXJqYWEzY2wyQzNJVk5PNzQ5QlJvUWJPR1VacHJFdDVycFR4Nmc2eDJXcUgtOGNOTHlzT3Q4ZnFqbXdtSmRR?oc=5)
+
+## 【低】Tamarac IHOP Faces Follow-Up Inspection After Inspector Finds Rodent Droppings and Flying Insects
+- 類別：鼠患；地區：未註明
+- 摘要：Tamarac IHOP Faces Follow-Up Inspection After Inspector Finds Rodent Droppings and Flying Insects
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[Tamarac Talk](https://news.google.com/rss/articles/CBMif0FVX3lxTFBIQ051UkozVmYxN0hpeUtRVE1zSGJGWi1tbnphMXJ3eTBMdnI2Wk9yV2NyREFOdUxUaU14MXJvVG9WZ1ZaSEtmT0xadE8xLS1JTFN3MkxzYzFKakh0ekNRemc3S1dCREJ4dldGMjU0UjBtLUk1bExKR0hHYmlldlk?oc=5)
+
+## 【低】Hong Kong's November mosquito index falls further, all areas below alert level
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：Hong Kong's November mosquito index falls further, all areas below alert level
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[China Labour Bulletin](https://news.google.com/rss/articles/CBMinwFBVV95cUxQYktQRGdyaHA1NUFRQ1pHYVMtenVlamVCWGFrNWhLVzR5eUdpYjJ0eDB2Yk1Oam1fRGh4djhReUJHUVd1TmpfUUV3bFE3VGxLSURzcFRfUWhEYlY3VEVoVWhOa1REOGdlY291Y0V1YTFINnVDb3NBdTdTXzVfMnlYVWo3TzJXXzNWeEJBTHA5WUNwbDllNS15eEs5dlVEUHM?oc=5)
 
 ## 【低】港女搭飛機驚見枕頭藏床蝨！手背慘被叮咬多名網民曾中招惹回家：無再去過旅行附外遊防蝨+處理方法- 東張+
 - 類別：蟑螂及室內害蟲；地區：未註明
@@ -36,10 +71,3 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[東方日報](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQalpTRlRtdUw4eUhnQ3NhbDNkWmZBek9aTllveG9fUEhGdkFTWWh6QlRGb0xwMjl6SFVGMDA4UXVabXl4RnpXZVEzc2tPSzhtazZPaFd0X1N1YWJRVXduZlBpN1l4d3NJT0hPU1poUnNWbU9uYU9va1JUTjFmNDJJUDFyRkUweDJOcUx1UjN3MER6bkxfTFpLM2NnSEU3MmJSMHYzTUd0TDQzeUdzQ0lITE5YcWlDSU5DdjREemFQYWNTUjZFNXk4aDJFMFU3YmN1TVpJbUlWdWgyMTgwb2wzb053LU1MQ1ZYc2I0dnpYTEhmMkJLcS16QXlSR2xGeHhkT2k2cURoOTBKRzB6RHIzdXpiNGFsR0lIUjhIXzFIS0RsbDZEZUg2MFVR?oc=5)
-
-## 【低】東張西望跟進｜炮台山姨姨徒手擒鼠夾住老鼠全過程一覽街坊睇到拍爛手掌- 東張+
-- 類別：鼠患；地區：未註明
-- 摘要：東張西望跟進｜炮台山姨姨徒手擒鼠夾住老鼠全過程一覽街坊睇到拍爛手掌- 東張+
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[myTV SUPER](https://news.google.com/rss/articles/CBMirARBVV95cUxPcm4xYzVUcGZQamdXWk9tSFI0ZUNwVmw1QzRkWW5NdjhWQWhVc0ROSTBCQkRZdUFLZWtqZzg0Ykg0ckNYQU9zYXh3ejQxeXlHcG5MTktodDFsSE5faGFiczJfT1YzaXlIZ1BTcVhmU1FlbWowSncyUE5UcVQyYnFtRjdmc1pZVmtxTFp1S1RwcmFTS2xwOUxlcnB3YlFiTS1WQ2h1a2dpQy1yRUw5WFJTMlowOXlZWUs5UGVRakEzTFN4UjRwYmJ5Y2NLdl9IWDF0ZFZkY2pUQWNNM0I4WHEzRXRMR0xDTGFIb21YSHBkZmEtRkZkcVI2bFBqSmVsenZtdFJ2UkwyeW13UmpsZkZoc2NSTDlENFhGQUl4LUp2OW1oU29BR3dKYndVeFFMYWRSYXpidmRsOXRhQ09haC1FMldrSTkxeVR1emNwWWh0Z01JMExlNnNzUUhyeXhYRW00dXNoNllvbExfSFNtdjd2UjBiQUR2cFZQeFItdFNJc19KazFCMDJZelVaRnl3NkY3YkhIQXh2MEpOdTdLZmV4VllDM2FHLWttWGkyWDlkS1BGUndtVnhRNEdTM3R5SXc0dzViZktWWDlleC1tOEh6aVhtOUN0Z1RNTnItdjJ6VmNxa19wUTJZU1FHQ2lYcnRmbU85VGxQSDM0TlVwOGJTbnpzWFBuTUZQMWlnYVUzcWt5QlJKNi02SEo3TXcwMFR3UVYyNnExX3hnc3Uy?oc=5)
