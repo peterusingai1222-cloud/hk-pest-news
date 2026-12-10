@@ -1,6 +1,13 @@
 # 香港蟲害管理新聞每日摘要（2026-12-10）
 
-過去24小時共 8 個事件；高關注 2 個。
+過去24小時共 6 個事件；高關注 2 個。
+
+## 【高】入冬仍有本土登革熱病例！疾管署示警：超強聖嬰恐增加疫情傳播風險
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：入冬仍有本土登革熱病例！疾管署示警：超強聖嬰恐增加疫情傳播風險
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5MnFud3JCTEhTTmg0QnJHbElMVDFrUFkwN3VrRmJqeVZzU3FvVUNxSjVDSkpwWS1KLUpFVDY5M0RzZmV0MXBrWWhfTWlqcjFzR1VzdXhn?oc=5)
 
 ## 【高】南台灣晨報》高雄新增5例本土登革熱台南綠鬣蜥獎勵爆爭議、屏東議長之爭升溫- 最懂妳的女性風格誌
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -9,12 +16,12 @@
 - 狀態：已發布
 - 來源：[www.twjinmedia.com](https://news.google.com/rss/articles/CBMi3gJBVV95cUxQQlplMkhFTF9ZYndrTUdJX3ZsVlREdGpUYlVvMVBwaXp2ZGxuMWVRbDRmZVN2RG5PV0owa25hNExqSldDZzB3YjJxSDFfMDhTanVsS2RFc0I4eHdxOGZvVTlkaHRQNk00N3ZERXJ5c05TM2tKLW1YODJKdDdqWXBYR2kwelRTVzV5ZlliNS12Rjd1UHpIaG5yYzZ0MjY5M252WjJfcFdSOEhpYkVHTm1SSk05cWJUR2JtQlBqN2lYUW1WV2UxcVlVSHhhU1pmU3hSWWdJN2ZrTjdqVVlFVWhvdFZXRDVqV3p1RndCS0JNY291UjJtTzhQU0VaQ19OOU5XdnNlTEpjeUZPczh6bk9lZ3p0SzlvdWFPbGZ5S01HM01kS1VXVGNJVkQyNDlXcTdiWkgxRWJJdjA2dW9aSlpNd19XNFpydklEQ042RGkwdlZBanZlUXpRQVZOdTVDdw?oc=5)
 
-## 【高】天氣轉冷市民應注意健康
-- 類別：技術及藥劑、政府政策及執法；地區：未註明
-- 摘要：衞生署今日（十二月九日）表示，由於本港氣溫將顯著下降，市民特別是重點人群包括長者、長期病患者、戶外工作人士、孕婦、嬰幼兒和兒童應採取適當措施，保障健康。 長者和長期病患者 ———————— 一般而言，長者皮下脂肪較少…
+## 【低】港女搭飛機驚見枕頭藏床蝨！手背慘被叮咬多名網民曾中招惹回家：無再去過旅行附外遊防蝨+處理方法- 東張+
+- 類別：蟑螂及室內害蟲；地區：未註明
+- 摘要：港女搭飛機驚見枕頭藏床蝨！手背慘被叮咬多名網民曾中招惹回家：無再去過旅行附外遊防蝨+處理方法- 東張+
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/09/P2026120900360.htm)
+- 來源：[myTV SUPER](https://news.google.com/rss/articles/CBMiuAVBVV95cUxNVTRjaTJmcUZ5TUZqTmtsYTBIWlEtamZscHVzNE9Tb2tOM3Bzbmw1MmphNW1xMzJxUWlnVk0yR0pKbm1sZUhtb0RkT19yQlNSNTZycGUwemVlSVZnV2ppaERveFVlaEY2SXRVSlpMWlVDUHNuWm9xNVNaV01xdkxObE9oTjN0WEt1NXFhRWhHSXZOV05KQWxKVU1uR3FQeHlmbXNweXY5NFZkNWxYR20tbGd1NFRuQ3pBckNtaEJlZ09KbWphMmtnejQyMFhFblJHb3U2Q2V3VVI4cWU0ZW1jWTE2bEcxeUdESDA1Qjg0U05VMWxmNFRPTl95Mm02UndlM2xELWxEUFdMc0E2dFZ6NWR4Q09JVEZ2UkJRWEN6ZTRXYnhJb3E4amtldnFkbDdpSmYteXdPMzBJc3Q0WFJENEJZbFZPbl9mU2xjMW56aTg3UlctOGlacTZRSGh3M2luXzkwcGdtS0w3a1psMjlGNnB1dldTUVBaNkt5TEduMFFrS0t5T3ViclNQRkt5NnVOT0tFS1hFNXJDcldNYThfTkgzaUFJeDhnbGx0Q0g3NWtPcV84dUtTNlI0ajZiYlY4azk5VlUtbEtVWUc4RE9seC1JbzBhX0tfbVE4dm5JVjM2VjFjb09MTTJoS082WUppaG1yMXBoMko1SUtHT3lCc29uc2ZvbFhWT3pnMkFCSFQtREFENmpGdDVsSFhsNlBnd0k3YWlBWmU1a3hVYmZvWTFzLUJmaUc3WDN4RTd4Tlg2WUJDM09FT29INTZVdzRXNXk1ZVdYTDBiTkZlZ3pfWVZPaC0zQ2pwQUg4VFpxTnU5R3dJRVM1YjJVQlE0Z0dIVExmSzRwUXZvMmdSaEI3Um1ZRC1pQmE5YVBEYzFYQ1VnVkZYZXVrM1o5MFNYX3ZudURzZ3NmZDA?oc=5)
 
 ## 【低】老鼠竟識開樽蓋偷食鷹嘴豆 東莞男子用盡方法與牠鬥智鬥力半個月終捕獲
 - 類別：鼠患；地區：未註明
@@ -36,24 +43,3 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[myTV SUPER](https://news.google.com/rss/articles/CBMirARBVV95cUxPcm4xYzVUcGZQamdXWk9tSFI0ZUNwVmw1QzRkWW5NdjhWQWhVc0ROSTBCQkRZdUFLZWtqZzg0Ykg0ckNYQU9zYXh3ejQxeXlHcG5MTktodDFsSE5faGFiczJfT1YzaXlIZ1BTcVhmU1FlbWowSncyUE5UcVQyYnFtRjdmc1pZVmtxTFp1S1RwcmFTS2xwOUxlcnB3YlFiTS1WQ2h1a2dpQy1yRUw5WFJTMlowOXlZWUs5UGVRakEzTFN4UjRwYmJ5Y2NLdl9IWDF0ZFZkY2pUQWNNM0I4WHEzRXRMR0xDTGFIb21YSHBkZmEtRkZkcVI2bFBqSmVsenZtdFJ2UkwyeW13UmpsZkZoc2NSTDlENFhGQUl4LUp2OW1oU29BR3dKYndVeFFMYWRSYXpidmRsOXRhQ09haC1FMldrSTkxeVR1emNwWWh0Z01JMExlNnNzUUhyeXhYRW00dXNoNllvbExfSFNtdjd2UjBiQUR2cFZQeFItdFNJc19KazFCMDJZelVaRnl3NkY3YkhIQXh2MEpOdTdLZmV4VllDM2FHLWttWGkyWDlkS1BGUndtVnhRNEdTM3R5SXc0dzViZktWWDlleC1tOEh6aVhtOUN0Z1RNTnItdjJ6VmNxa19wUTJZU1FHQ2lYcnRmbU85VGxQSDM0TlVwOGJTbnpzWFBuTUZQMWlnYVUzcWt5QlJKNi02SEo3TXcwMFR3UVYyNnExX3hnc3Uy?oc=5)
-
-## 【低】邁克爾·伯裏稱比特幣為“老鼠藥”，並做空派拓網絡和 CrowdStrike，後者因後量子加密擔憂而估值走高
-- 類別：鼠患；地區：未註明
-- 摘要：邁克爾·伯裏稱比特幣為“老鼠藥”，並做空派拓網絡和 CrowdStrike，後者因後量子加密擔憂而估值走高
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[Longbridge](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rLUtIOEZCb2h2NXg3NXBZN1RKVFY3LTJKb1d0dEZLcjd6VHVDR3l0LUtpYTd4MTU4M0p6Y21DTDQ3X1VmaEFoT0FCci1MdmlrSDRCN3pR?oc=5)
-
-## 【低】白晝街頭「老鼠橫行」 圍板垃圾堆成溫床
-- 類別：鼠患；地區：未註明
-- 摘要：白晝街頭「老鼠橫行」 圍板垃圾堆成溫床
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOXVrWVhCSUtHbFdtaWtBZXlMWG9lTWNTMHhoTXc3S0RtMloxTXFLOE1oOWItZUFJQ09uY1Y5T2hydVBmSFExQUlvWnA4XzBteEt3RnhBNm56VTNEeExpT3d6eF9ldVJTb3pXd19GaFBZNFl6UVpaTlpyeXVJRVg1LXAzYlhTQ0FGSERn?oc=5)
-
-## 【低】自助洗衣店疑現床蝨？返屋企前後3步防床蝨隔離衣物行李
-- 類別：蟑螂及室內害蟲；地區：未註明
-- 摘要：自助洗衣店疑現床蝨？返屋企前後3步防床蝨隔離衣物行李
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[新假期](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5SM3AxTm5yME9OMmQ0S2MtakxwelRJS0hSczNVTGhySzBKN2p6YkNUSl9sZGRDSXZfcEhHVWJPdzZXaUtKWFNMZngyZG8?oc=5)
