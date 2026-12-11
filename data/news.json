@@ -1,7 +1,131 @@
 {
-  "generated": "2026-12-11T06:35:26.216759+00:00",
-  "count": 214,
+  "generated": "2026-12-11T12:12:42.102938+00:00",
+  "count": 220,
   "items": [
+    {
+      "id": "f9db177b0445",
+      "title": "衞生署過去一周錄得兩宗外地傳入登革熱個案 兩人曾到越南",
+      "summary": "衞生署過去一周錄得兩宗外地傳入登革熱個案 兩人曾到越南",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病",
+        "政府政策及執法"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱",
+      "districts": [],
+      "first_seen": "2026-12-11T11:23:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "衞生署過去一周錄得兩宗外地傳入登革熱個案 兩人曾到越南",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SRXV3R19TakZpbHdJbkZIMHdJM0IzaE1kS1hFclBZSnlVTm4tSXhWcEpEZTc0aWpGRDZxZXRtdDlFVUs2OEJaV1R2TUxOMjAybFpXVDhLa2JXZ3dmcml5MVNFNk5Xa1JZQVhHUnVKaw?oc=5",
+          "media": "香港電台新聞網",
+          "published": "2026-12-11T11:23:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "d078674904d8",
+      "title": "再錄兩宗傳入登革熱 患者均曾到訪越南",
+      "summary": "再錄兩宗傳入登革熱 患者均曾到訪越南",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱",
+      "districts": [],
+      "first_seen": "2026-12-11T09:47:04+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "再錄兩宗傳入登革熱 患者均曾到訪越南",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMFpLeUFRdkg2ODNtUFI4U0lqN09XUHFzT0lwSVNQZFIxSnNtT2Z2VTZJM2g3MlZvNnhxZ2FPMk4zbE94UV9GQm9qTkR3aEFxVnplVEw1WWNOLTJ5cGhUcDBTdkFzN0E3SW1PUEhZM3dxVl9YenYwQUN4WklSMWtOb0V3RjdLdDZ3MG5J?oc=5",
+          "media": "on.cc東網",
+          "published": "2026-12-11T09:47:04+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "121d80c0377a",
+      "title": "Hong Kong Reports Increase in Dengue Fever Cases, Urges Public to Prevent Mosquito Breeding",
+      "summary": "Hong Kong Reports Increase in Dengue Fever Cases, Urges Public to Prevent Mosquito Breeding",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-11T09:30:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "Hong Kong Reports Increase in Dengue Fever Cases, Urges Public to Prevent Mosquito Breeding",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdVVCVDliemVUUEpTcGlVNTRJTFdidTk4UjFDRFo5S1puVG5GYXNuN2g1Zm1yTFU3STdFQThVZkhOX0RVbUhCYTdDZUVHb3V1R2F2alhGd29RVDN2NjVwQkdyYnJIdXpEdTdPUkhzejA3LWwwLTAzR3p4VVB6UW5GbW1MS1RPQUFlMzZ2eU5mTm9sVTRMYUdndnRIa2VnalFfa3dtTjBHdUdzNnY1SHRsNW9YREZGWVczWnBlVGpfcHhNMFdqc0hSRGVBeVhRMU5xdjJjYS04aXFWZw?oc=5",
+          "media": "巴士的報",
+          "published": "2026-12-11T09:30:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "8d99d1709ab0",
+      "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+      "summary": "衞生署衞生防護中心（中心）今日（十二月十一日）公布登革熱和基孔肯雅熱的最新情況。中心提醒市民不論是身處本港或前往受蚊傳疾病影響的地區，均應採取適當防蚊措施，避免被蚊叮咬，以預防感染蚊傳疾病。 登革熱 ——— 由十二月…（共 2 個來源報道）",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病",
+        "政府政策及執法"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱、基孔肯雅熱、本地個案",
+      "districts": [],
+      "first_seen": "2026-12-11T09:30:00+00:00",
+      "tier": "official",
+      "sources": [
+        {
+          "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+          "url": "https://www.info.gov.hk/gia/general/202612/11/P2026121100364.htm",
+          "media": "政府新聞公報 RSS",
+          "published": "2026-12-11T09:30:00+00:00",
+          "tier": "official"
+        },
+        {
+          "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jdUloazZQbDNlLXpoT29PU2FWZmdSQVF6Rno3aFg2Wml5TUxXNHM1dTY3UHQ4aVV6QVk2V04yYm1iZEpSMVUyclR4akVrYjdsNWM3aGZta1pyYWloQjVBSXZQWkpidDJKSmVFTTExTWlwUQ?oc=5",
+          "media": "香港政府資訊中心",
+          "published": "2026-12-11T09:34:43+00:00",
+          "tier": "official"
+        }
+      ]
+    },
+    {
+      "id": "fe935bc00d88",
+      "title": "東莞辦公室老鼠開瓶蓋偷零食 杜先生花半個月始捕獲",
+      "summary": "東莞辦公室老鼠開瓶蓋偷零食 杜先生花半個月始捕獲",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-11T07:53:30+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "東莞辦公室老鼠開瓶蓋偷零食 杜先生花半個月始捕獲",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPUmJEbno2ZGV3LXdBdW9uRWdLWXJRUFlTS29aaDE2X01Gbk5yOFEtd3hWMGViZS1GQWt5RnY2SGtHRUxZXzFISFVkcHJYMlpHTXhDSTZ4dDZfMFhiZ1dzSzZCUWszeVBMaGZseGpYcUNnaXhWa1JCWE5sZFVfbWM1bXU3NEpYUDV3WmtXMkZpM3ZvejhnZEFCa1R5TVJoYl83Q0xQenF2YlBESkl1SHBRd3VxQWhMaFJQd2lFYUNMd0NoX0FrOFFzaF9tWGViWlI2WWZ6RFVILTUxNVR2NnRiclRiRkp1cTBxWXBqVFJJWkN3a24tdllCTmFFek1VbTl6U0tLR3F1amFTbmd3UVoxN1lTOGtDSUszUktF?oc=5",
+          "media": "新假期",
+          "published": "2026-12-11T07:53:30+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "60b598bcd29e",
       "title": "日本床蝨地圖出香港版即瘋傳！網民睇完心驚驚：決定放防蟲餅先出發...",
@@ -44,6 +168,29 @@
           "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOWnh6b29vcTktOGoyeUtGLXZiODhUeWI2LWEydVlNVTJCNEpQV1hGNDRnem45ckhCdjNtei1mWm1MRWI3M3JIanBRMFFNOFZGb0xRczB1MEl6U0tJd2FNZDA5WmRPU0NsZnBKWUxzbzBjWUwwZk9jejY0YWMwRHRqNUkwd0RZa1BtNTlqN25RYmtOLUVURWZVWGZSWVNKM1ZNbFJtZGRoY2VlRFhpN19HcjRiY2hJcmRLbnhYVUEyaWN3aEpMa0s5bS1landPM1hpV2FQSHAwN2owaFR2ZUlJVDUybUtyTm5xN3g5Ry1lNVZnYlItaEFGdTk2RzZTN19oQ1dmTnp1VjNDUzlMUzNaZ2RsVG1sYU1rV3RUTWpTRUV6Wl9hbERuQTU4MVVzS2UwX2ZDa2ozQ2w4M3VoMjFlQXRQNnZTRUEzTkM5RXg4UVhPQ205TmdPMk1BUVh6bHk3OFhxem9VVVB3NXB0UjIzX2NGT3BlU2sydmhfVGZiMVdZcGs5VFhrdnM1Ny1kTGlNZjdQX1Y2ZEZlS0N2cjhIU09Lb1JxaVJEMkxkUlpQc1I1a1U?oc=5",
           "media": "香港01",
           "published": "2026-12-11T05:00:43+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "b00edf780050",
+      "title": "中三學歷男友慘遭裁員欲轉行做殮房 女友質疑：曱甴都驚點搬屍體？",
+      "summary": "中三學歷男友慘遭裁員欲轉行做殮房 女友質疑：曱甴都驚點搬屍體？",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蟑螂及室內害蟲"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-11T03:30:11+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "中三學歷男友慘遭裁員欲轉行做殮房 女友質疑：曱甴都驚點搬屍體？",
+          "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPYXp6WWh3NUNyUXFrZXlGVWtKb2RkWnZ1NVM2ZWhpbG5zaHVCcjZHS3QwVlJQLVBkOVJtamZTNFQ0UGlUWHoxaE5seExEUXU2X1oybndnS0w1cE13US14UVYxc1VTTk5nNkJBTzViVHVXbEwzLURTQTR5R3F2bkRLUy12MGJyZHFwOUJwaWdxT3NZLWFyQURHUEVfc09uVmtfbGVXclNoTHF2MWEwNkRRWXVtaEpJM3JkNHBmOXp4S3UxeERfSmpLMDF6X3VHRzBpVnlFWDJXcWN1aWRHbTNDMjVFNkMxS0lCbmVUVlNyRDY4QldTNHpFX0JScGpySW5BV214ekhaR0VuYmpfa3lPeEZfNVBMVGRWWkN5bVpRTHVyWkt4emF1OUtXd1ZGRUFiUUNzQU5ybzdQSU9vai1vUkZDV3k0UzRHVzg0Rkt3bV90bm92OVRkQVJENEtoTkJxNVI3Y2hsbXJVblJBUVB3?oc=5",
+          "media": "巴士的報",
+          "published": "2026-12-11T03:30:11+00:00",
           "tier": "media"
         }
       ]
@@ -127,7 +274,7 @@
     {
       "id": "7176000e14e5",
       "title": "新北食品公司鼠患風波引學校食安疑慮 新北市府：複查合格、嚴查校園供餐安全",
-      "summary": "新北食品公司鼠患風波引學校食安疑慮 新北市府：複查合格、嚴查校園供餐安全",
+      "summary": "新北食品公司鼠患風波引學校食安疑慮 新北市府：複查合格、嚴查校園供餐安全（共 2 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -143,6 +290,13 @@
           "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxOUjl2UHAyOGpaejlHeFpuY2xoSDdjTUxxTkEydzVUTXVFZ1lycE5LaUZFckc5TTFlV0RiN2hVLUZVbXVtNHFESGJQelVENm1qcm9weGs5RlhLMzVkNGN2MmNKZkxoY1BZTjlXZ1l0cUxHNlpkVmdMemVEUUpqd1ZSTHdRdno4dy1uX0ZIOHRHbkM5UzV1VnMzc0ZpOHVyZlN4VHpyUFlNbU9aWUdoY0hCVGFvLVgxVkc0bk55dFhubERYMUpaMGltUWJHcnZMaXQ4enJicWw3NVV6bWJLZUhFc29CSnJiX3pSOS1OdFN5YU5uOUxwVkN3V3I1d0g0b1N5a0syYzRrckhmTjlqUXU5RWFaUG5ZLUstRHo5Ml95c0E3TmJoOHZaRGxETHhDc0xXOHlfN2dRdWpYX2NNUE5nZFNnZ1pyblFrRzNESWtPLVVMeF9SNXJxVjZWRk1VWjhCWjRKMkdyeUVkQkNkbjBqNE5UMVl6Uk16SVdCXzVjbGRrR0ZGME1GSDhNU1NUclZCNk9GSjZjWjQzQ3VOZmZjQmVxZlJVSFhveWJmaVVGdE5jTjAzcXlQdnllU3dLdG1iQkxORVNqdnRSR19qaU5keG9lcjZZZmlsSksyOElQQ1BhTDVlMlYtMEw0VFNBRHhYUEs4al9B?oc=5",
           "media": "台灣好新聞",
           "published": "2026-12-10T11:21:35+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "新北食品公司鼠患風波引學校食安疑慮 新北市府：複查合格、嚴查校園供餐安全",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tZlFwNFpXT083OFNDRkpaTmQza29CWWlGRmE1YU5QZ3A2b24tb0haYU5EUXdrYkpjOE9FMlNQSlhTS3VTaGllSjJTUHRxSjVYaHc?oc=5",
+          "media": "蕃新聞",
+          "published": "2026-12-10T23:06:26+00:00",
           "tier": "media"
         }
       ]
