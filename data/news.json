@@ -1,7 +1,77 @@
 {
-  "generated": "2026-12-11T12:12:42.102938+00:00",
-  "count": 220,
+  "generated": "2026-12-11T23:04:31.970933+00:00",
+  "count": 223,
   "items": [
+    {
+      "id": "d30ff6224587",
+      "title": "行人路擺多袋垃圾變老鼠飯堂 兩鼠出沒覓食 狂奔竄往店舖｜有片",
+      "summary": "行人路擺多袋垃圾變老鼠飯堂 兩鼠出沒覓食 狂奔竄往店舖｜有片",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-11T20:38:44+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "行人路擺多袋垃圾變老鼠飯堂 兩鼠出沒覓食 狂奔竄往店舖｜有片",
+          "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOWnAzVVgtcEdlVnVaRXVnNjhCZ2FuNUZFaG1OczZMOGZCaE9fMmpsWnludzZ6UnVWcVNMZU9yTW9SMU5EM2NkR19ua3NyU2RNcDB6LTJWeG43RHBGQkVxcnVNZjJOM0FES3g2MGNrNlQ0Y1g2VGdQdENSTFRZazdZNmdwaWRWYldDZTRoMklSUE1FeHdfa3hWTG5NNkJGb2RwMUVSajVLeDIxa2g5ekRFNjN0WmVmWUs3ZXNUX1B4Z2FjVWpNYzdRVGVjT0lYekRfNVBSRzQ5TW5LWThZT25qLWtUX1lFQmF5aEhVMEdVeDFQSHp5eVJnbXQ1Vm8tZ0w3eGlvM3E1VUZBOXFCWEMwYy1WOVpYcmpiQ2NNczRlQU1oelgxdXpwNWF1SjlpN08tLVlETFVod2ROajRPYjdUN0R3U2RGUW9PVk9fT3JzTnFjSDBGaWhXMEp6ci1YTlhLV3dVSDQ4OGF3NTEzbGpQZlg3RG1QV0tLdHpEREJ6c0dRUHVwbmhEanRJMzdyT3A4dzhfd2Q3X1g1RVh0bHpiVmVOay1jdw?oc=5",
+          "media": "香港01",
+          "published": "2026-12-11T20:38:44+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "aa2677f3113b",
+      "title": "國泰航空台北返港航班疑有床蝨咬乘客 國泰指檢查沒發現蟲害跡象",
+      "summary": "國泰航空台北返港航班疑有床蝨咬乘客 國泰指檢查沒發現蟲害跡象",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蟑螂及室內害蟲"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-11T15:10:37+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "國泰航空台北返港航班疑有床蝨咬乘客 國泰指檢查沒發現蟲害跡象",
+          "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQd3Q2dUo4UHlBZXFoeXpLMGNMN0puaGZFNVdUSzd2c0JFbmFWbTdQa2xZaElkTlFsZW9Tbkx6NjliZ2k3YnJEZ2VTWHhfdXVrQXZZU05va09lTXlIYUlwTjVmSXBhb2tYclAybjA5WnRjbzFRMVFjU1NWUTRKeXpFSHMwOE9wYkxJV0wzVFM2dFRwZUoyZXFPNElRWWVaaHlVQ2JzNUVkYkgzeDJzRFNqMEJ4aUx2dnNpODV3WXI1WWZNTk9Vc2VfR3FvdmZlOWFJVXpfQnNfVm52ZXhneVQ1V0tlby1HaUhCU0lieE1mV1l3UUpicER4VDVhWXc3NzFRY3pCTFhCWDdjLWVpLXVpcW41dVJkWEo5QnB0OWVYSkhxWVJVTDB5RGt0c0ZsalgzcUw2bUVnQmFHdFRLeThYSWY4NW5zUjRuR2xKbGxmMTdEdWhLTjBUMnU2TG9JMTBzR001SHhOOHNDREFlU2N6RmJLbDc0cXhUU0tDc2dLVEN6LXA0NHhrYlN0YU1nUHFMNmM1QzZ6N1dfTldrdjJfdWJXaDNtQ0ZrZVFhaTcwbUtralVwV08zcE56RUpMaXRTcGhoVEdKdC1jRDB1cEF2NEZtNA?oc=5",
+          "media": "香港01",
+          "published": "2026-12-11T15:10:37+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "22bef33f6531",
+      "title": "衞生署一周接獲兩宗登革熱輸入個案 患者潛伏期曾訪越南",
+      "summary": "衞生署一周接獲兩宗登革熱輸入個案 患者潛伏期曾訪越南",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病",
+        "政府政策及執法"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱",
+      "districts": [],
+      "first_seen": "2026-12-11T12:50:30+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "衞生署一周接獲兩宗登革熱輸入個案 患者潛伏期曾訪越南",
+          "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQR2wzVnU2SU5nUE9BX3ZXWGc3OWdJOGVLbk1saXExQVNSWlVSMXVTb3BRWlhYWUxJM2ROQV9IQVJpYmQ0MUc0MjkzVjRLM3F3eXhjZ3RVNHFYajZYUkRCM2luN0ZtTTd3S3p6X0Z6cjFRbVl3ODdCYzRVellIelh1N2dISWtia082TTRuSDJMeThNQXF1VXpidlZfZ3hhZUF5bTUwUG5qUVZNV3RwOTF5SVlFbmhoenpWa2VPNmkzYzVPZXV3Z00tUHRZcEhOYTM5NXc0SG1qTHRnelVhMFVhNThqQW1uXzlfM0NTa2lCMUlQc3RpN3M4ZGJ5c2NqUXV5WURDdm9WX1pxUkJXSnNVY01UOUFMckhNMjlEVm5YLUg3VVRCQkE4d0F1NkpkNlB5ZGZURU5iU25COUVyVTBkVHBWNk0yWnF4OVdrc1k3TkVoU2o2NVVHZXc4clJ1V2M1cC00STBuZHRWcUcxNThJ?oc=5",
+          "media": "巴士的報",
+          "published": "2026-12-11T12:50:30+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "f9db177b0445",
       "title": "衞生署過去一周錄得兩宗外地傳入登革熱個案 兩人曾到越南",
@@ -52,7 +122,7 @@
     {
       "id": "121d80c0377a",
       "title": "Hong Kong Reports Increase in Dengue Fever Cases, Urges Public to Prevent Mosquito Breeding",
-      "summary": "Hong Kong Reports Increase in Dengue Fever Cases, Urges Public to Prevent Mosquito Breeding",
+      "summary": "Hong Kong Reports Increase in Dengue Fever Cases, Urges Public to Prevent Mosquito Breeding（共 2 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "蚊患及病媒疾病"
@@ -68,6 +138,13 @@
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdVVCVDliemVUUEpTcGlVNTRJTFdidTk4UjFDRFo5S1puVG5GYXNuN2g1Zm1yTFU3STdFQThVZkhOX0RVbUhCYTdDZUVHb3V1R2F2alhGd29RVDN2NjVwQkdyYnJIdXpEdTdPUkhzejA3LWwwLTAzR3p4VVB6UW5GbW1MS1RPQUFlMzZ2eU5mTm9sVTRMYUdndnRIa2VnalFfa3dtTjBHdUdzNnY1SHRsNW9YREZGWVczWnBlVGpfcHhNMFdqc0hSRGVBeVhRMU5xdjJjYS04aXFWZw?oc=5",
           "media": "巴士的報",
           "published": "2026-12-11T09:30:00+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "CHP Reports Increase in Dengue Fever Cases, Urges Public to Prevent Mosquito Breeding",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWTV1U1JURVRFMU9yTUw3U2NKd2lXMnVaMWlOMlYxWWFIZUptOHprX2hCS2VzdGQwR0hZOXI5ZmF4U0h1b0dGcW1YeFIxTXB6QnY3T2RvOHp1endaMWI2V2FpemNRZ0k5MGJUNmZWYTUzb2pIbXNKVE9uTXE0VkN0dHlSWTZmejJjdXQtTTVPQzBQSU9KWnBXUl9IZjhqR1FyX1JHOFdEWUR1X3JqNHp6cEN2UkVYZmhwZDZ5YnZzcVdFR0oycnRHTHJEZmItemMzOHc?oc=5",
+          "media": "巴士的報",
+          "published": "2026-12-11T15:00:14+00:00",
           "tier": "media"
         }
       ]
