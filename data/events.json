@@ -1,5 +1,63 @@
 [
   {
+    "id": "9743ae320122",
+    "title": "老鼠結伴夜繽紛 街頭覓食唔怕人",
+    "description": "",
+    "first_seen": "2026-12-12T19:53:09+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "老鼠結伴夜繽紛 街頭覓食唔怕人",
+        "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOQ1JSczdJei1wYjgyeFYzMHZ3Rmdib2k2Z2NEZU9TUERPblZybm1FUjVscWYxTnlXbXRkc2V2U3RySk9YUGF2UnYxajhPWnEyVG5RZUJkejlNZGV1MmJLeFNxRkJBUDBmY1FsREx6VGZnYzBrUDlHVksxSFU0MS1vNGpBWHQtejZ6NGIyd0dtWW1sU3hRbjYyM3JpMnpfUEVicmtOamVOX0pzWUJad0ZWOUs2QkE0a1FhRDJEQl9UTnJWenY1S2F1cDJuRGMwdHZZRW41Slhlajh2R1lKelBscjI3aTkydFl0OWMzekxQZ1R5WV9EZ1FXXzJqRk9udW0yQ1dkT2cyUEFqeVp0RElNRTBFZzE0YlVzbmw3bUNjaXVxbWxDYWxLU3UxOXdTUGlYaU1Wb3hYUFJUdFh5VkRFZnJYaWZsY2t0bkVxN0h3?oc=5",
+        "media": "東方日報",
+        "published": "2026-12-12T19:53:09+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "老鼠結伴夜繽紛 街頭覓食唔怕人",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-12T22:59:15.148560+00:00"
+  },
+  {
+    "id": "417d7aa601e0",
+    "title": "大鼠戊型肝炎｜病人潛伏期曾到柴灣兩商場 商家稱遇「天降老鼠」",
+    "description": "",
+    "first_seen": "2026-12-12T12:02:56+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "大鼠戊型肝炎｜病人潛伏期曾到柴灣兩商場 商家稱遇「天降老鼠」",
+        "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxPLTVJdzlVRXhKaXY4OGZPREwzamhVVk1scDlSSUM1eTBpMjJ5VHV4TGVOR1o4aldWZzJQRXl3VzU5ZlJTcVBhVlJpQ0k4YjZPeEV0ZmhyZWdSc2MyZnBxTVFUVGxWOG9ZOWYtUzlVdDdCVVNzby02RzZoTjNWckVYTlFJcVZRampjTGRGVG91Mkh3c01oN1l0R2dVWUpReXBoYkFTb082eVI5Q1RvcVVmbmlPZzNMVlc3Qm50em1BYk9MS0gzZ25QS1lHWWJxWmJ5bk5yRUo5R1JnQVRUNjlBSTVxSllITlp6bjFnOGFhWTAzd3NRd29RQm1UQVoxVFdrcWNKeUZMcHhlSDFyUnpuUEVSY2d3T0RWWGxlN1lVRTlYZEFjN2VrY3MzVFowbk5leHpHSXFsY0RFSi1SRmNybVc3YXhfc1lQMmNxVHoxMWZwS3Z0TVktTzV0M0RGTlJFLURXcGRJY01WUlduQ0F1QjNyd2syU3lpd1lnWXVBSDBrS284T2hINEg4OXFBWUIxZW9WT2hyWHlYWG45T01ZejR4Rzl5UE14X2FLU2phRUxWQQ?oc=5",
+        "media": "香港01",
+        "published": "2026-12-12T12:02:56+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "高",
+    "priority_reason": "商場",
+    "summary": "大鼠戊型肝炎｜病人潛伏期曾到柴灣兩商場 商家稱遇「天降老鼠」",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-12T22:59:15.148560+00:00"
+  },
+  {
     "id": "0733c954a339",
     "title": "東莞「神級老鼠」夜間「扭蓋」偷零食 網民：送牠上學｜有片",
     "description": "",
@@ -27,6 +85,35 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-12T11:53:35.208079+00:00"
+  },
+  {
+    "id": "0e9cc50f6cdb",
+    "title": "东莞“神级老鼠”夜间“扭盖”偷零食 网民：送牠上学｜有片",
+    "description": "",
+    "first_seen": "2026-12-12T10:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "东莞“神级老鼠”夜间“扭盖”偷零食 网民：送牠上学｜有片",
+        "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxNa2FIV2wteWVjV3JaWnU0MW9RR3dULU4zNm1xa0tDRVo0OExnT0NVZm1rSmNXWnlSSTRuSU5sNnFYYjBGUVlpazhMUF9kRHJKOHZVQWtnU1ZzZ2JoaUY2eW1SRnh0Nkp4LXVua2oySW1mUDNQakRFaG15bDR5YmRkR25jZno3dXpfdnZRYlFsQXZSbzN4RzVFaHNPRnVJQnZWSVBKMlo2X28wanJlQnpJMFdnZWdpVEc3ZWFEdkcya3djaFFKMDdvSnc3Nlo2SWdIWHRsMHZTWHhjWnpvX0VxSmszVjJfTnBfM21iaUxwLUxSWXg4SDY4NHl4SWhkdGsxclhpOFhwSTZfVnAweVZoV0dUeGlnU1U2UE1NTUtUSFlJZFhuV2J4RUVhdGNVLVVyV0RkUzl3YkUtWE5DMnlyQ0g5Um9INjRBSnBXVkdMQ1lzUDl1cEE4WWZIUmN5UENUdEY0aUEtU284VHpJbzhVVDJLdS1DX3ZKS25Kd3VELTI?oc=5",
+        "media": "加拿大都市网",
+        "published": "2026-12-12T10:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "东莞“神级老鼠”夜间“扭盖”偷零食 网民：送牠上学｜有片",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-12T22:59:15.148560+00:00"
   },
   {
     "id": "28a41555eff4",
