@@ -1,7 +1,125 @@
 {
-  "generated": "2026-12-11T23:04:31.970933+00:00",
-  "count": 223,
+  "generated": "2026-12-12T06:25:43.918983+00:00",
+  "count": 230,
   "items": [
+    {
+      "id": "6f11d25042a4",
+      "title": "「明廚亮灶」變老鼠直播 深圳外賣廚房無人煮 數分鐘後竟已出餐",
+      "summary": "「明廚亮灶」變老鼠直播 深圳外賣廚房無人煮 數分鐘後竟已出餐",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-12T06:20:32+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "「明廚亮灶」變老鼠直播 深圳外賣廚房無人煮 數分鐘後竟已出餐",
+          "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQOWg5cFJsQkh6Q3g1TUlvSlVER05tcE9aNjhmSGNIejByaDZXRzRPbS1sOXZVYWljWkE0TC0xMnQ1cnN0cGJuR09ieGhvS3lHZDBhall1THZmVEtPRXdLV3BTOGVsQllVd1B0NXN6MzNRU1liUTdSZ0xiOGFpT2NpNDRMUmxsb0FaMWs5NUNUX3JQaGJYb2tHRXVOUmpFZ3lXeWRkbU9RR2w0M2M3V1VBcjc5bEJKVk54WDdDbEV4RWNSRkhWMUN6cTF5OFpHVlhUZGtKckxBdjNYNjVQamstVkpDaEJJUEFtWUVWR0FJZ29LMTh0Y21id2pqc0VYRHdJbGJwNW1DUkxVZ0pOX25oQ2hhSW16dnFjVnhLbURXT01TQWhBcVdBd20zdU1QSWEwaXhlVEcxS2NJTDRkZ1A5dGw2YzlYQTQwVEQxbjk4cHROQQ?oc=5",
+          "media": "i-CABLE",
+          "published": "2026-12-12T06:20:32+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "0eaf3da3d751",
+      "title": "Chai Wan woman contracts rat hepatitis E as rodent traces found in four eateries",
+      "summary": "Chai Wan woman contracts rat hepatitis E as rodent traces found in four eateries",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-12T06:04:49+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "Chai Wan woman contracts rat hepatitis E as rodent traces found in four eateries",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmxuRjJtNDMyX3dYZXBqa3NCZjZvcDdFejNzMEpPaUxhVDJMSkhObl9Cc3pKN3Nab2dJMk9jOEo0eUhYSkViNmprNjdsZ2Q4Y1prWjVQamFxemI3LUJLSWFGcEtTT3g2d2lOUUlVT1J1VVFWQXhnYTFfMkk4WHpCc3piWjRCNzYyRWpJSmpzRERNSnRFcHRiQWFiVGt1QzVSZk9Hc1ZYVlRyUHJQ?oc=5",
+          "media": "Dimsum Daily",
+          "published": "2026-12-12T06:04:49+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "99cc484dca2b",
+      "title": "衞生防護中心調查一宗人類感染大鼠戊型肝炎個案",
+      "summary": "衞生署衞生防護中心（中心）今日（十二月十二日）表示，正調查一宗人類感染大鼠戊型肝炎的個案，並呼籲市民保持良好個人、食物和環境衞生，做好防治鼠患措施，以預防感染大鼠戊型肝炎。 個案資料 ———— 個案涉及一名有長期病患…",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患",
+        "政府政策及執法"
+      ],
+      "priority": "高",
+      "priority_reason": "檢控、消除蟲鼠通知、商場",
+      "districts": [
+        "東區"
+      ],
+      "first_seen": "2026-12-12T05:00:00+00:00",
+      "tier": "official",
+      "sources": [
+        {
+          "title": "衞生防護中心調查一宗人類感染大鼠戊型肝炎個案",
+          "url": "https://www.info.gov.hk/gia/general/202612/12/P2026121200299.htm",
+          "media": "政府新聞公報 RSS",
+          "published": "2026-12-12T05:00:00+00:00",
+          "tier": "official"
+        }
+      ]
+    },
+    {
+      "id": "b31c4164aca8",
+      "title": "乘客控「搭機被床蝨咬」滿手紅腫 國泰航空：檢查未發現蟲害",
+      "summary": "乘客控「搭機被床蝨咬」滿手紅腫 國泰航空：檢查未發現蟲害",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蟑螂及室內害蟲"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-12T02:44:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "乘客控「搭機被床蝨咬」滿手紅腫 國泰航空：檢查未發現蟲害",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UWENfYlVFLUt6M3NXejJDa1Z6VURrUDFRWWhEODQweWs3aUNUc0VSS3F3dUZYMzdZRTZtLVZzejkyWTNERGZnM0FKM3g3dlYyUWNXbjliSklGUDR0TlHSAUtBVV95cUxOYXhVdmNJdFlhc2c0bGJkTERpWjQ4ZXRtTlg1cEJFUHBEVGZ1WlFsVGF0cElac09HU1M5RnlGUURlZVQ1TUROaXBJalE?oc=5",
+          "media": "ETtoday新聞雲",
+          "published": "2026-12-12T02:44:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "d8e13a253cde",
+      "title": "Dengue Outbreak Raises Travel Health Concerns Across the US and South America",
+      "summary": "Dengue Outbreak Raises Travel Health Concerns Across the US and South America",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-11T21:59:04+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "Dengue Outbreak Raises Travel Health Concerns Across the US and South America",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR3hlc0w5cm1yNlBrMTBBNDRPVGZxMXNIb21ubl9DNzVqV3hwOGt6UkRvTHlOTjFVSWZoYkRiWHpLVXpfd3dLTDJSMTZSenJVSkF4bTdvQVpBSlk4X3JkVzQ3UU9WNmwtcGthR205Wm1VVDlZUTlBRFlMN2hhMWpqTVFGZVBBZTVpeUJUdmRrSzVMVzlvT3U4eTFKNTJBald1RFlmY3o5WHNyZjlTVWkwTlBFd1lHTHR6WGhDUTZ6TEx3Z1hS?oc=5",
+          "media": "Travel And Tour World",
+          "published": "2026-12-11T21:59:04+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "d30ff6224587",
       "title": "行人路擺多袋垃圾變老鼠飯堂 兩鼠出沒覓食 狂奔竄往店舖｜有片",
@@ -21,6 +139,52 @@
           "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOWnAzVVgtcEdlVnVaRXVnNjhCZ2FuNUZFaG1OczZMOGZCaE9fMmpsWnludzZ6UnVWcVNMZU9yTW9SMU5EM2NkR19ua3NyU2RNcDB6LTJWeG43RHBGQkVxcnVNZjJOM0FES3g2MGNrNlQ0Y1g2VGdQdENSTFRZazdZNmdwaWRWYldDZTRoMklSUE1FeHdfa3hWTG5NNkJGb2RwMUVSajVLeDIxa2g5ekRFNjN0WmVmWUs3ZXNUX1B4Z2FjVWpNYzdRVGVjT0lYekRfNVBSRzQ5TW5LWThZT25qLWtUX1lFQmF5aEhVMEdVeDFQSHp5eVJnbXQ1Vm8tZ0w3eGlvM3E1VUZBOXFCWEMwYy1WOVpYcmpiQ2NNczRlQU1oelgxdXpwNWF1SjlpN08tLVlETFVod2ROajRPYjdUN0R3U2RGUW9PVk9fT3JzTnFjSDBGaWhXMEp6ci1YTlhLV3dVSDQ4OGF3NTEzbGpQZlg3RG1QV0tLdHpEREJ6c0dRUHVwbmhEanRJMzdyT3A4dzhfd2Q3X1g1RVh0bHpiVmVOay1jdw?oc=5",
           "media": "香港01",
           "published": "2026-12-11T20:38:44+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "4e77db494b4c",
+      "title": "無懼途人老鼠深夜現身行人路 垃圾堆旁覓食",
+      "summary": "無懼途人老鼠深夜現身行人路 垃圾堆旁覓食",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-11T20:37:21+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "無懼途人老鼠深夜現身行人路 垃圾堆旁覓食",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR3hJa0VMUzNWaHJDaE1KU2U4NExZS2dOSmI2aWJReFlqZ245bEhXZ3VhVVhrV0l2WmZsbEt5NVdXc1A2bFQyWE4wbTZHa19xTDg0Qlg1M1lQMEZxd0wwMFVjNlVCNTFlTXFjQWR3cDB4SEFzYjc1RVZBWFZMSEN2VnRmWlJadkpWSXhj?oc=5",
+          "media": "on.cc東網",
+          "published": "2026-12-11T20:37:21+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "3196ab35b2d6",
+      "title": "Florida's dengue outbreak is waning, but experts worry the disease could be taking root",
+      "summary": "Florida's dengue outbreak is waning, but experts worry the disease could be taking root",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-11T17:56:50+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "Florida's dengue outbreak is waning, but experts worry the disease could be taking root",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVURfcUdFcGJCV0RaVjc2RnVQdmpqNWxoX1hVRHd1RlllV1pDU25HZzdwSjV3Y19CdEVQb2d0blRaXzBhR2E2d0ZPY25SelNBSnBwbWs0dldfVGx3T2lTcHdBc1BiaXliWVNqMksxUWxxVjV1SkZYZFFXWUlKeURiTUhIWW53cVluOXFzZ19zZXczUGNDMWJPdHYtSG9NTF9xNVB3RkhNMHpaYW92SG1BajhSYXQyUTNwenpUX2lfWEs1WXZWUS0yWHNNakQxUGRzWVNMNUNVMzlvSHVnZFpTUWZVM2xOc3hwcFdMU0pDSnk3S1h6eE9GQlkzV3JQbnMzQlFyQ0JqNjJsYTg?oc=5",
+          "media": "thecanadianpressnews.ca",
+          "published": "2026-12-11T17:56:50+00:00",
           "tier": "media"
         }
       ]

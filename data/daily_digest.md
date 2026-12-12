@@ -1,13 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-12）
 
-過去24小時共 15 個事件；高關注 6 個。
-
-## 【高】十一月份全港白紋伊蚊誘蚊器指數進一步回落
-- 類別：蚊患及病媒疾病、技術及藥劑、政府政策及執法；地區：未註明
-- 摘要：食物環境衞生署（食環署）今日（十二月十日）公布，十一月份全港白紋伊蚊誘蚊器指數為百分之二點一，較十月份的百分之二點九為低，反映食環署及相關政府部門加緊採取防蚊及滅蚊行動，令本月的整體蚊患情況較上月進一步改善。 十一月…（共 3 個來源報道）
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/10/P2026121000394.htm)；[香港政府資訊中心](https://news.google.com/rss/articles/CBMickFVX3lxTE13MXpacW1weGNWZllORnpiSUMxeUhQWUhsY0lleWJiQzEtTWI5cV9HWXJsQ2h5ZFo2a2cxSENHRHl2LS1KRUJBSVRteEZOUUdwaHQ0cGxQZHVZajl1c0stZ0hwaW52WU1lZUFVSmRzQ0Z1dw?oc=5)；[www.info.gov.hk](https://news.google.com/rss/articles/CBMic0FVX3lxTE1iSzYyM1RFNEl2VmhtTHBGVHJUQXR1M3ZuNU5MdUZ3OG5aNEtWcTFhdExWSEVoZTRnOGw0d0ZVU3FqMmpMVjhMeHRyYjFPUTB2REsyV0VaNUtlRzNKajJyTkdXbGY1ZWpjZTBkcTBrcnloa28?oc=5)
+過去24小時共 21 個事件；高關注 6 個。
 
 ## 【高】蚊傳疾病登革熱和基孔肯雅熱的最新情況
 - 類別：蚊患及病媒疾病、政府政策及執法；地區：未註明
@@ -22,6 +15,13 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[台灣好新聞](https://news.google.com/rss/articles/CBMi9gNBVV95cUxOUjl2UHAyOGpaejlHeFpuY2xoSDdjTUxxTkEydzVUTXVFZ1lycE5LaUZFckc5TTFlV0RiN2hVLUZVbXVtNHFESGJQelVENm1qcm9weGs5RlhLMzVkNGN2MmNKZkxoY1BZTjlXZ1l0cUxHNlpkVmdMemVEUUpqd1ZSTHdRdno4dy1uX0ZIOHRHbkM5UzV1VnMzc0ZpOHVyZlN4VHpyUFlNbU9aWUdoY0hCVGFvLVgxVkc0bk55dFhubERYMUpaMGltUWJHcnZMaXQ4enJicWw3NVV6bWJLZUhFc29CSnJiX3pSOS1OdFN5YU5uOUxwVkN3V3I1d0g0b1N5a0syYzRrckhmTjlqUXU5RWFaUG5ZLUstRHo5Ml95c0E3TmJoOHZaRGxETHhDc0xXOHlfN2dRdWpYX2NNUE5nZFNnZ1pyblFrRzNESWtPLVVMeF9SNXJxVjZWRk1VWjhCWjRKMkdyeUVkQkNkbjBqNE5UMVl6Uk16SVdCXzVjbGRrR0ZGME1GSDhNU1NUclZCNk9GSjZjWjQzQ3VOZmZjQmVxZlJVSFhveWJmaVVGdE5jTjAzcXlQdnllU3dLdG1iQkxORVNqdnRSR19qaU5keG9lcjZZZmlsSksyOElQQ1BhTDVlMlYtMEw0VFNBRHhYUEs4al9B?oc=5)；[蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tZlFwNFpXT083OFNDRkpaTmQza29CWWlGRmE1YU5QZ3A2b24tb0haYU5EUXdrYkpjOE9FMlNQSlhTS3VTaGllSjJTUHRxSjVYaHc?oc=5)
+
+## 【高】衞生防護中心調查一宗人類感染大鼠戊型肝炎個案
+- 類別：鼠患、政府政策及執法；地區：東區
+- 摘要：衞生署衞生防護中心（中心）今日（十二月十二日）表示，正調查一宗人類感染大鼠戊型肝炎的個案，並呼籲市民保持良好個人、食物和環境衞生，做好防治鼠患措施，以預防感染大鼠戊型肝炎。 個案資料 ———— 個案涉及一名有長期病患…
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/12/P2026121200299.htm)
 
 ## 【高】衞生署一周接獲兩宗登革熱輸入個案 患者潛伏期曾訪越南
 - 類別：蚊患及病媒疾病、政府政策及執法；地區：未註明
@@ -58,12 +58,54 @@
 - 狀態：已發布
 - 來源：[星島頭條](https://news.google.com/rss/articles/CBMihANBVV95cUxOZ2pKVDNCUFRhcExHeXNCTmtfcExxN0lHeFVzU2pQM3lKSTE5NGMxNmNaYlFGMkhmUUNFWkhCWndLRjJpSGw0ZnJnb0hyRTE0LWR0UjlwcVAyUlR4SmlEYl9jVUdWS3VFYzJKdndYWktxQ3lBX2U1UWNMZHdBNUxSWjE0OU56dmM0SkVMSkxPRFAweTBGU3dxYWRPUnZSR3RzaDdxOS1sSW9wb2ZGV05IVHVJanNxM19TczIxUEtLRVhkWWFrRzNueGMyZ0phTEs1MG9FdGNCWFY1d3g4YWZNVlo4Z2p3aFRrRmNvZ1lzb2Y4U2JxVnpzdVB1VFFzcUdJaGZzelFkUnRwYmRlSUZFN01yZTBoZHpMS040MnpwNWM4NDdGU1pmUmpKNEVUbUhoTExZYTFrdzc2amtjU3FncDA4U0dLWXJqYWEzY2wyQzNJVk5PNzQ5QlJvUWJPR1VacHJFdDVycFR4Nmc2eDJXcUgtOGNOTHlzT3Q4ZnFqbXdtSmRR?oc=5)；[singtao.ca](https://news.google.com/rss/articles/CBMijgNBVV95cUxOZ2QtUi1ycUh5MUxjV3dVc01PM2E1SXVkZjA0OUpndThJT0NjLXFVQVhkRElFd19VWU9OUnJOUXlyOTNwUTNmU3hEcXJPZkgwS1ZXNXJ0c3hEQVktUGV1RXZValJlMXdnVF9CQThFZkNKeUVEaDhJVGJ4cEg4NEtsZkxJdXVQcTJPYk5NM1piM0RuV2QyR3ZtaXRYWkpVNFFDM04tdG1CZW1kY1FUNUpBVWxaZTlEdGVrVElBQmw0LUhGeng1UUV3NEt5dURUVm1OYlg3TVo3S0ZrZ0lrYnd5Vk1RcGVMZS1XUHY1OWhMWU9ReWNqQlJpck9ILVNzTksyVy1zS1E3RThxRk1NTHhTWkdncnpISnN2eVQ2dUxOdXFpV3FJVzhoQzl2TXJmb3NKYjZaQXhLUUkyX3VYWmVuRk50WGNvMlBWSFdZM0gyYnZZNWh5RVdxTmVVWFdLWjVvXzA4UThObExwc3hDUHFpRTl3V1dvanVYTEJrcEUwSnNYT3I1QUdoMkNjbTZXd9IBjAFBVV95cUxNUTRzUWlTbF85NlVEU1hVbUYzV0lndlZXemNkUjhzTjR6anJFOF9lSmZpcEJ1TzdkYzRqelNGbS15eEtUUUwtSGdMeG5hYU1jdC1xaUZRbWNwSm01ZzV3WVlzUUhFdTdYdVkxa3U2dE9waTN4Nndlb05GcWtIeFp3UWxaRGc2M3hleXRqZQ?oc=5)
 
+## 【低】「明廚亮灶」變老鼠直播 深圳外賣廚房無人煮 數分鐘後竟已出餐
+- 類別：鼠患；地區：未註明
+- 摘要：「明廚亮灶」變老鼠直播 深圳外賣廚房無人煮 數分鐘後竟已出餐
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[i-CABLE](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQOWg5cFJsQkh6Q3g1TUlvSlVER05tcE9aNjhmSGNIejByaDZXRzRPbS1sOXZVYWljWkE0TC0xMnQ1cnN0cGJuR09ieGhvS3lHZDBhall1THZmVEtPRXdLV3BTOGVsQllVd1B0NXN6MzNRU1liUTdSZ0xiOGFpT2NpNDRMUmxsb0FaMWs5NUNUX3JQaGJYb2tHRXVOUmpFZ3lXeWRkbU9RR2w0M2M3V1VBcjc5bEJKVk54WDdDbEV4RWNSRkhWMUN6cTF5OFpHVlhUZGtKckxBdjNYNjVQamstVkpDaEJJUEFtWUVWR0FJZ29LMTh0Y21id2pqc0VYRHdJbGJwNW1DUkxVZ0pOX25oQ2hhSW16dnFjVnhLbURXT01TQWhBcVdBd20zdU1QSWEwaXhlVEcxS2NJTDRkZ1A5dGw2YzlYQTQwVEQxbjk4cHROQQ?oc=5)
+
+## 【低】Chai Wan woman contracts rat hepatitis E as rodent traces found in four eateries
+- 類別：鼠患；地區：未註明
+- 摘要：Chai Wan woman contracts rat hepatitis E as rodent traces found in four eateries
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[Dimsum Daily](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmxuRjJtNDMyX3dYZXBqa3NCZjZvcDdFejNzMEpPaUxhVDJMSkhObl9Cc3pKN3Nab2dJMk9jOEo0eUhYSkViNmprNjdsZ2Q4Y1prWjVQamFxemI3LUJLSWFGcEtTT3g2d2lOUUlVT1J1VVFWQXhnYTFfMkk4WHpCc3piWjRCNzYyRWpJSmpzRERNSnRFcHRiQWFiVGt1QzVSZk9Hc1ZYVlRyUHJQ?oc=5)
+
+## 【低】乘客控「搭機被床蝨咬」滿手紅腫 國泰航空：檢查未發現蟲害
+- 類別：蟑螂及室內害蟲；地區：未註明
+- 摘要：乘客控「搭機被床蝨咬」滿手紅腫 國泰航空：檢查未發現蟲害
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UWENfYlVFLUt6M3NXejJDa1Z6VURrUDFRWWhEODQweWs3aUNUc0VSS3F3dUZYMzdZRTZtLVZzejkyWTNERGZnM0FKM3g3dlYyUWNXbjliSklGUDR0TlHSAUtBVV95cUxOYXhVdmNJdFlhc2c0bGJkTERpWjQ4ZXRtTlg1cEJFUHBEVGZ1WlFsVGF0cElac09HU1M5RnlGUURlZVQ1TUROaXBJalE?oc=5)
+
+## 【低】Dengue Outbreak Raises Travel Health Concerns Across the US and South America
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：Dengue Outbreak Raises Travel Health Concerns Across the US and South America
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[Travel And Tour World](https://news.google.com/rss/articles/CBMixAFBVV95cUxQR3hlc0w5cm1yNlBrMTBBNDRPVGZxMXNIb21ubl9DNzVqV3hwOGt6UkRvTHlOTjFVSWZoYkRiWHpLVXpfd3dLTDJSMTZSenJVSkF4bTdvQVpBSlk4X3JkVzQ3UU9WNmwtcGthR205Wm1VVDlZUTlBRFlMN2hhMWpqTVFGZVBBZTVpeUJUdmRrSzVMVzlvT3U4eTFKNTJBald1RFlmY3o5WHNyZjlTVWkwTlBFd1lHTHR6WGhDUTZ6TEx3Z1hS?oc=5)
+
 ## 【低】行人路擺多袋垃圾變老鼠飯堂 兩鼠出沒覓食 狂奔竄往店舖｜有片
 - 類別：鼠患；地區：未註明
 - 摘要：行人路擺多袋垃圾變老鼠飯堂 兩鼠出沒覓食 狂奔竄往店舖｜有片
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[香港01](https://news.google.com/rss/articles/CBMipgNBVV95cUxOWnAzVVgtcEdlVnVaRXVnNjhCZ2FuNUZFaG1OczZMOGZCaE9fMmpsWnludzZ6UnVWcVNMZU9yTW9SMU5EM2NkR19ua3NyU2RNcDB6LTJWeG43RHBGQkVxcnVNZjJOM0FES3g2MGNrNlQ0Y1g2VGdQdENSTFRZazdZNmdwaWRWYldDZTRoMklSUE1FeHdfa3hWTG5NNkJGb2RwMUVSajVLeDIxa2g5ekRFNjN0WmVmWUs3ZXNUX1B4Z2FjVWpNYzdRVGVjT0lYekRfNVBSRzQ5TW5LWThZT25qLWtUX1lFQmF5aEhVMEdVeDFQSHp5eVJnbXQ1Vm8tZ0w3eGlvM3E1VUZBOXFCWEMwYy1WOVpYcmpiQ2NNczRlQU1oelgxdXpwNWF1SjlpN08tLVlETFVod2ROajRPYjdUN0R3U2RGUW9PVk9fT3JzTnFjSDBGaWhXMEp6ci1YTlhLV3dVSDQ4OGF3NTEzbGpQZlg3RG1QV0tLdHpEREJ6c0dRUHVwbmhEanRJMzdyT3A4dzhfd2Q3X1g1RVh0bHpiVmVOay1jdw?oc=5)
+
+## 【低】無懼途人老鼠深夜現身行人路 垃圾堆旁覓食
+- 類別：鼠患；地區：未註明
+- 摘要：無懼途人老鼠深夜現身行人路 垃圾堆旁覓食
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR3hJa0VMUzNWaHJDaE1KU2U4NExZS2dOSmI2aWJReFlqZ245bEhXZ3VhVVhrV0l2WmZsbEt5NVdXc1A2bFQyWE4wbTZHa19xTDg0Qlg1M1lQMEZxd0wwMFVjNlVCNTFlTXFjQWR3cDB4SEFzYjc1RVZBWFZMSEN2VnRmWlJadkpWSXhj?oc=5)
+
+## 【低】Florida's dengue outbreak is waning, but experts worry the disease could be taking root
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：Florida's dengue outbreak is waning, but experts worry the disease could be taking root
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[thecanadianpressnews.ca](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVURfcUdFcGJCV0RaVjc2RnVQdmpqNWxoX1hVRHd1RlllV1pDU25HZzdwSjV3Y19CdEVQb2d0blRaXzBhR2E2d0ZPY25SelNBSnBwbWs0dldfVGx3T2lTcHdBc1BiaXliWVNqMksxUWxxVjV1SkZYZFFXWUlKeURiTUhIWW53cVluOXFzZ19zZXczUGNDMWJPdHYtSG9NTF9xNVB3RkhNMHpaYW92SG1BajhSYXQyUTNwenpUX2lfWEs1WXZWUS0yWHNNakQxUGRzWVNMNUNVMzlvSHVnZFpTUWZVM2xOc3hwcFdMU0pDSnk3S1h6eE9GQlkzV3JQbnMzQlFyQ0JqNjJsYTg?oc=5)
 
 ## 【低】國泰航空台北返港航班疑有床蝨咬乘客 國泰指檢查沒發現蟲害跡象
 - 類別：蟑螂及室內害蟲；地區：未註明
