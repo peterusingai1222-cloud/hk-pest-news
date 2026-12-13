@@ -1,7 +1,134 @@
 {
-  "generated": "2026-12-13T11:56:45.045895+00:00",
-  "count": 238,
+  "generated": "2026-12-13T23:00:31.624643+00:00",
+  "count": 243,
   "items": [
+    {
+      "id": "a259cfb492b5",
+      "title": "泰本年累逾4萬登革熱病例",
+      "summary": "泰本年累逾4萬登革熱病例",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱",
+      "districts": [],
+      "first_seen": "2026-12-13T19:54:54+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "泰本年累逾4萬登革熱病例",
+          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPR1JkYTVheEZVMGNxQkxLU3VBYVJDb0trN1ZMTDhOR3ppWUtydlF4WTBOTGZ3ZmJqZGFSWkF0STlDTzVqMDRHQURnMm5PRWpJLVM2T2RCRjdheGdTVDFLamRrNUI1cWJwQWVZdFlLT3hKN2Ewa0hZdmtOU1UxX0t2QXdyNGFQcXdKbTJGWmpETEJjdXdQa1ZTc0lfaTRNVV9YSHBJSUxncGo3QTFVSnhZUWxNVmtNZy1RQzdINzRXYnNRMVkzRE5JbWVJUE92ZjJ2OW9EdE1nUldtRjh0Z18yNmtpbXRsZEt5QmJ2aThVWlRCdTBLUlhmVUpzS2NLTFB2cHpOUVdYWjlQdUw0QWV1RHhxR2Q5bzBJc2NaWEZLQVNiS2Z3ZDdNMw?oc=5",
+          "media": "東方日報",
+          "published": "2026-12-13T19:54:54+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "97b3b66a16cb",
+      "title": "東區出現人類感染大鼠戊型肝炎個案 食環署展開排查及滅鼠行動",
+      "summary": "東區出現人類感染大鼠戊型肝炎個案 食環署展開排查及滅鼠行動（共 2 個來源報道）",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患",
+        "政府政策及執法"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [
+        "東區"
+      ],
+      "first_seen": "2026-12-13T13:26:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "東區出現人類感染大鼠戊型肝炎個案 食環署展開排查及滅鼠行動",
+          "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxONGlGWHBES1J0UG1sY055eS1ZLXZ2UVRXOHlKU3duV0p0d0t1d1phaDdrYUk2NElUV183TVlHSWlCS2g1U3pCQklOQ1dhRk5RdDZ6a3pWWmdyNnBCQUhrVHhYT0NjWGo3dHF1VnJPVUlyR3h6aldyWjc4M0NOanJYdjR4Y0o3cDVoNGg4S0lUblllY3BGbzNsOUhuTDhqdHlDNGFaOFpkZjVFN0xPRldzaTNrWXZ4RHF2dXZKVzJkWERiX3pBMV8xSnNGTTNXcHR1a1NGaVIwQzhmcmpYcFhuc0FVX2FIOVJqM1FYWXBMZ3dRb0EyWUp6SGVPUW5WZ2ZDQ3ZmeVNrVGI4T1Iyd1VEcTdkc3ZLaEw0SHZ3N2hjcDFGUzEyeUx0NG4wLWJaazc4cFVLazhmLW9qVExQeE45T1RvTVdxWllUd1EtMUNRNVRFZ2J3dkZRUVZhbHdNVUdfOUFsUndYYXJyQmtSTUJHcVBKY05lZnZrZ3ZzemxBZ29DRVVkekg3V242c0NNeHZULW9OeDVjZw?oc=5",
+          "media": "TVB",
+          "published": "2026-12-13T13:26:00+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "東區出現一宗人類感染大鼠戊型肝炎個案 食環署展開排查及滅鼠行動",
+          "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxOMjJIcEUtaHphYUExNDRkdmVlLTU0SS16b1VoWEhWajJEaWV5djA0bDg2enZnSmk3aDRGcFhZTmRHWmNmUkxDb1kxbGV6eEFfeEdoSnZiNGJUcE9VaEktenUzajZlLUhiR21iQ0liT0R5azZpOU9FRzNpdTkxSmVKWklPcVNQeU1PLTd0bk80WkdwVjIwV0FPNDRCaXYyU2lZT25VMEYxZGZjblE1ekFRNTAtay0yVUl0UW5uV1d5Y2pDWF8ySHFIeFpxenJ1Z2wwMnFBRFFaNDIzOFByX285RjlrdTVwLXdJLXhITXNlcWI0ZXd5Y0duSW9jZlBWVWJLWFZwVDNHbGNFd0NFOVFuU19RNm5QeUtuR2ZZcFVuSlV6bDJhZmZfejhFN1UyUDBEcWdMMElNMFBNd1FQV0lqRkp5RjltSWJDVkZ1ZGV2SEF3ak91UDNFS3hIZlFMa2JDb3N5OXhUaHJMWm1KNTBBN3pPYzVVenUzYzhDeHJYOXhGZDRXdGtpWXR4bVA5RGJ0V3NyeEpSa2pST0lnSXJGTlZfcXR1dVNIUGJkRUMydw?oc=5",
+          "media": "TVB",
+          "published": "2026-12-13T13:26:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "cd880fc31d5f",
+      "title": "食環署於柴灣新翠商場食肆採取防治鼠患措施 提出10宗檢控",
+      "summary": "食環署於柴灣新翠商場食肆採取防治鼠患措施 提出10宗檢控",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患",
+        "政府政策及執法"
+      ],
+      "priority": "高",
+      "priority_reason": "檢控、商場、食肆",
+      "districts": [],
+      "first_seen": "2026-12-13T12:10:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "食環署於柴灣新翠商場食肆採取防治鼠患措施 提出10宗檢控",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01OVZXb2hONG1HdTRGZ21qOHRkZmlmang4cTl2NkcxZE4yZl83dFQtTjRNWmJOT0NuV2d6VlBJWEVVOXR0aVAtM2hlVGhXcl9XbkVFcVpiRVBEUTc0UDVFalBVMklIOVpXaVUtTFNndw?oc=5",
+          "media": "香港電台新聞網",
+          "published": "2026-12-13T12:10:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "90686a8bc006",
+      "title": "柴灣現大鼠戊型肝炎 食環署柴灣滅鼠檢控16宗捕5活鼠",
+      "summary": "柴灣現大鼠戊型肝炎 食環署柴灣滅鼠檢控16宗捕5活鼠",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患",
+        "政府政策及執法"
+      ],
+      "priority": "高",
+      "priority_reason": "檢控",
+      "districts": [],
+      "first_seen": "2026-12-13T11:09:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "柴灣現大鼠戊型肝炎 食環署柴灣滅鼠檢控16宗捕5活鼠",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV1RFQ1g4MXAtbHRleVpxQS04WnZjT2JfTURlMzJPUzhkZG43X2FEQXNmaHJLdXlYQWhEOTNydlM3bmxFbGhQVHpzMWNGdXExVkdDUWxNVnMyaEJ5S29SalhJa3RuWWE3bzAzQktUYkZYa2wxZVRaWVdNUW5BUnJiYktn?oc=5",
+          "media": "新城廣播",
+          "published": "2026-12-13T11:09:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "6179aff043c4",
+      "title": "Dengue cases in Agusan del Sur reach nearly 4,800 since January",
+      "summary": "Dengue cases in Agusan del Sur reach nearly 4,800 since January",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-13T10:31:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "Dengue cases in Agusan del Sur reach nearly 4,800 since January",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTXVzN0RyanVlXzd0M3EtQXZDOW0yTGgwajZvdGVHNzVnU1htNVJFSFNhOFgxZGJRMFBwX0Zwazdpb1hHSWlfdUUtbE9JQ2EzSURIbXFVSV92el9WeGVHcjZ3TFZxLXBqU3pDQkJ4emZvb0JxcUhCVGRtV2VSU2o5VzZnYmRLR3p6WEZ0VXJlZXNNU1lvYzQzZmJaTjdDLWpGbmfSAacBQVVfeXFMUHEyVjVBV2FxSWpKa0M4Q2g3bFZRSGY5VnpWOUs1VDg4aUhkSFh0Q2I2cUdBdHhDOGVrTGFmbjdPd2FIZVI2MVp6b3FCbU9taFBxN0pIdzNQODU3eXpOOG9XcE1OVFdlUGl4N1p4VXI4bjhmczZtVFZXd3Q3QVBrcHY1WGoxOHAzTl9FVU9kMGFHVlVZTXNqTHBxYkVjeEExWjZNc05xM2s?oc=5",
+          "media": "Inquirer.net",
+          "published": "2026-12-13T10:31:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "cb34ff1d544e",
       "title": "國泰航空台北飛香港CX421遭控有床蝨 業者稱檢查無蟲害已除蟲",
