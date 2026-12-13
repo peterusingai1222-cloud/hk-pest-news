@@ -1,5 +1,34 @@
 [
   {
+    "id": "cb34ff1d544e",
+    "title": "國泰航空台北飛香港CX421遭控有床蝨 業者稱檢查無蟲害已除蟲",
+    "description": "",
+    "first_seen": "2026-12-13T09:22:34+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "國泰航空台北飛香港CX421遭控有床蝨 業者稱檢查無蟲害已除蟲",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tVXhNdnY4bTdxcmZQMER2N3BSY3IzdWtXVE1oZFJQd3kwMUcxTm5UUURPUloxa2pPcTROc0RfMjdsSUNueWFkQU4tYkFhODg?oc=5",
+        "media": "品傳媒",
+        "published": "2026-12-13T09:22:34+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 11,
+    "categories": [
+      "蟑螂及室內害蟲"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "國泰航空台北飛香港CX421遭控有床蝨 業者稱檢查無蟲害已除蟲",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-13T11:56:45.045895+00:00"
+  },
+  {
     "id": "bf050b2839af",
     "title": "留學美國租房崩潰：天花板掉蟑螂精修圖藏惡臭木屋 速記6大鐵律",
     "description": "",
@@ -273,6 +302,13 @@
         "media": "政府新聞公報 RSS",
         "published": "2026-12-12T05:00:00+00:00",
         "tier": "official"
+      },
+      {
+        "title": "食環署高度關注東區一宗人類感染大鼠戊型肝炎個案 即時展開片區排查及源頭治理（附圖）",
+        "url": "https://www.info.gov.hk/gia/general/202612/13/P2026121300625.htm",
+        "media": "政府新聞公報 RSS",
+        "published": "2026-12-13T10:47:00+00:00",
+        "tier": "official"
       }
     ],
     "needs_resummary": false,
@@ -286,11 +322,11 @@
     ],
     "priority": "高",
     "priority_reason": "檢控、消除蟲鼠通知、商場",
-    "summary": "衞生署衞生防護中心（中心）今日（十二月十二日）表示，正調查一宗人類感染大鼠戊型肝炎的個案，並呼籲市民保持良好個人、食物和環境衞生，做好防治鼠患措施，以預防感染大鼠戊型肝炎。 個案資料 ———— 個案涉及一名有長期病患…",
+    "summary": "衞生署衞生防護中心（中心）今日（十二月十二日）表示，正調查一宗人類感染大鼠戊型肝炎的個案，並呼籲市民保持良好個人、食物和環境衞生，做好防治鼠患措施，以預防感染大鼠戊型肝炎。 個案資料 ———— 個案涉及一名有長期病患…（共 2 個來源報道）",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-12T06:25:43.918983+00:00"
+    "updated": "2026-12-13T11:56:45.045895+00:00"
   },
   {
     "id": "b31c4164aca8",

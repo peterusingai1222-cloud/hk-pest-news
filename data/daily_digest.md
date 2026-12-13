@@ -1,6 +1,13 @@
 # 香港蟲害管理新聞每日摘要（2026-12-13）
 
-過去24小時共 8 個事件；高關注 2 個。
+過去24小時共 7 個事件；高關注 3 個。
+
+## 【高】衞生防護中心調查一宗人類感染大鼠戊型肝炎個案
+- 類別：鼠患、政府政策及執法；地區：東區
+- 摘要：衞生署衞生防護中心（中心）今日（十二月十二日）表示，正調查一宗人類感染大鼠戊型肝炎的個案，並呼籲市民保持良好個人、食物和環境衞生，做好防治鼠患措施，以預防感染大鼠戊型肝炎。 個案資料 ———— 個案涉及一名有長期病患…（共 2 個來源報道）
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/12/P2026121200299.htm)；[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/13/P2026121300625.htm)
 
 ## 【高】登革熱病例今年累計逾4.1萬例 進入旱季仍需警惕
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -16,6 +23,13 @@
 - 狀態：已發布
 - 來源：[香港01](https://news.google.com/rss/articles/CBMisgNBVV95cUxPLTVJdzlVRXhKaXY4OGZPREwzamhVVk1scDlSSUM1eTBpMjJ5VHV4TGVOR1o4aldWZzJQRXl3VzU5ZlJTcVBhVlJpQ0k4YjZPeEV0ZmhyZWdSc2MyZnBxTVFUVGxWOG9ZOWYtUzlVdDdCVVNzby02RzZoTjNWckVYTlFJcVZRampjTGRGVG91Mkh3c01oN1l0R2dVWUpReXBoYkFTb082eVI5Q1RvcVVmbmlPZzNMVlc3Qm50em1BYk9MS0gzZ25QS1lHWWJxWmJ5bk5yRUo5R1JnQVRUNjlBSTVxSllITlp6bjFnOGFhWTAzd3NRd29RQm1UQVoxVFdrcWNKeUZMcHhlSDFyUnpuUEVSY2d3T0RWWGxlN1lVRTlYZEFjN2VrY3MzVFowbk5leHpHSXFsY0RFSi1SRmNybVc3YXhfc1lQMmNxVHoxMWZwS3Z0TVktTzV0M0RGTlJFLURXcGRJY01WUlduQ0F1QjNyd2syU3lpd1lnWXVBSDBrS284T2hINEg4OXFBWUIxZW9WT2hyWHlYWG45T01ZejR4Rzl5UE14X2FLU2phRUxWQQ?oc=5)
 
+## 【低】國泰航空台北飛香港CX421遭控有床蝨 業者稱檢查無蟲害已除蟲
+- 類別：蟑螂及室內害蟲；地區：未註明
+- 摘要：國泰航空台北飛香港CX421遭控有床蝨 業者稱檢查無蟲害已除蟲
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[品傳媒](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tVXhNdnY4bTdxcmZQMER2N3BSY3IzdWtXVE1oZFJQd3kwMUcxTm5UUURPUloxa2pPcTROc0RfMjdsSUNueWFkQU4tYkFhODg?oc=5)
+
 ## 【低】留學美國租房崩潰：天花板掉蟑螂精修圖藏惡臭木屋 速記6大鐵律
 - 類別：蟑螂及室內害蟲；地區：未註明
 - 摘要：留學美國租房崩潰：天花板掉蟑螂精修圖藏惡臭木屋 速記6大鐵律
@@ -30,30 +44,9 @@
 - 狀態：已發布
 - 來源：[東方日報](https://news.google.com/rss/articles/CBMizgJBVV95cUxOQ1JSczdJei1wYjgyeFYzMHZ3Rmdib2k2Z2NEZU9TUERPblZybm1FUjVscWYxTnlXbXRkc2V2U3RySk9YUGF2UnYxajhPWnEyVG5RZUJkejlNZGV1MmJLeFNxRkJBUDBmY1FsREx6VGZnYzBrUDlHVksxSFU0MS1vNGpBWHQtejZ6NGIyd0dtWW1sU3hRbjYyM3JpMnpfUEVicmtOamVOX0pzWUJad0ZWOUs2QkE0a1FhRDJEQl9UTnJWenY1S2F1cDJuRGMwdHZZRW41Slhlajh2R1lKelBscjI3aTkydFl0OWMzekxQZ1R5WV9EZ1FXXzJqRk9udW0yQ1dkT2cyUEFqeVp0RElNRTBFZzE0YlVzbmw3bUNjaXVxbWxDYWxLU3UxOXdTUGlYaU1Wb3hYUFJUdFh5VkRFZnJYaWZsY2t0bkVxN0h3?oc=5)
 
-## 【低】東莞「神級老鼠」夜間「扭蓋」偷零食 網民：送牠上學｜有片
-- 類別：鼠患；地區：未註明
-- 摘要：東莞「神級老鼠」夜間「扭蓋」偷零食 網民：送牠上學｜有片
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[星島頭條](https://news.google.com/rss/articles/CBMi2gJBVV95cUxOYXdkTUotNjVWRHIxVG05TVV3dkVWUEpQNmNHUVJNMFVYZHVFdVduandkclY4UC1ZSVZBQkN4UHhEczNuUUIwUy1oaEV3Z2NJVjBiaHMydnVQQm9MQ2ZxNjk0ejhFeERoUHBVaEd3WFRLb0FnTjNaMFlTUGlKanZLd2FqTzVIOGY3RVREZjV0dlVMQi1JUThmeVBRcmNHSnZtdEF5NVVIQXFXY0czVkNMdUY5WThHdEJvcVJyU1JhVXBLREwwTmxWd0ZRZE9nY0IyWEZ4MU0zSGk2aUo5eUI2T2o5eVVqZHB1TzVVenhTSC0taUFsb040YWxuZGhRdTY3R2VjTUE3Q3ozY1VnVjdSd1dSVUNJSDItYVJrMl9UblNZT3hlTjd4elhqNHFLUVdNREtVbDU0Z3ZLa18xZGtEd0RxMUtMd2s0QmxPaTJsanFtd3BzUlc2dDR3?oc=5)
-
 ## 【低】东莞“神级老鼠”夜间“扭盖”偷零食 网民：送牠上学｜有片
 - 類別：鼠患；地區：未註明
 - 摘要：东莞“神级老鼠”夜间“扭盖”偷零食 网民：送牠上学｜有片
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[加拿大都市网](https://news.google.com/rss/articles/CBMigANBVV95cUxNa2FIV2wteWVjV3JaWnU0MW9RR3dULU4zNm1xa0tDRVo0OExnT0NVZm1rSmNXWnlSSTRuSU5sNnFYYjBGUVlpazhMUF9kRHJKOHZVQWtnU1ZzZ2JoaUY2eW1SRnh0Nkp4LXVua2oySW1mUDNQakRFaG15bDR5YmRkR25jZno3dXpfdnZRYlFsQXZSbzN4RzVFaHNPRnVJQnZWSVBKMlo2X28wanJlQnpJMFdnZWdpVEc3ZWFEdkcya3djaFFKMDdvSnc3Nlo2SWdIWHRsMHZTWHhjWnpvX0VxSmszVjJfTnBfM21iaUxwLUxSWXg4SDY4NHl4SWhkdGsxclhpOFhwSTZfVnAweVZoV0dUeGlnU1U2UE1NTUtUSFlJZFhuV2J4RUVhdGNVLVVyV0RkUzl3YkUtWE5DMnlyQ0g5Um9INjRBSnBXVkdMQ1lzUDl1cEE4WWZIUmN5UENUdEY0aUEtU284VHpJbzhVVDJLdS1DX3ZKS25Kd3VELTI?oc=5)
-
-## 【低】深圳「現炒」外賣店直播廚房見老鼠 平台仍標示已出餐 監管局發停業文件
-- 類別：鼠患；地區：未註明
-- 摘要：深圳「現炒」外賣店直播廚房見老鼠 平台仍標示已出餐 監管局發停業文件
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[GOtrip.hk](https://news.google.com/rss/articles/CBMiigJBVV95cUxNUEhsdHpKdS1URjExOHhhOWY1WUV2djJSQVc1elpNMjU1UG95dVFxOThsSndSZFp2XzBlakpybTRxUENPMTNWa0xNRFJsUFJuUjliVEUzZnIwaDRVQTh2R0tBb0xDVnBrbmV4WGZOMGluYnZJaEhRYnpjQm1kdW90d3g3SUtJVlE5NWhhc0ozb0VucEFpc2dDRk90bmpwZWFFdEt1X1hQTGhBNTU3LWlkTlpSUnZwRHFTMVRHdjhoTjNac01aN2lCQ0p1VlpfQ3R2TW44LXRXNUUtS3N3b1YxYkZwWjMydVYyY2dVTXNYcWhocWxkOUlvcjVwLTVMTF9yMTUxc3pyZnp5Zw?oc=5)
-
-## 【低】國泰航空台北返港航班疑有床蝨咬乘客 國泰指檢查沒發現蟲害跡象
-- 類別：蟑螂及室內害蟲；地區：未註明
-- 摘要：國泰航空台北返港航班疑有床蝨咬乘客 國泰指檢查沒發現蟲害跡象
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[香港01](https://news.google.com/rss/articles/CBMi0wNBVV95cUxQd3Q2dUo4UHlBZXFoeXpLMGNMN0puaGZFNVdUSzd2c0JFbmFWbTdQa2xZaElkTlFsZW9Tbkx6NjliZ2k3YnJEZ2VTWHhfdXVrQXZZU05va09lTXlIYUlwTjVmSXBhb2tYclAybjA5WnRjbzFRMVFjU1NWUTRKeXpFSHMwOE9wYkxJV0wzVFM2dFRwZUoyZXFPNElRWWVaaHlVQ2JzNUVkYkgzeDJzRFNqMEJ4aUx2dnNpODV3WXI1WWZNTk9Vc2VfR3FvdmZlOWFJVXpfQnNfVm52ZXhneVQ1V0tlby1HaUhCU0lieE1mV1l3UUpicER4VDVhWXc3NzFRY3pCTFhCWDdjLWVpLXVpcW41dVJkWEo5QnB0OWVYSkhxWVJVTDB5RGt0c0ZsalgzcUw2bUVnQmFHdFRLeThYSWY4NW5zUjRuR2xKbGxmMTdEdWhLTjBUMnU2TG9JMTBzR001SHhOOHNDREFlU2N6RmJLbDc0cXhUU0tDc2dLVEN6LXA0NHhrYlN0YU1nUHFMNmM1QzZ6N1dfTldrdjJfdWJXaDNtQ0ZrZVFhaTcwbUtralVwV08zcE56RUpMaXRTcGhoVEdKdC1jRDB1cEF2NEZtNA?oc=5)
