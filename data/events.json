@@ -1,5 +1,63 @@
 [
   {
+    "id": "bf050b2839af",
+    "title": "留學美國租房崩潰：天花板掉蟑螂精修圖藏惡臭木屋 速記6大鐵律",
+    "description": "",
+    "first_seen": "2026-12-13T05:30:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "留學美國租房崩潰：天花板掉蟑螂精修圖藏惡臭木屋 速記6大鐵律",
+        "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxPSWdRcVZRNDhHMVJJbXNqcjNIQjhfSHpjdFpWWGVsTHoxSTFJR3RpS0RuMTBwX1NvUWw5ZllGN3N3VksxUnVGS0dFMkp3dDVTeGpZX0tjTlpCNURfY296aHl3UXdRSHo5YkxfbDJDSlNQS2xtME1HdkMyVkhhTVoyRmQ5NkVjS0V1bkJrRlQ3ZHNRSVlWaFVVelFybEl0RFY5ZkdMb0JIWGxhNTZJd0dXQTNMdC1OTkxDc1RCMk8zN2YxNmdOMWs3NG5DT3FQd0w0QkZMNnZFcVowajNTWkZ2MTNKRDdMQ0dySU9tazRuTHB3ZTI4WWs2ZzVzakJJT1FvS1QyaXd0MDB4RmM3dTlBaEhxRDQ0eFl1SFN5QVpROXFYUnY3UmJNX2s1RlB5N0NIUGNvZmlfTm0talNHbTA4R05SRFpYd3diX0dJZjhXUGlpaGRYeC11dGNic2lGRzZoMVVQZFNjaXp4NWRiOU5pSDR3MGtQNjJFcFpDM0tZdzU1RGRaNEZoc3hza1VyOUgzYUZvYkNZMHd4endQZFYyZFJBN3FmOHpBU0dNR3JTTjI0MkZ3NVRRYnBmeFhqZw?oc=5",
+        "media": "香港01",
+        "published": "2026-12-13T05:30:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "categories": [
+      "蟑螂及室內害蟲"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "留學美國租房崩潰：天花板掉蟑螂精修圖藏惡臭木屋 速記6大鐵律",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-13T07:00:05.170628+00:00"
+  },
+  {
+    "id": "4138fc77aa84",
+    "title": "登革熱病例今年累計逾4.1萬例 進入旱季仍需警惕",
+    "description": "",
+    "first_seen": "2026-12-13T01:36:07+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "登革熱病例今年累計逾4.1萬例 進入旱季仍需警惕",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVUZGUFItSDR6MGlpam1JTlljQkkwaWtGR21hbFAwbW5FWVh4ck1Ub09pU1pxYkg3YURPU0g3alRobUNfSlFpSllXcVFnMmM0bUFTYm5fMm5mTVJZekV3blUwdFRmelRQamhBUm4zaVg2cXlkamdaQ29Vb21Ldi1ZY2piaWNRX01OV2FsSjNTNA?oc=5",
+        "media": "on.cc東網",
+        "published": "2026-12-13T01:36:07+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "categories": [
+      "蚊患及病媒疾病"
+    ],
+    "districts": [],
+    "priority": "高",
+    "priority_reason": "登革熱",
+    "summary": "登革熱病例今年累計逾4.1萬例 進入旱季仍需警惕",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-13T07:00:05.170628+00:00"
+  },
+  {
     "id": "9743ae320122",
     "title": "老鼠結伴夜繽紛 街頭覓食唔怕人",
     "description": "",
