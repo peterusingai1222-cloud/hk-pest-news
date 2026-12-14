@@ -1,13 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-14）
 
-過去24小時共 13 個事件；高關注 4 個。
-
-## 【高】衞生防護中心調查一宗人類感染大鼠戊型肝炎個案
-- 類別：鼠患、政府政策及執法；地區：東區
-- 摘要：衞生署衞生防護中心（中心）今日（十二月十二日）表示，正調查一宗人類感染大鼠戊型肝炎的個案，並呼籲市民保持良好個人、食物和環境衞生，做好防治鼠患措施，以預防感染大鼠戊型肝炎。 個案資料 ———— 個案涉及一名有長期病患…（共 2 個來源報道）
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/12/P2026121200299.htm)；[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/13/P2026121300625.htm)
+過去24小時共 11 個事件；高關注 3 個。
 
 ## 【高】泰本年累逾4萬登革熱病例
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -85,10 +78,3 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[Inquirer.net](https://news.google.com/rss/articles/CBMiogFBVV95cUxPTXVzN0RyanVlXzd0M3EtQXZDOW0yTGgwajZvdGVHNzVnU1htNVJFSFNhOFgxZGJRMFBwX0Zwazdpb1hHSWlfdUUtbE9JQ2EzSURIbXFVSV92el9WeGVHcjZ3TFZxLXBqU3pDQkJ4emZvb0JxcUhCVGRtV2VSU2o5VzZnYmRLR3p6WEZ0VXJlZXNNU1lvYzQzZmJaTjdDLWpGbmfSAacBQVVfeXFMUHEyVjVBV2FxSWpKa0M4Q2g3bFZRSGY5VnpWOUs1VDg4aUhkSFh0Q2I2cUdBdHhDOGVrTGFmbjdPd2FIZVI2MVp6b3FCbU9taFBxN0pIdzNQODU3eXpOOG9XcE1OVFdlUGl4N1p4VXI4bjhmczZtVFZXd3Q3QVBrcHY1WGoxOHAzTl9FVU9kMGFHVlVZTXNqTHBxYkVjeEExWjZNc05xM2s?oc=5)
-
-## 【低】國泰航空台北飛香港CX421遭控有床蝨 業者稱檢查無蟲害已除蟲
-- 類別：蟑螂及室內害蟲；地區：未註明
-- 摘要：國泰航空台北飛香港CX421遭控有床蝨 業者稱檢查無蟲害已除蟲
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[品傳媒](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tVXhNdnY4bTdxcmZQMER2N3BSY3IzdWtXVE1oZFJQd3kwMUcxTm5UUURPUloxa2pPcTROc0RfMjdsSUNueWFkQU4tYkFhODg?oc=5)
