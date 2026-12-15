@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-15）
 
-過去24小時共 10 個事件；高關注 3 個。
+過去24小時共 5 個事件；高關注 2 個。
 
 ## 【高】大香港早晨第3343集 - 漢宣帝權鬥，徐如林疾如風！但感情用事遺禍後世！ / 公屋走廊吸煙口角變打鬥最後武士刀還擊到底喺邊食煙先唔影響人？ / 64歲女子感染大鼠戊型肝炎曾光顧柴灣四間食肆餐廳賴商場污糟惹老鼠/ 台男偷拍女大生，行動兩次均失敗！不自量力理
 - 類別：鼠患；地區：未註明
@@ -16,20 +16,6 @@
 - 狀態：已發布
 - 來源：[LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wNWUtTW0xZ0hyaEc5QkE2eVJXb2tLaEN2LU1FbkpUQ0o2UEF5YVdIZmdZYTZIQWZUeVB0Y3RZb21DY2VmaWVlRjEtOGl6WlNReU8zMVB3?oc=5)
 
-## 【高】柴灣現大鼠戊型肝炎 食環署柴灣滅鼠檢控16宗捕5活鼠
-- 類別：鼠患、政府政策及執法；地區：未註明
-- 摘要：柴灣現大鼠戊型肝炎 食環署柴灣滅鼠檢控16宗捕5活鼠
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[新城廣播](https://news.google.com/rss/articles/CBMiggFBVV95cUxQV1RFQ1g4MXAtbHRleVpxQS04WnZjT2JfTURlMzJPUzhkZG43X2FEQXNmaHJLdXlYQWhEOTNydlM3bmxFbGhQVHpzMWNGdXExVkdDUWxNVnMyaEJ5S29SalhJa3RuWWE3bzAzQktUYkZYa2wxZVRaWVdNUW5BUnJiYktn?oc=5)
-
-## 【低】港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）
-- 類別：鼠患；地區：未註明
-- 摘要：港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）（共 3 個來源報道）
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[am730](https://news.google.com/rss/articles/CBMi7gJBVV95cUxOVElsdkdudlBmNUNmRFVyRnUxSTNzdGk4OEVBNFRGejZ4dXJJRl9vLXVFbEx5Q1hsZm9yMk1TWS00ZHhHQjR2a2FQOEN6QnlhcVZpYzE3S0t5emk0cXNObmJ1d0ZkOGNreVl6SzlqQmotanBOSlo4cldtemNhZlRaZk5TWnRPczdLdVRzdWFXTXM1OVNaRk0yVzRzei1IWTQyWDVJT05KWnIxVHdPVy04UGFBeU40OHJrVE14U0o1NllrV3hycWFncEREcUJwSWZ4X05KN0pySXhEVk15T0I2LUN1R2pwMzJYeFJCRDVoZkxSTHlVZUtwNG9SSlJ0MVBOTmJieHIyY2FfLS1SUXc5WFJlX3c1VzA2WmxlZDBBQTBXR0JHWUhpNXdRTWlkY0owWVpOdHAtWFlnSHkycnJVaDBDaEp4MFNzR01aS01iWGtsbzRnbC14UmF1b0c3eWxjS1YzWklXSGk2UlBVVnc?oc=5)；[Yahoo](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPajNJZWdVTU5HTklITHJWVE15MEpSMUJwZkp6OEpBTXVSY2VpSDl6UVNxNWlzNW01cWE2X0hFSmlweTBPcndxcFJVX2pHaVBITF93dDUyMUJySzdOcGh5MTMzQS03UnBtRUgtUTMxY3gxcmh4S3cyWVlHcU1RZnFLTWhsc2dlWll6Y1VWTVRWY2N2aEdpRmVrLTVMQWNoVjEyMmdCX2VXSFJkVDdBMmJNQUhxYWNGa2VxblprMllVeUlJSS1SbVdxdnI4RTRBclU0bTNPTFlsOWZsbFV4TnQ4a0ZSVXNvVDZkV1dCdGpKX1Z6cndyNmNRTFJwcFJ6VXpGcnNfdDBjMGRYUDBWUWw0dkswVGpaU3BwcUJzOVFLUFZJZmp5VFlucGx5bkxXU2k0SEFzZ1RxUVF0Nlc5TTJPbnc1OFh5QW5FaDZ0NG5mc1Z5YTdDYTlOWHJpeElJZw?oc=5)；[東周刊](https://news.google.com/rss/articles/CBMipwJBVV95cUxNSHZnWkZoVnVWaUxXMF9NMEx6Y2ZYME93RUxId2JpTGJ4Q25qazV6WUQxZWJiOUNuWnc2dzNNVWJmcWVKMkMxUjdHQ0w2d2JxdFJvTHlyRjVqMWpvM0MtOHB1alIzRXg0Wk02OS1ybnRfWFBVaVBEMm9PdFR5N1JPTXVhMmJUQ0lsZWRPV3EzaS05Wmw0NHJOWlo1UUdZTlcxVVZ6UjV5dHc1bm9pcndhb09JbDlIeXpLbmtGanRhUDR5ajF5cjlla3N5XzhWVVhfVDg2NE9LaktGdmttX19kSnNjUC1md091NFdSRDhpb1M4TXR5WUZtV3JLendUVEkyQjA5ZnZER3FzOEpDYXFZZzFzbXc1ekx0dHQwMk04cmg1Q2JCdkFB?oc=5)
-
 ## 【低】【透視代辦工程 系列之二】舊廈想逃出圍標網 誰知「代辦」變「代慢」 棚網遮天日拖兩年未完工 現鼠患蚊患夜夜驚竊匪
 - 類別：鼠患、蚊患及病媒疾病；地區：未註明
 - 摘要：【透視代辦工程 系列之二】舊廈想逃出圍標網 誰知「代辦」變「代慢」 棚網遮天日拖兩年未完工 現鼠患蚊患夜夜驚竊匪（共 2 個來源報道）
@@ -37,19 +23,12 @@
 - 狀態：已發布
 - 來源：[香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE1qbU5NZUVzSU9aM2tBck1wZVc5RW9IbVZTR2lpVEh0Q29QS2l5V0hwalBoS0lxX3YwdUJqTXphZjhzd3gtNXVVSk1MeUZIWVhvZjNVS1pISDY3Z3M5NHRSVEd2eXotMF8xOFJCSWJpNHNMOWlFNnhZ?oc=5)；[香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE1ObzJuMExkaUQ2c0lmcUdwdlMtOWo2VDNJbE1SbVJidTVacXM1NmxIVDgxd0RuUjFyRl83Wjc5anZhOVk1dlo3bjFkdzV4c1NsV1B2cS1wXzJKbFl3a0UtbkdrU3lvaVdqclNWN01xNHRrX0VzODJz?oc=5)
 
-## 【低】一線搜查｜綠置居宏緻苑入伙兩月爆嚴重鼠患 專家揭毗鄰工地、環保斗成兩大元兇
-- 類別：鼠患；地區：未註明
-- 摘要：一線搜查｜綠置居宏緻苑入伙兩月爆嚴重鼠患 專家揭毗鄰工地、環保斗成兩大元兇
+## 【低】DBKL to release 2.6mil Wolbachia mosquitoes to curb dengue
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：DBKL to release 2.6mil Wolbachia mosquitoes to curb dengue
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[i-CABLE](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOTXhtOHFQUTE5OE15ZGVlRDZRZDdDOUhOdHc2bUZlVU5hX003bkF2OVVZV1NmeVBrd1B2TlhmenlNRFl1dnA3bjJtTTVDbnprZmhrWGVoRmE0alUydXNlZ3dZMHlJaHR0czdmQ0dOLWV2QnFuOERfYVBLUTlKQkNHUGgtdHl6Rm5GbndKTTF1alh2ZjVTdC1mVTJLMGo4QXNHUjhXdVZaWW1MU1VnRC1rZ25YNFZmU2Z1ZUhhRUIxakxmV3VNMFRMVHYxMXJLWFZhSDVGNHZSRjhRWWJTcjFseEZKeWR6UlAyaXYyZjI5ODR0VDRualBXSHFGY2FjMmVnTkpPNFZCdmJBa0VTX3ladkRHeWZsNW0zbHBWaWpMN1lZUWVDZGI1NGV0N0NMZG9WQ3pYemtNRDI4WXEwbDFTTkNOVjhQbU5DSFI2T05xUGVWX21TaWtYSkVZZzBNZmpuZ3k3dmEzcDVBUQ?oc=5)
-
-## 【低】【大欖麥理浩徑10段上山尋石行山篇】伸脷石、老鼠石、多三角石室、兔仔石、漢堡包石等等
-- 類別：鼠患；地區：未註明
-- 摘要：【大欖麥理浩徑10段上山尋石行山篇】伸脷石、老鼠石、多三角石室、兔仔石、漢堡包石等等
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[U Lifestyle](https://news.google.com/rss/articles/CBMi1AJBVV95cUxQQmEzSHZXUEhzSnFoRlFnaXRkMjQ5M2NJMGpwWVEyQm9SNnpGamZoYm4tR3A5bWJDeHpoUHBVX2l6R0N3WTJ2eWNUOGFfQlFLdWxCa2xDMVNjZ3NEVFJ4eG5qOUl5eG83cnhEZTNfMkh1dS1WdWtBZ3VKeWQ3NnVScTN6Z3dlSEd2bnVNSlNHTVVEeFhEbkhueHBBZnRqNUwwYk8zLUt4YVZzdEFrQ2kyX0E4X3FxZHlZZWk5ZmNBVzVfclBlMnRzOEd5eVhUUkU1NXZsSV9kVnN3d0dRWEotRzdNVW5iTmpOblBxM1d4aHNua3VYTDNScmZkajkzWUxDQkI1T1FaLUxldDktTnltRnN0OHRKTExtWWF6QTZlNl9RUGRadWlXaExoc1JlSEtRZHc1WTdHUk9aamstMFh0UGRTRzQycTd6eWVveDBXTU8tMlVr?oc=5)
+- 來源：[NST Online](https://news.google.com/rss/articles/CBMitwFBVV95cUxOMEFNcDVIMnlKa3Q2eTlvOWM0UjNLbjF6amt1ZTdYZ2RVa3BOR2dMZVlzLW5ZUDBoU2FDN2VLaElGMVZ6Z0lLNU81MDlldHdBaUdqdXlUdFBCWi1IaWV4ZzBXdkR1M1BpRXQwU3FlRjN4ajlPc0RmaFdkNEp6djl1bHRfSGhYWTN0MDJPOER0X2ZnbGFSU2VrRng5VTBTeWZaOE0ydDFFZlk4cFdwYWtpeHNmTmJORVHSAaoBQVVfeXFMTnZWX0Y5WmNRNlNqVFhkMVplU2RSZmFuUTRCT2FVU3JDRWR2T3VjQTBYTERxZmhnU2s0UUMwX2JrMDFiRzY4WjNSYV9LX0xQaV94bEowRDlzdnJTZi1HYjAyOU1RdEdDWkt4OF9OVnVOOHBkMWotd2w4SnBGN1diMVFDV3VvdjZLSV85SkNqcEFHM0w2RGNQdC1VTmNiSkVHVDBZVVhpbUl6aUE?oc=5)
 
 ## 【低】遊日訂房必查！日本即時床蝨地圖繁中介面教學 附入房自保貼士
 - 類別：蟑螂及室內害蟲；地區：未註明
@@ -57,17 +36,3 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[香港01](https://news.google.com/rss/articles/CBMiqgNBVV95cUxNVjY4TExkUXk2NDdRekxLZXQ0ZllTSXN2Ry1fZ05qT2M4Vjl0azFSTEVNUUU0bElKTHBzX0hpZ19jak4wcF8tX284YklMRmdwWXJaR1B2bWVkOWpRUGtQZlpHVVczaTg0MW5rR2pnYTNCeGFTT2d2anhmVl9HUTRvNE50b0F6ZHdVVks3YnpxdmFheW80Q1A5eTVoYXJKcXFKZDR6Vm9NbXdmeWNYTzBnQmh4X0xNZGZCUXc3VEczTzk1R3I4YVBiVE5BeUZyRXZqY2xEeWNoaERqSHZBd3RzY3J5YjZSdkdUaHQ3VTFIYkNJUF84MmJiWmRWY1B1NWhzRGpZUXVMYmlHWVBNb3h1d0hBcGs5S0pLMUNsOVd0VmxjQkdBSUdhMG9ZNVR2ZUFNb1lKdlQwNEN1NzJIWVJ1d3g4QkpHOEplam1TOHdSY3RuLU0yeTMxVmNWT0laOTEtd29pRmhqZ2l2ZXhDa3lyY0JtOUp3N2c5eWJkV1F1T29URXBmTVNvV2ViQ01DemJRZ0Nxb09UT0s1c2t0Ul9rdDdTZDFER2hiMlE?oc=5)
-
-## 【低】​康文署將移除一棵位於中環香港動植物公園的古樹名木
-- 類別：技術及藥劑、政府政策及執法；地區：中西區
-- 摘要：康樂及文化事務署（康文署）今日（十二月十四日）表示，將於十二月二十一日（星期一）移除香港動植物公園一棵健康及結構狀況欠佳的古樹名木，以保障公眾安全。 有關的古樹名木是一棵香椿，高約十七米，於《古樹名木冊》內的編號為L…
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/14/P2026121400247.htm)
-
-## 【低】有片｜港鐵屯馬線老鼠車廂亂竄 網民：趕緊返迪士尼
-- 類別：鼠患；地區：未註明
-- 摘要：有片｜港鐵屯馬線老鼠車廂亂竄 網民：趕緊返迪士尼
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[橙新聞](https://news.google.com/rss/articles/CBMi3gJBVV95cUxNLUxzZnphai1fN1RnbU9BdHB1UHBXcHZNSHdsWlZPdy1VcGh6Qm00bkc5RkFaNUkwQU9wa0Z3d0wzbTZQQXl6a2ZZczBtMVJHUURWNTFaQXNIZEVTZk9pUWRGY0FOZXNQNm5wMUxjUXUwVTVWQkVuTkdjS3Jya1plR1V2UGRJODJfMWF3MVhpa2ZpQWxGeW9IXzhMbWIyQTlhajF3N1ZMZTZ6TE1VN2l4ekVteXRjZkR5dHVsajZnZk5yc09kdFE0ZThpVVhZZl82b3JnelpIZzFHbU9VbUpyM3o0ekE2VGtDT183VjlnVFhXLUlaM0w4SjRlUjNCU2FnQS1ILU1CbXpoeTB2TGVqUFpUalY0eVN4Z0R1bU0tanZ4OGpCT3lQbDhua1VneHZMX0dqT29QczdFOWhQT3pzUWV6ZGRSR2JQNjJ1TktEc3JzX1ZwX0ZId2R6bTM4Zw?oc=5)
