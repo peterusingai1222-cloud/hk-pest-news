@@ -1,20 +1,27 @@
 # 香港蟲害管理新聞每日摘要（2026-12-16）
 
-過去24小時共 3 個事件；高關注 1 個。
+過去24小時共 4 個事件；高關注 0 個。
 
-## 【高】大香港早晨第3343集 - 漢宣帝權鬥，徐如林疾如風！但感情用事遺禍後世！ / 公屋走廊吸煙口角變打鬥最後武士刀還擊到底喺邊食煙先唔影響人？ / 64歲女子感染大鼠戊型肝炎曾光顧柴灣四間食肆餐廳賴商場污糟惹老鼠/ 台男偷拍女大生，行動兩次均失敗！不自量力理
+## 【低】彭羚着Sports Bra騷結實「老鼠仔」 零贅肉身形獲讚凍齡天花板
 - 類別：鼠患；地區：未註明
-- 摘要：大香港早晨第3343集 - 漢宣帝權鬥，徐如林疾如風！但感情用事遺禍後世！ / 公屋走廊吸煙口角變打鬥最後武士刀還擊到底喺邊食煙先唔影響人？ / 64歲女子感染大鼠戊型肝炎曾光顧柴灣四間食肆餐廳賴商場污糟惹老鼠/ 台…
+- 摘要：彭羚着Sports Bra騷結實「老鼠仔」 零贅肉身形獲讚凍齡天花板
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[熱血時報](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xWVM0aU1nVnB5V19OclFXaWhWWTlwalhLZzJ1M0lrblJXNElUNUxpdlZDS0ZDY2xzUFhSSEZQc0ZvRnpOdENwdjZ4ZHkxOW1D?oc=5)
+- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMilwFBVV95cUxPMDhvMHo4ZzhZa25GcTBkN3RHYV9fd0t2bzNKYV9lSnAxREc0UEQtN2ZUcXJWYWU0aHpCY3ZrcWszYlVFdVpxVm9LbVZMcTg5XzNfUWpNckVVTkxEdFZNb0daTEN0Rmg2a3hxeXg4SEQ0UGhRc1BqY0hUWGRISkg4bk5weEkwU09ZaFNFWE12eVFNNGQ5Q0R3?oc=5)
 
-## 【低】【透視代辦工程 系列之二】舊廈想逃出圍標網 誰知「代辦」變「代慢」 棚網遮天日拖兩年未完工 現鼠患蚊患夜夜驚竊匪
-- 類別：鼠患、蚊患及病媒疾病；地區：未註明
-- 摘要：【透視代辦工程 系列之二】舊廈想逃出圍標網 誰知「代辦」變「代慢」 棚網遮天日拖兩年未完工 現鼠患蚊患夜夜驚竊匪（共 2 個來源報道）
+## 【低】安徽婦因瑣事怨恨鄰居 煮食油「摻老鼠藥」致1死1傷 終判囚10年
+- 類別：鼠患；地區：未註明
+- 摘要：安徽婦因瑣事怨恨鄰居 煮食油「摻老鼠藥」致1死1傷 終判囚10年
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE1qbU5NZUVzSU9aM2tBck1wZVc5RW9IbVZTR2lpVEh0Q29QS2l5V0hwalBoS0lxX3YwdUJqTXphZjhzd3gtNXVVSk1MeUZIWVhvZjNVS1pISDY3Z3M5NHRSVEd2eXotMF8xOFJCSWJpNHNMOWlFNnhZ?oc=5)；[香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE1ObzJuMExkaUQ2c0lmcUdwdlMtOWo2VDNJbE1SbVJidTVacXM1NmxIVDgxd0RuUjFyRl83Wjc5anZhOVk1dlo3bjFkdzV4c1NsV1B2cS1wXzJKbFl3a0UtbkdrU3lvaVdqclNWN01xNHRrX0VzODJz?oc=5)
+- 來源：[香港01](https://news.google.com/rss/articles/CBMioANBVV95cUxOUE9PVXhtRnhDUHJvSnJtODVoYVM5bVdNbm5PUlRVcGJ5RlBDNHZLbHEtMU82VmVvVFlZUlZ0cE1MR29VbmhFdlduNXUyajZzb3F3a3JzVDIzZk1BS1NjbGhhZ2xDTXZldjNwcWZZQXF5Y092bS1zcl9Fdy1NVFgyMF9yNmNZWnJXVHRoYUR6VkxPcGpoYWtteTdXbHZzaU1RUnhMeU01SGpyQ0taaUhpeVh0OGdobEFUWVhvZHNNZm9JLU5kSHFHU2hVbEpCcHRWQjh4bUZVZVZhX0lZdVgzTnBUbGdZTXNBdDVoNDFCSVBIb29lUjJ4cWM4dW0zbXo1V3RSWU5DYW1NR3RScUx4bEJTVExyQzBzMUlrNVViRHhWLWI4alhHOFRiNW01YTQ2VXd4YzFJTmRnYUlWLWtRQnprWlY3ZDZHNGNqUC1iQy1aZllRYlhoZEJIdFJNeVJicFBzcmZVMWI4bnJPYVp3V2oxem9reEM4WEUtSjY5bXppRkVnSTJUNml1YlRFNWZJU2tMR3IzQ1E4MzFESEpZdQ?oc=5)
+
+## 【低】有片｜九龍城廣場附近現鼠群 垃圾袋堆滿街邊老鼠橫行
+- 類別：鼠患；地區：九龍城
+- 摘要：有片｜九龍城廣場附近現鼠群 垃圾袋堆滿街邊老鼠橫行
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[橙新聞](https://news.google.com/rss/articles/CBMi9AJBVV95cUxPWXp0YTlCTnI5R2JadWgyMi1xeHpEZ2k5VUZuM0Vzdk5oNlNONElvMng4UzFORjJpT0h0WE9sejNRa1NhUjIteHBxaktPcVVieXZveWRTWVFVTXlZT0lBeDBhYnVuWVFpNnZkdDdrTVNzR3RjNHJYVXEzUkVkSTZncW1vcWFHZENHRS1ZMWFuRjk0X0F6cVJwdk1DN3ZvMmd2UkI4U09qd0NvSmJvYlhhT1hZWnFuXy1yNEV5V0ZOdktKWWJXOXlTdTlTSkYteE92S18tdW4ycUJwVjQ5OHk5Sm4xXzRPdktkNXU5RHhVaS1HVDdTUG5nQllXQlo4Sm1QMjVkbTQ4TWx2Vkptc2JScEhmTUkzWFV0NE5DX0Z2Ry03dTg4bjVLWHczQU81SkZZZ19hQ25Wai05UXItRE11UXExNkpxUTZUdGo0ME1CRUZTalFSNkU3Q0Z5eUhTVEZMX0toSDE0bnc3dEZ3YTVieHNZYWY?oc=5)
 
 ## 【低】DBKL to release 2.6mil Wolbachia mosquitoes to curb dengue
 - 類別：蚊患及病媒疾病；地區：未註明
