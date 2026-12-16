@@ -1,6 +1,27 @@
-# 香港蟲害管理新聞每日摘要（2026-12-16）
+# 香港蟲害管理新聞每日摘要（2026-12-17）
 
-過去24小時共 4 個事件；高關注 0 個。
+過去24小時共 7 個事件；高關注 0 個。
+
+## 【中】收 US$80 幫朋友清潔 Xbox 主機 勁過曱甴屋 拆開內含大量屍體與蟲卵
+- 類別：蟑螂及室內害蟲；地區：未註明
+- 摘要：收 US$80 幫朋友清潔 Xbox 主機 勁過曱甴屋 拆開內含大量屍體與蟲卵
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[電腦領域HKEPC Hardware](https://news.google.com/rss/articles/CBMi-wJBVV95cUxOXzR2ZUtwT2VFWEl4dENPVTFlWHNNYmczTE5sRXNlQzh1RmlGOEZNeS1QUjc1Qk1OMVd2U3RHSWlPYkptSF9uSUw0RVBodlBWTU5la1FMcmRDeWFSV2JNU0xuWExvQVJ4S0d1Mmd0a1Y2M3IyNklTQTJPVWhPeGVrYXItQkdBVUdFdVQzSmdUVkp3X3JMenlhM1gwY0VOU2QtQ01xdmxSbmFra3NqOF8xMzBWSldPaHozZ0tfRXhOZEotby1DMGlfQjhCR3Jkb0VnNkNabG9RamZOcktKb0FuY1dlbTlqWE9vNl9EU21WVHg4N0NGQTU3UDFhLVFKclRvQXVXanIweGdfWkljb2szNnZuTHRYbFJyY2xaQVRQVlBXMXJZT3JyWkdfc0ppai10cTVOR05ialdWWTZ5WWlaR3RYR2R5dE1wN2FKdC1ZdEZsWjJyNWxKVFo0eWgxTk5YTlUyWkl1OUh2dkZlaXhPeDROR2dOd1JoQmFj?oc=5)
+
+## 【低】戴番眼罩一放到底！老鼠斑終於上枱
+- 類別：鼠患；地區：未註明
+- 摘要：戴番眼罩一放到底！老鼠斑終於上枱（共 2 個來源報道）
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[競馬網](https://news.google.com/rss/articles/CBMikAJBVV95cUxONkxocTZiQllPWkRJZlpia3lxaXpEbHF3YlpOem1uMk1icGx6RnpCY2tDUVpmZFBtaGYzcmZPazlHTW1tTlFXT2phbWJEbzdldmd3ZE9nYWF5MzltRnBCcjZKQUd1b1J2QXBwcWhWSms1Y0hZNXN4R21PTTlGaTlnUVlwblZtQi1MbmpyaTQ3U2pqTFNIXzBxMS05VUdQRDFrYWNHSEJKVjFOakY0akFjVWZ0N3Y1dXRsMlk0RzVObEFLeEtvWFhTLV9Hbl9HRTl0Q1I5NjhTVkhKZUVVMnhIRlFuakFTZFZnU1NzQ2x3NUc0NThOV1RQZmR6UlY2dVNZYks5eklqQ2ROUVV6OEJEYQ?oc=5)；[競馬網](https://news.google.com/rss/articles/CBMi4AFBVV95cUxONlRHQU1rZzh6UW53dUdGbTNRdm82X0kzNDFyNEZmUXhrLV96LW0wZG1yc2FkcTF3dS1DMHpYWnVBME5Ec1FyQUFna3hneVVFVHBRR2NvMTE1dDF2OEtwNEtGazhhNlgzV3l2VmN3NnNZOGhzSktOaDhreDRTZG5wXzZOZFZ6U2JITTNWT1hLaWplSS0zMjF1VjRWdFF2NjRJd2Q1M2s0UXVWeE9UTGlkTjRoODVmOFA0Y1YwUkJFbG51VlZwal9aSGlTbDZrMk8zUzNyakJSYTZxSEZVQXE1Rw?oc=5)
+
+## 【低】馬場密探048｜落飛黨得手 「老鼠斑」被大咬
+- 類別：鼠患；地區：未註明
+- 摘要：馬場密探048｜落飛黨得手 「老鼠斑」被大咬
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[星島頭條](https://news.google.com/rss/articles/CBMimgJBVV95cUxNX1lhMFhnblc2TndCV3k5VElDc0dsLU9RaVZaLTI5ZXBIWklqVVk1ckJYOHAzcmE2X25qWEhZUFYtdkNpVjl6YXBxM1llTV9FLW5kU1dqZjNfQWxtVHBqRFp1T0dLa3MzTXk2amF2eFR0eXpGZ1l5VkhxUVpJVDN2TlIxV1JTZHJxV0pER1Z0ckkwX293MkRnX0Q0bXllUkN6dENhUHJBQkMtWUEzdFdiZUJ2S2pNMUs1N3ZaV2lYYVFCUmR3cnUyVGFyd3pLTVdNRS1uOUthb0l0SDRaNkRWUkQ0NW10Yzg1LU83eDE0NUZVWTFiYTl3TmFxYWEwVGpiRUNkU2dJM3JJd29OLW9jTWdDTmtTd1BVa3c?oc=5)
 
 ## 【低】彭羚着Sports Bra騷結實「老鼠仔」 零贅肉身形獲讚凍齡天花板
 - 類別：鼠患；地區：未註明
