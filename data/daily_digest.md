@@ -1,6 +1,20 @@
 # 香港蟲害管理新聞每日摘要（2026-12-17）
 
-過去24小時共 12 個事件；高關注 1 個。
+過去24小時共 19 個事件；高關注 3 個。
+
+## 【高】衞生署提醒市民歡度節日仍需防範傳染病
+- 類別：蚊患及病媒疾病、政府政策及執法；地區：未註明
+- 摘要：聖誕及新年假期將至，衞生署衞生防護中心（中心）今日（十二月十七日）提醒市民，不論是留港或到外地歡度節日亦要時刻注意個人、食物及環境衞生，以預防各種在冬季較常見或與旅遊相關的傳染病。由於本港和全球多處地區流感活躍程度均…
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/17/P2026121700446.htm)
+
+## 【高】【成果顯著】梁振英會見東帝汶總理 回顧共享基金會於當地登革熱防控等成果 就醫療及公共衞生人道援助合作交換意見
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：【成果顯著】梁振英會見東帝汶總理 回顧共享基金會於當地登革熱防控等成果 就醫療及公共衞生人道援助合作交換意見
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[LOOOP MEDIA LIMITED](https://news.google.com/rss/articles/CBMi1AVBVV95cUxPbHpMdUlUZWZNZXltUkZuSmRXTUR6d2RwX19mUGxxanhiYmpFV0NVekF5Qll1Rm12ZllwYTlMc2pWcl84VjBnZ0xvUFRNWFd6c21vbURrNHBuZEJ6YkVTTDVwT2J3WlVPRUtHb3ZiWXNXdDBOVVNlNG9wX1RuZXVoaHB0ZVo0YUZnaVhRVWZwS1lMckZlVkxUbjNKc3FJYVV1bEFia3c0eWRUMlF4bW14dUdUZ2R5WHFOVXZmQ3hMNFNCeFJCYzFwQ1VKX2ZGX3BzbUJNWTRqS2lfMExYczk1Q3ZfN2tjb1h3SGI4OXFKUkJjTk10LU91TW55TVMyRzBaa1ZaUlNXZ1hpbzJKelROU1NCY1Ryd2RjUTlBZUlaZGlnVzJiWmtPcjFyRkwzMnJSWGFXVXZiNlo5alV6aXdYT0Z4R0RTNmdfd0VvZkFoekJlRzFWa0YwRmR5dXNRUmZyNi16N1p2cnNLVEZzcWpoTVdfbDcyYWFkYy01SUtBcXgxUHZCLTlZUFdNWi02TUNUbVgxSFJkeUk4MFFUMDlUN0ZKVGk2RVAzQ1lhSWNsU3NLeGgwSGQ0aG9pZ2t5TjV2T0QzYWp0Vkp6X2Z0a2hITWZQNmNlMjZWZURiNUhaRmhCWklWMnlOeDF4TjI0RzMzYV9aR0pHdHZWZTdCUERMV2xHVU1NQldRMDFnM3pub2YxRF9lLWZqU1ZGZHRnQjlIdjQ2LXBFbm45MGkzbkUwLVpIbWxfdTdYMlozS1dkdmUya19fN0RKRVlnR1NPR3lfdDZWMlpLV0R1YVplSFNBd1k5bXpVSHBiNlRJdnR2Y3ZIVUdwOUx2UnhhMDJ1ZnZwWS1MbXZ4QjZrcHNMdV9obEZyUlV3YjNIaGFPNVkySEZOMDVZOHdwUU16enpGOGpBVEtqV0VZT052RlpmMlZVUEpKejdlWjBhVEpSeFZUYWFsb19z?oc=5)
 
 ## 【高】谷歌推出疾病暴發預警計劃，利用AI預測埃博拉、登革熱傳播風險
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -29,6 +43,41 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[競馬網](https://news.google.com/rss/articles/CBMikAJBVV95cUxONkxocTZiQllPWkRJZlpia3lxaXpEbHF3YlpOem1uMk1icGx6RnpCY2tDUVpmZFBtaGYzcmZPazlHTW1tTlFXT2phbWJEbzdldmd3ZE9nYWF5MzltRnBCcjZKQUd1b1J2QXBwcWhWSms1Y0hZNXN4R21PTTlGaTlnUVlwblZtQi1MbmpyaTQ3U2pqTFNIXzBxMS05VUdQRDFrYWNHSEJKVjFOakY0akFjVWZ0N3Y1dXRsMlk0RzVObEFLeEtvWFhTLV9Hbl9HRTl0Q1I5NjhTVkhKZUVVMnhIRlFuakFTZFZnU1NzQ2x3NUc0NThOV1RQZmR6UlY2dVNZYks5eklqQ2ROUVV6OEJEYQ?oc=5)；[競馬網](https://news.google.com/rss/articles/CBMi4AFBVV95cUxONlRHQU1rZzh6UW53dUdGbTNRdm82X0kzNDFyNEZmUXhrLV96LW0wZG1yc2FkcTF3dS1DMHpYWnVBME5Ec1FyQUFna3hneVVFVHBRR2NvMTE1dDF2OEtwNEtGazhhNlgzV3l2VmN3NnNZOGhzSktOaDhreDRTZG5wXzZOZFZ6U2JITTNWT1hLaWplSS0zMjF1VjRWdFF2NjRJd2Q1M2s0UXVWeE9UTGlkTjRoODVmOFA0Y1YwUkJFbG51VlZwal9aSGlTbDZrMk8zUzNyakJSYTZxSEZVQXE1Rw?oc=5)
+
+## 【低】am730. . 好活潑咁走嚟走去 https://www.am730.com.hk/article/1069681 #九龍城 #鼠患 #滅鼠 #am730
+- 類別：鼠患；地區：九龍城
+- 摘要：am730. . 好活潑咁走嚟走去 https://www.am730.com.hk/article/1069681 #九龍城 #鼠患 #滅鼠 #am730
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[Facebook](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQYWEtNkp0SlFRYmtOUVJLaTIwbm5LUkFYSWNZaFBwSXNKNEZDczV3bHBkUkc1LWREa2IwT204UDJWVHB1a1l3aE1nTjJ5QUJxYVFhcTJXOTNHTTl2SFczYk5ZS21hWDJQc0tkdjYzUXJPZUdCd2dwb1hJNjZvQ1NTeGMxZUQzS05UajNSenc4VlU4c3B5d1Y1aVBrcnJQOThpXzU3cmdZUGR5dndNQ0JNWlFJbWtITl9QRjRhdzF4SVZqMElhNjlrem45YXF0SDlSOWxqcE1CNFo4TDJJWFh2SUpoeTBCWWFITVJFd1BNWXBsWlVleDd6cnhIRjBIRVNMSmtsTWZpY1hMSzNkNW0yM1RhQTU2YjdDMFh2X1IxbE9MM0xScVJOMDdn?oc=5)
+
+## 【低】貓捉老鼠戰！輝達晶片遭美國限制 中國科技巨頭另闢管道取得算力
+- 類別：鼠患；地區：未註明
+- 摘要：貓捉老鼠戰！輝達晶片遭美國限制 中國科技巨頭另闢管道取得算力
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxPem1EcmlYZnB3MDlNUW5KZUw4VWRDd1RMVUdacVM5blg2dVJENUNjY1RYNmtSWjRuVXhvR29hcEVJdm9tUWZZN2hQR01nX3QxQjExWmRwQi1vTHhLUzJSNXlRejEyUFlBNmVGSVlCMm80aEJPNEhuaGx1Y1pHSGM1T0N0c1NBVEpwaFZkcQ?oc=5)
+
+## 【低】【芯片大戰】「貓捉老鼠」遊戲繼續傳騰訊阿里研租美國數據中心算力避禁令芯片走私路線擴至歐韓
+- 類別：鼠患；地區：未註明
+- 摘要：【芯片大戰】「貓捉老鼠」遊戲繼續傳騰訊阿里研租美國數據中心算力避禁令芯片走私路線擴至歐韓
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[香港經濟日報HKET](https://news.google.com/rss/articles/CBMilwFBVV95cUxORXdyMWxpbnRWSE11dDBwLTRfajNGQzVsU1BHX0o1RjBWLUlaSW1waHRQRDRrZEdWVFFtNlNLWXV1UDY0b21ZYWNyT3hjd29kRjctT0hGQi11bzk5UjY5Ui1LQW0wZnNrUkFYeGUxb0hmeEF2eXJac0gwS3ZkMGRtYkF3MUN2bXliMkVERENfVmVFVEtubFpN?oc=5)
+
+## 【低】美中算力大戰「貓捉老鼠」？傳中國企業改變「走私」路徑與直接「登陸」雙管齊下
+- 類別：鼠患；地區：未註明
+- 摘要：美中算力大戰「貓捉老鼠」？傳中國企業改變「走私」路徑與直接「登陸」雙管齊下
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[Newtalk新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xUzBNRVVTX2lrUjItWl9aQ1dvQldOTjZQeXFSZjhCS2NyeGZMUUNFRDJCZ3V4a0dFcWxrYUNKTzdGRjZod04zdGliSFZQOEZLRFh3SGtGQk5Tbms?oc=5)
+
+## 【低】嘉道理農場暨植物園拯救中心接收第80,000 隻野生動物樹麻雀誤中老鼠膠獲救
+- 類別：鼠患；地區：未註明
+- 摘要：嘉道理農場暨植物園拯救中心接收第80,000 隻野生動物樹麻雀誤中老鼠膠獲救
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[巴士的報](https://news.google.com/rss/articles/CBMi6AJBVV95cUxOcHl6YTFheTM1aERMRy1OT2FPbHpxUTBmN2RScXNOcENIUUlZMFpLU0VJbGwwUkRRVXhoWEtaRVdBaTdMU0tBcjY2RnhuS3hJWi1xZXh2R3V6UVNFWjBQYjIzRDMxWUxmRWVUYTJMaG9wU0F0OFBfbWlxaVhNV3RicURvbnMzQzFYbFpiUjk4WTNKdW5sYWhFYmZscVBORVEwSkdrVHAxOGh1ckxGUkRMdmh6bVVuSGVMalFPVGIyQU5KanBaUkt6emdrd0V3REhHTnRPbnZsTzBleVZEYWdGWlZKcnEtbWliaWlRM25SQVFGS29KREhiRWFHcTJld1pJemsyNjNOZnBOa29oeTZpQ044SEthT2JXaWpFSEttRjBuQThXZzU4eHRIVENGZ041VG1rcUZLeGFrbGt5RkVReHc3TTVsTU5UTUJMYjBvaWcwTjhwU3ozck9ISmIxWVRnYktKOUluVEg?oc=5)
 
 ## 【低】九龍城垃圾堆鼠群通風口出入 隔日「食花生」觀摩老鼠籠
 - 類別：鼠患；地區：九龍城
