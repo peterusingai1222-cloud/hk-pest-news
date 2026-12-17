@@ -1,6 +1,20 @@
 # 香港蟲害管理新聞每日摘要（2026-12-17）
 
-過去24小時共 7 個事件；高關注 0 個。
+過去24小時共 12 個事件；高關注 1 個。
+
+## 【高】谷歌推出疾病暴發預警計劃，利用AI預測埃博拉、登革熱傳播風險
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：谷歌推出疾病暴發預警計劃，利用AI預測埃博拉、登革熱傳播風險
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[TradingView](https://news.google.com/rss/articles/CBMiakFVX3lxTE9VZFB4YVpBcEp3VFdlLWtqU0pDcXhBUmZQU1NYamhwTnYtaEI2NGtzUHFrVWI2QXc3YjV5RUgwNGNIVHhmYy1vay1qdXltczdja1JSazlVUXd5RW9UcUhNekcwZnV2M3BuZkE?oc=5)
+
+## 【中】東張西望跟進｜九龍城老鼠橫生霸垃圾堆食環火速派員巡查：將持續跟進及覆檢- 東張+
+- 類別：鼠患；地區：九龍城
+- 摘要：東張西望跟進｜九龍城老鼠橫生霸垃圾堆食環火速派員巡查：將持續跟進及覆檢- 東張+
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[myTV SUPER](https://news.google.com/rss/articles/CBMiuARBVV95cUxPd1A2NWhBSHpVdnE0dnk1RUg5QzJZS2Vpem1DUGFEZUlabERVbDhzQ0Q0aGlDcHE2ZGQ1QXBUcExGVmNtSGFLaTNOc29LZWIzRzBRYTFMTXJQM1dCb09nQWZZWWJvYjZoSHpzcktHeHFON2ZzU2EwRnQ2YTZXOFZjM3kydUROcVJCM05qeEpma3ZzcEs4cGNGbDRnR19hc1RoZy05QjFpc2I3VVFSUFdmRmNOWWcxclBkeUdNQ01nTWZUS01ZWlBySUN0aTNyMHZaUmd0WEllWUhMclZWb3U4RnpoS01MbzFvd3ZhMDBWYlZtZ0pGZkRDTnBIRmpPVWx1djdJS1ZISzNwNDJXZkt6VWg4NHBtQlotTHM0Si1YLXFIMmtSRzY5cGxhNVpNU2VtVEY5S1psZzcxXzlqX0o5Smw5UmNhSGt4M0FEZ3hMdUZ6cEdEZ0xfSGRCNlBmWWdxR253Ym5oRTYtZnlzamhpTHFlblNRcE5LbGRLRnJ1eXNtaEdwS1pSWVdfVE5VVlg1MUhyMm8xNFR1ZGp3OE0zN0VWS3o5SkZpdnJLM3RvcnBwbHhTOThPSS0xeHh0Mm5RMWlqQUhTNFJxVlIzLUxUWFdMamxETkowdUdfRnBxQWFVVFNyWDM4WmQxVG9XVWdObVFLc0tqeExZcVBUR1VTYXRydmxnd1hMUjRwY05LMmk0MFVNTXZmZzJUdFpJRmRhWGt0YVo2TUd4U0EwVTA5NmVmZW1oOGJu?oc=5)
 
 ## 【中】收 US$80 幫朋友清潔 Xbox 主機 勁過曱甴屋 拆開內含大量屍體與蟲卵
 - 類別：蟑螂及室內害蟲；地區：未註明
@@ -15,6 +29,34 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[競馬網](https://news.google.com/rss/articles/CBMikAJBVV95cUxONkxocTZiQllPWkRJZlpia3lxaXpEbHF3YlpOem1uMk1icGx6RnpCY2tDUVpmZFBtaGYzcmZPazlHTW1tTlFXT2phbWJEbzdldmd3ZE9nYWF5MzltRnBCcjZKQUd1b1J2QXBwcWhWSms1Y0hZNXN4R21PTTlGaTlnUVlwblZtQi1MbmpyaTQ3U2pqTFNIXzBxMS05VUdQRDFrYWNHSEJKVjFOakY0akFjVWZ0N3Y1dXRsMlk0RzVObEFLeEtvWFhTLV9Hbl9HRTl0Q1I5NjhTVkhKZUVVMnhIRlFuakFTZFZnU1NzQ2x3NUc0NThOV1RQZmR6UlY2dVNZYks5eklqQ2ROUVV6OEJEYQ?oc=5)；[競馬網](https://news.google.com/rss/articles/CBMi4AFBVV95cUxONlRHQU1rZzh6UW53dUdGbTNRdm82X0kzNDFyNEZmUXhrLV96LW0wZG1yc2FkcTF3dS1DMHpYWnVBME5Ec1FyQUFna3hneVVFVHBRR2NvMTE1dDF2OEtwNEtGazhhNlgzV3l2VmN3NnNZOGhzSktOaDhreDRTZG5wXzZOZFZ6U2JITTNWT1hLaWplSS0zMjF1VjRWdFF2NjRJd2Q1M2s0UXVWeE9UTGlkTjRoODVmOFA0Y1YwUkJFbG51VlZwal9aSGlTbDZrMk8zUzNyakJSYTZxSEZVQXE1Rw?oc=5)
+
+## 【低】九龍城垃圾堆鼠群通風口出入 隔日「食花生」觀摩老鼠籠
+- 類別：鼠患；地區：九龍城
+- 摘要：九龍城垃圾堆鼠群通風口出入 隔日「食花生」觀摩老鼠籠
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[am730](https://news.google.com/rss/articles/CBMi-gJBVV95cUxOZXdHc0hXQTl4X255RVNzNmtSZmZFWjBpZHJUbUFmNlhUaGxVdnFMYzBvZk9fZkRvUTEtZUxZZng1cEpKWG1CSDVfLXhvbFVlN0hDT1Z0UVVwZ1lxdWVRZ2VQNjZya2IyQ2ptdWRBUGY5aTNodkVvMTBZUTdlUE5zNHVobU0wZlRBZjZpRXl3c1JPclBTNkVOQWZJTUYxNlBTR3M2WGZpamd1X2dmemdrR3hrQjMwaWh1QUhiM0pTUDZCYWYyY2JNYWQzQTEyWnhhek10REhYWlUwemp1bjA3MGc5NENSaHRJYWtqSUt6SjBuMWczWEp5d0UxNlUtaEhjV2plWkNXa2ZIY1kwaGtJMW5xYzMwUUNpeU4wcUV0Rm5DMHBhSl83N2xna3NEeDVETHk1QWQ3MGNfamZsaWFEMWpvV0FwYmhFNmkwOThmQlk0SHV6MGlCemNCSjZWcEVobWxWWjlmOS1tcmFDZ045M3NoeTNINGxxZGc?oc=5)
+
+## 【低】九龍城廣場鼠患｜食環署增設鼠餌盒等 老鼠依然橫行無忌
+- 類別：鼠患、政府政策及執法；地區：九龍城
+- 摘要：九龍城廣場鼠患｜食環署增設鼠餌盒等 老鼠依然橫行無忌
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[香港01](https://news.google.com/rss/articles/CBMigANBVV95cUxQT0ViOEhtcnI3eXNCNE9meUpvX0c2Rnk4YS1HUmFkUWw2X2VyTWI4Y25Udlp3Y3Y1WHhZTkVaQm1LVU9LcTlWSEU1ODE3bG0zN2F6aVdUQzI2VDEwUlZMa2U0WW5DR21WQUdaMjBQSHJOU0lUblJCMGNHOXJvcVBZLWNobE9hYlZLbHpIS2lBMDBTTVVUYXZJUzBWd0xNZTVHa1Zka2VVYnpqRGVZYzVXcEx0U2tnRW56T294UEZqQzByYlZHMG5BUzl4Ny1lcTlaUHhLb2hHRVczaWgteW9VOXg0NFpnQTVoY3RfeXd0VkJaQS01LVM0SjJoNGt2cmlwV3VKb3hRU2hjbEhUcUhVZWYtVzdHRTJlTnNGbFRiMTBiUnR6TGZQUFB2eUtGWlYxSFNnNW9PLUtuNHBVNTZ5ZXR5V3phMGhTTlBkZzRlbzZZM1lPa1ZvZTNSSXl0OGp0NkNZX0N3OEJ4dVJ2LVYxQUFjbjdXZllNektLZUVIWEo?oc=5)
+
+## 【低】中共「燕子、白蟻」策略在台蔓延！ 學者：應嚴審港澳人士來台
+- 類別：白蟻及木材害蟲；地區：未註明
+- 摘要：中共「燕子、白蟻」策略在台蔓延！ 學者：應嚴審港澳人士來台
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[自由時報](https://news.google.com/rss/articles/CBMiakFVX3lxTE41engzS3pCMU1WQWhTRU01eTJyaEdjZ0dxb3loYm9PZkw0RFB5dzlYeW8tN0hzalhPY1l2ZGpHR2cxeVhBVkZRaGh0VmhyelVaTWRPZWkzbnEybUdMZUNnTEZJQW80Wmhib0HSAW9BVV95cUxNNG9RMnY1MTc1SzRWeUs1Q0JEaFBKTXNrM3hIMnBjSkRnTm9mcE85Zl9sNGtiMWx1WmtLenF4NVkzS3NIQlZvYzJFdTRvMVBUdWxwQVZ4TWdldGpEZTRNQXdHNnp1eHV2OU5WVko5SUk?oc=5)
+
+## 【低】貓捉老鼠！美新規難防堵陸企繞道歐洲、南韓開新走私路線- 政治圈
+- 類別：鼠患；地區：未註明
+- 摘要：貓捉老鼠！美新規難防堵陸企繞道歐洲、南韓開新走私路線- 政治圈
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE5IVV80QzQ2VlJpd2d3TVNEOWRIN01xUVB0WXUyeEpXV3Rrak1vWVc4Tl9pTEVHbHE3bm5KSXpMOEJUcU1NdHZNSTFnMDgzNjFNMGZhcGNwRUE2eFl6R3ZwWmoxWm1RdW9DRWFtVVFn?oc=5)
 
 ## 【低】馬場密探048｜落飛黨得手 「老鼠斑」被大咬
 - 類別：鼠患；地區：未註明
@@ -43,10 +85,3 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[橙新聞](https://news.google.com/rss/articles/CBMi9AJBVV95cUxPWXp0YTlCTnI5R2JadWgyMi1xeHpEZ2k5VUZuM0Vzdk5oNlNONElvMng4UzFORjJpT0h0WE9sejNRa1NhUjIteHBxaktPcVVieXZveWRTWVFVTXlZT0lBeDBhYnVuWVFpNnZkdDdrTVNzR3RjNHJYVXEzUkVkSTZncW1vcWFHZENHRS1ZMWFuRjk0X0F6cVJwdk1DN3ZvMmd2UkI4U09qd0NvSmJvYlhhT1hZWnFuXy1yNEV5V0ZOdktKWWJXOXlTdTlTSkYteE92S18tdW4ycUJwVjQ5OHk5Sm4xXzRPdktkNXU5RHhVaS1HVDdTUG5nQllXQlo4Sm1QMjVkbTQ4TWx2Vkptc2JScEhmTUkzWFV0NE5DX0Z2Ry03dTg4bjVLWHczQU81SkZZZ19hQ25Wai05UXItRE11UXExNkpxUTZUdGo0ME1CRUZTalFSNkU3Q0Z5eUhTVEZMX0toSDE0bnc3dEZ3YTVieHNZYWY?oc=5)
-
-## 【低】DBKL to release 2.6mil Wolbachia mosquitoes to curb dengue
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：DBKL to release 2.6mil Wolbachia mosquitoes to curb dengue
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[NST Online](https://news.google.com/rss/articles/CBMitwFBVV95cUxOMEFNcDVIMnlKa3Q2eTlvOWM0UjNLbjF6amt1ZTdYZ2RVa3BOR2dMZVlzLW5ZUDBoU2FDN2VLaElGMVZ6Z0lLNU81MDlldHdBaUdqdXlUdFBCWi1IaWV4ZzBXdkR1M1BpRXQwU3FlRjN4ajlPc0RmaFdkNEp6djl1bHRfSGhYWTN0MDJPOER0X2ZnbGFSU2VrRng5VTBTeWZaOE0ydDFFZlk4cFdwYWtpeHNmTmJORVHSAaoBQVVfeXFMTnZWX0Y5WmNRNlNqVFhkMVplU2RSZmFuUTRCT2FVU3JDRWR2T3VjQTBYTERxZmhnU2s0UUMwX2JrMDFiRzY4WjNSYV9LX0xQaV94bEowRDlzdnJTZi1HYjAyOU1RdEdDWkt4OF9OVnVOOHBkMWotd2w4SnBGN1diMVFDV3VvdjZLSV85SkNqcEFHM0w2RGNQdC1VTmNiSkVHVDBZVVhpbUl6aUE?oc=5)
