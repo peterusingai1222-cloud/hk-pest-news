@@ -1,6 +1,6 @@
-# 香港蟲害管理新聞每日摘要（2026-12-17）
+# 香港蟲害管理新聞每日摘要（2026-12-18）
 
-過去24小時共 19 個事件；高關注 3 個。
+過去24小時共 15 個事件；高關注 3 個。
 
 ## 【高】衞生署提醒市民歡度節日仍需防範傳染病
 - 類別：蚊患及病媒疾病、政府政策及執法；地區：未註明
@@ -23,6 +23,13 @@
 - 狀態：已發布
 - 來源：[TradingView](https://news.google.com/rss/articles/CBMiakFVX3lxTE9VZFB4YVpBcEp3VFdlLWtqU0pDcXhBUmZQU1NYamhwTnYtaEI2NGtzUHFrVWI2QXc3YjV5RUgwNGNIVHhmYy1vay1qdXltczdja1JSazlVUXd5RW9UcUhNekcwZnV2M3BuZkE?oc=5)
 
+## 【中】科學滅鼠追蹤剿「大本營」 跨部門片區防治
+- 類別：鼠患；地區：未註明
+- 摘要：科學滅鼠追蹤剿「大本營」 跨部門片區防治
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[星島頭條](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNamI1bU0zWWx3NnBjU1VQVnRGa2h6R3MwR2Y0Wlc1R0pWbVN3cnA0RkVKbkxvcVZVTGEtckF6NDZHNU8yU1J6V1VZQ0RwUFcwWFJlN196ZFp2c1hCZVg3X0lxOVhiLVZmVGlPdkliLS1ESWZzS3hwaWkxcTYyeFU1Z3hCcnhrbUU3eFk1c1dtRUJvcHcxYlRjSmpHV3FQOWlBaFVoNGtVVTVxM0ZLSGNidmZfQTFncHdPQzg3RjVOZFV6ZndTZjR2SzZycE9PYVBtNE9NdmtZMjllX3FlOWpzWXNhdWppYjhiYUlYU1h3dmFTZlBOQVBPUk1yZkFaME1PUlUzcmkzdFFlSGlkNGh0YmhCUkw1RTZaUGxVMm5WVGNwcHF2ZDZPVG1yNzhpODI4R0FSZVgxUS1FUnJ5cktudnF5OA?oc=5)
+
 ## 【中】東張西望跟進｜九龍城老鼠橫生霸垃圾堆食環火速派員巡查：將持續跟進及覆檢- 東張+
 - 類別：鼠患；地區：九龍城
 - 摘要：東張西望跟進｜九龍城老鼠橫生霸垃圾堆食環火速派員巡查：將持續跟進及覆檢- 東張+
@@ -30,19 +37,19 @@
 - 狀態：已發布
 - 來源：[myTV SUPER](https://news.google.com/rss/articles/CBMiuARBVV95cUxPd1A2NWhBSHpVdnE0dnk1RUg5QzJZS2Vpem1DUGFEZUlabERVbDhzQ0Q0aGlDcHE2ZGQ1QXBUcExGVmNtSGFLaTNOc29LZWIzRzBRYTFMTXJQM1dCb09nQWZZWWJvYjZoSHpzcktHeHFON2ZzU2EwRnQ2YTZXOFZjM3kydUROcVJCM05qeEpma3ZzcEs4cGNGbDRnR19hc1RoZy05QjFpc2I3VVFSUFdmRmNOWWcxclBkeUdNQ01nTWZUS01ZWlBySUN0aTNyMHZaUmd0WEllWUhMclZWb3U4RnpoS01MbzFvd3ZhMDBWYlZtZ0pGZkRDTnBIRmpPVWx1djdJS1ZISzNwNDJXZkt6VWg4NHBtQlotTHM0Si1YLXFIMmtSRzY5cGxhNVpNU2VtVEY5S1psZzcxXzlqX0o5Smw5UmNhSGt4M0FEZ3hMdUZ6cEdEZ0xfSGRCNlBmWWdxR253Ym5oRTYtZnlzamhpTHFlblNRcE5LbGRLRnJ1eXNtaEdwS1pSWVdfVE5VVlg1MUhyMm8xNFR1ZGp3OE0zN0VWS3o5SkZpdnJLM3RvcnBwbHhTOThPSS0xeHh0Mm5RMWlqQUhTNFJxVlIzLUxUWFdMamxETkowdUdfRnBxQWFVVFNyWDM4WmQxVG9XVWdObVFLc0tqeExZcVBUR1VTYXRydmxnd1hMUjRwY05LMmk0MFVNTXZmZzJUdFpJRmRhWGt0YVo2TUd4U0EwVTA5NmVmZW1oOGJu?oc=5)
 
-## 【中】收 US$80 幫朋友清潔 Xbox 主機 勁過曱甴屋 拆開內含大量屍體與蟲卵
-- 類別：蟑螂及室內害蟲；地區：未註明
-- 摘要：收 US$80 幫朋友清潔 Xbox 主機 勁過曱甴屋 拆開內含大量屍體與蟲卵
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[電腦領域HKEPC Hardware](https://news.google.com/rss/articles/CBMi-wJBVV95cUxOXzR2ZUtwT2VFWEl4dENPVTFlWHNNYmczTE5sRXNlQzh1RmlGOEZNeS1QUjc1Qk1OMVd2U3RHSWlPYkptSF9uSUw0RVBodlBWTU5la1FMcmRDeWFSV2JNU0xuWExvQVJ4S0d1Mmd0a1Y2M3IyNklTQTJPVWhPeGVrYXItQkdBVUdFdVQzSmdUVkp3X3JMenlhM1gwY0VOU2QtQ01xdmxSbmFra3NqOF8xMzBWSldPaHozZ0tfRXhOZEotby1DMGlfQjhCR3Jkb0VnNkNabG9RamZOcktKb0FuY1dlbTlqWE9vNl9EU21WVHg4N0NGQTU3UDFhLVFKclRvQXVXanIweGdfWkljb2szNnZuTHRYbFJyY2xaQVRQVlBXMXJZT3JyWkdfc0ppai10cTVOR05ialdWWTZ5WWlaR3RYR2R5dE1wN2FKdC1ZdEZsWjJyNWxKVFo0eWgxTk5YTlUyWkl1OUh2dkZlaXhPeDROR2dOd1JoQmFj?oc=5)
-
-## 【低】戴番眼罩一放到底！老鼠斑終於上枱
+## 【低】貓捉老鼠戰！輝達晶片遭美國限制 中國科技巨頭另闢管道取得算力
 - 類別：鼠患；地區：未註明
-- 摘要：戴番眼罩一放到底！老鼠斑終於上枱（共 2 個來源報道）
+- 摘要：貓捉老鼠戰！輝達晶片遭美國限制 中國科技巨頭另闢管道取得算力（共 2 個來源報道）
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[競馬網](https://news.google.com/rss/articles/CBMikAJBVV95cUxONkxocTZiQllPWkRJZlpia3lxaXpEbHF3YlpOem1uMk1icGx6RnpCY2tDUVpmZFBtaGYzcmZPazlHTW1tTlFXT2phbWJEbzdldmd3ZE9nYWF5MzltRnBCcjZKQUd1b1J2QXBwcWhWSms1Y0hZNXN4R21PTTlGaTlnUVlwblZtQi1MbmpyaTQ3U2pqTFNIXzBxMS05VUdQRDFrYWNHSEJKVjFOakY0akFjVWZ0N3Y1dXRsMlk0RzVObEFLeEtvWFhTLV9Hbl9HRTl0Q1I5NjhTVkhKZUVVMnhIRlFuakFTZFZnU1NzQ2x3NUc0NThOV1RQZmR6UlY2dVNZYks5eklqQ2ROUVV6OEJEYQ?oc=5)；[競馬網](https://news.google.com/rss/articles/CBMi4AFBVV95cUxONlRHQU1rZzh6UW53dUdGbTNRdm82X0kzNDFyNEZmUXhrLV96LW0wZG1yc2FkcTF3dS1DMHpYWnVBME5Ec1FyQUFna3hneVVFVHBRR2NvMTE1dDF2OEtwNEtGazhhNlgzV3l2VmN3NnNZOGhzSktOaDhreDRTZG5wXzZOZFZ6U2JITTNWT1hLaWplSS0zMjF1VjRWdFF2NjRJd2Q1M2s0UXVWeE9UTGlkTjRoODVmOFA0Y1YwUkJFbG51VlZwal9aSGlTbDZrMk8zUzNyakJSYTZxSEZVQXE1Rw?oc=5)
+- 來源：[PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxPem1EcmlYZnB3MDlNUW5KZUw4VWRDd1RMVUdacVM5blg2dVJENUNjY1RYNmtSWjRuVXhvR29hcEVJdm9tUWZZN2hQR01nX3QxQjExWmRwQi1vTHhLUzJSNXlRejEyUFlBNmVGSVlCMm80aEJPNEhuaGx1Y1pHSGM1T0N0c1NBVEpwaFZkcQ?oc=5)；[科技島](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3eTlxUF9ZNGpLYXRmdy1HTTd1Z1BTZHp2Snd4czgyT1hkTVZqUk5UUjA0M0F5WjE0bHp6WDNzazluWWJSdkM4anl6VmJMbDVDZ0wtV2s0ZUJ3cnlXU2pz?oc=5)
+
+## 【低】貓捉老鼠！美新規難防堵陸企繞道歐洲、南韓開新走私路線- 政治圈
+- 類別：鼠患；地區：未註明
+- 摘要：貓捉老鼠！美新規難防堵陸企繞道歐洲、南韓開新走私路線- 政治圈（共 2 個來源報道）
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE5IVV80QzQ2VlJpd2d3TVNEOWRIN01xUVB0WXUyeEpXV3Rrak1vWVc4Tl9pTEVHbHE3bm5KSXpMOEJUcU1NdHZNSTFnMDgzNjFNMGZhcGNwRUE2eFl6R3ZwWmoxWm1RdW9DRWFtVVFn?oc=5)；[富聯網](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUlMtb1Bod3RFa21tTUJJZzZDMzhwUjU3Vks4U21LU0F5V1dpbDdxYWFYN19LQXYxLUdtMFRnV0hrUkJOQU9xekVMU2U4eXZsZ1ducG5wVUJDTXA5RVdNV3d2amt1aE9wNFdKUUlkYV83djVHTm5iTGdQYkljTnJ0UWhHZ050WnFi?oc=5)
 
 ## 【低】am730. . 好活潑咁走嚟走去 https://www.am730.com.hk/article/1069681 #九龍城 #鼠患 #滅鼠 #am730
 - 類別：鼠患；地區：九龍城
@@ -50,13 +57,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[Facebook](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQYWEtNkp0SlFRYmtOUVJLaTIwbm5LUkFYSWNZaFBwSXNKNEZDczV3bHBkUkc1LWREa2IwT204UDJWVHB1a1l3aE1nTjJ5QUJxYVFhcTJXOTNHTTl2SFczYk5ZS21hWDJQc0tkdjYzUXJPZUdCd2dwb1hJNjZvQ1NTeGMxZUQzS05UajNSenc4VlU4c3B5d1Y1aVBrcnJQOThpXzU3cmdZUGR5dndNQ0JNWlFJbWtITl9QRjRhdzF4SVZqMElhNjlrem45YXF0SDlSOWxqcE1CNFo4TDJJWFh2SUpoeTBCWWFITVJFd1BNWXBsWlVleDd6cnhIRjBIRVNMSmtsTWZpY1hMSzNkNW0yM1RhQTU2YjdDMFh2X1IxbE9MM0xScVJOMDdn?oc=5)
-
-## 【低】貓捉老鼠戰！輝達晶片遭美國限制 中國科技巨頭另闢管道取得算力
-- 類別：鼠患；地區：未註明
-- 摘要：貓捉老鼠戰！輝達晶片遭美國限制 中國科技巨頭另闢管道取得算力
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxPem1EcmlYZnB3MDlNUW5KZUw4VWRDd1RMVUdacVM5blg2dVJENUNjY1RYNmtSWjRuVXhvR29hcEVJdm9tUWZZN2hQR01nX3QxQjExWmRwQi1vTHhLUzJSNXlRejEyUFlBNmVGSVlCMm80aEJPNEhuaGx1Y1pHSGM1T0N0c1NBVEpwaFZkcQ?oc=5)
 
 ## 【低】【芯片大戰】「貓捉老鼠」遊戲繼續傳騰訊阿里研租美國數據中心算力避禁令芯片走私路線擴至歐韓
 - 類別：鼠患；地區：未註明
@@ -79,6 +79,13 @@
 - 狀態：已發布
 - 來源：[巴士的報](https://news.google.com/rss/articles/CBMi6AJBVV95cUxOcHl6YTFheTM1aERMRy1OT2FPbHpxUTBmN2RScXNOcENIUUlZMFpLU0VJbGwwUkRRVXhoWEtaRVdBaTdMU0tBcjY2RnhuS3hJWi1xZXh2R3V6UVNFWjBQYjIzRDMxWUxmRWVUYTJMaG9wU0F0OFBfbWlxaVhNV3RicURvbnMzQzFYbFpiUjk4WTNKdW5sYWhFYmZscVBORVEwSkdrVHAxOGh1ckxGUkRMdmh6bVVuSGVMalFPVGIyQU5KanBaUkt6emdrd0V3REhHTnRPbnZsTzBleVZEYWdGWlZKcnEtbWliaWlRM25SQVFGS29KREhiRWFHcTJld1pJemsyNjNOZnBOa29oeTZpQ044SEthT2JXaWpFSEttRjBuQThXZzU4eHRIVENGZ041VG1rcUZLeGFrbGt5RkVReHc3TTVsTU5UTUJMYjBvaWcwTjhwU3ozck9ISmIxWVRnYktKOUluVEg?oc=5)
 
+## 【低】九龍城後巷現鼠患 群鼠捕鼠籠中覓食 (14:12) - 20261217 - 港聞
+- 類別：鼠患、技術及藥劑；地區：九龍城
+- 摘要：九龍城後巷現鼠患 群鼠捕鼠籠中覓食 (14:12) - 20261217 - 港聞
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[明報新聞網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxQenFBTU5neG9lZ3NKZmFTY1JyeEhKVmFIWl9tWVdwalluamFET2o1d2h1ZElNdy1VYVR6d2ZJVVdENUVwN25jNHlRQ0EtQ3Zyd1lqTEdwckpmQ1RLTGwxTEZTMjV0dmdRUnExMzNQNkw1bUlEdHBxSng1d1dlTTBzWXZFRXFIVElGX3h3ZjZaNGFtV09MUnAyTTdhZk5XeFRvZ1I5enBVdzRRQ2lFMVVXUlZfMGRMaTJEZllTVFM3eUdpWTNCcHIwcmdSTmVEX1dya3ZtYlpmNlAtakU2Zk1NdFgwaS1hdlhXOExjWTlRTUtYZ2J6NGdXSXVSbFlOWUk1WE5WVkl3SG9OQXRLSFNjeGRtVERqTmxXNmdGbGd0d3NRcmVVZEJ6VlZ3T19SYnc5dHZ1R2VWMkZ0dDdjOHNLY1R6SW5va2hpLWJXLTRjUmE?oc=5)
+
 ## 【低】九龍城垃圾堆鼠群通風口出入 隔日「食花生」觀摩老鼠籠
 - 類別：鼠患；地區：九龍城
 - 摘要：九龍城垃圾堆鼠群通風口出入 隔日「食花生」觀摩老鼠籠
@@ -99,38 +106,3 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[自由時報](https://news.google.com/rss/articles/CBMiakFVX3lxTE41engzS3pCMU1WQWhTRU01eTJyaEdjZ0dxb3loYm9PZkw0RFB5dzlYeW8tN0hzalhPY1l2ZGpHR2cxeVhBVkZRaGh0VmhyelVaTWRPZWkzbnEybUdMZUNnTEZJQW80Wmhib0HSAW9BVV95cUxNNG9RMnY1MTc1SzRWeUs1Q0JEaFBKTXNrM3hIMnBjSkRnTm9mcE85Zl9sNGtiMWx1WmtLenF4NVkzS3NIQlZvYzJFdTRvMVBUdWxwQVZ4TWdldGpEZTRNQXdHNnp1eHV2OU5WVko5SUk?oc=5)
-
-## 【低】貓捉老鼠！美新規難防堵陸企繞道歐洲、南韓開新走私路線- 政治圈
-- 類別：鼠患；地區：未註明
-- 摘要：貓捉老鼠！美新規難防堵陸企繞道歐洲、南韓開新走私路線- 政治圈
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE5IVV80QzQ2VlJpd2d3TVNEOWRIN01xUVB0WXUyeEpXV3Rrak1vWVc4Tl9pTEVHbHE3bm5KSXpMOEJUcU1NdHZNSTFnMDgzNjFNMGZhcGNwRUE2eFl6R3ZwWmoxWm1RdW9DRWFtVVFn?oc=5)
-
-## 【低】馬場密探048｜落飛黨得手 「老鼠斑」被大咬
-- 類別：鼠患；地區：未註明
-- 摘要：馬場密探048｜落飛黨得手 「老鼠斑」被大咬
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[星島頭條](https://news.google.com/rss/articles/CBMimgJBVV95cUxNX1lhMFhnblc2TndCV3k5VElDc0dsLU9RaVZaLTI5ZXBIWklqVVk1ckJYOHAzcmE2X25qWEhZUFYtdkNpVjl6YXBxM1llTV9FLW5kU1dqZjNfQWxtVHBqRFp1T0dLa3MzTXk2amF2eFR0eXpGZ1l5VkhxUVpJVDN2TlIxV1JTZHJxV0pER1Z0ckkwX293MkRnX0Q0bXllUkN6dENhUHJBQkMtWUEzdFdiZUJ2S2pNMUs1N3ZaV2lYYVFCUmR3cnUyVGFyd3pLTVdNRS1uOUthb0l0SDRaNkRWUkQ0NW10Yzg1LU83eDE0NUZVWTFiYTl3TmFxYWEwVGpiRUNkU2dJM3JJd29OLW9jTWdDTmtTd1BVa3c?oc=5)
-
-## 【低】彭羚着Sports Bra騷結實「老鼠仔」 零贅肉身形獲讚凍齡天花板
-- 類別：鼠患；地區：未註明
-- 摘要：彭羚着Sports Bra騷結實「老鼠仔」 零贅肉身形獲讚凍齡天花板
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMilwFBVV95cUxPMDhvMHo4ZzhZa25GcTBkN3RHYV9fd0t2bzNKYV9lSnAxREc0UEQtN2ZUcXJWYWU0aHpCY3ZrcWszYlVFdVpxVm9LbVZMcTg5XzNfUWpNckVVTkxEdFZNb0daTEN0Rmg2a3hxeXg4SEQ0UGhRc1BqY0hUWGRISkg4bk5weEkwU09ZaFNFWE12eVFNNGQ5Q0R3?oc=5)
-
-## 【低】安徽婦因瑣事怨恨鄰居 煮食油「摻老鼠藥」致1死1傷 終判囚10年
-- 類別：鼠患；地區：未註明
-- 摘要：安徽婦因瑣事怨恨鄰居 煮食油「摻老鼠藥」致1死1傷 終判囚10年
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[香港01](https://news.google.com/rss/articles/CBMioANBVV95cUxOUE9PVXhtRnhDUHJvSnJtODVoYVM5bVdNbm5PUlRVcGJ5RlBDNHZLbHEtMU82VmVvVFlZUlZ0cE1MR29VbmhFdlduNXUyajZzb3F3a3JzVDIzZk1BS1NjbGhhZ2xDTXZldjNwcWZZQXF5Y092bS1zcl9Fdy1NVFgyMF9yNmNZWnJXVHRoYUR6VkxPcGpoYWtteTdXbHZzaU1RUnhMeU01SGpyQ0taaUhpeVh0OGdobEFUWVhvZHNNZm9JLU5kSHFHU2hVbEpCcHRWQjh4bUZVZVZhX0lZdVgzTnBUbGdZTXNBdDVoNDFCSVBIb29lUjJ4cWM4dW0zbXo1V3RSWU5DYW1NR3RScUx4bEJTVExyQzBzMUlrNVViRHhWLWI4alhHOFRiNW01YTQ2VXd4YzFJTmRnYUlWLWtRQnprWlY3ZDZHNGNqUC1iQy1aZllRYlhoZEJIdFJNeVJicFBzcmZVMWI4bnJPYVp3V2oxem9reEM4WEUtSjY5bXppRkVnSTJUNml1YlRFNWZJU2tMR3IzQ1E4MzFESEpZdQ?oc=5)
-
-## 【低】有片｜九龍城廣場附近現鼠群 垃圾袋堆滿街邊老鼠橫行
-- 類別：鼠患；地區：九龍城
-- 摘要：有片｜九龍城廣場附近現鼠群 垃圾袋堆滿街邊老鼠橫行
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[橙新聞](https://news.google.com/rss/articles/CBMi9AJBVV95cUxPWXp0YTlCTnI5R2JadWgyMi1xeHpEZ2k5VUZuM0Vzdk5oNlNONElvMng4UzFORjJpT0h0WE9sejNRa1NhUjIteHBxaktPcVVieXZveWRTWVFVTXlZT0lBeDBhYnVuWVFpNnZkdDdrTVNzR3RjNHJYVXEzUkVkSTZncW1vcWFHZENHRS1ZMWFuRjk0X0F6cVJwdk1DN3ZvMmd2UkI4U09qd0NvSmJvYlhhT1hZWnFuXy1yNEV5V0ZOdktKWWJXOXlTdTlTSkYteE92S18tdW4ycUJwVjQ5OHk5Sm4xXzRPdktkNXU5RHhVaS1HVDdTUG5nQllXQlo4Sm1QMjVkbTQ4TWx2Vkptc2JScEhmTUkzWFV0NE5DX0Z2Ry03dTg4bjVLWHczQU81SkZZZ19hQ25Wai05UXItRE11UXExNkpxUTZUdGo0ME1CRUZTalFSNkU3Q0Z5eUhTVEZMX0toSDE0bnc3dEZ3YTVieHNZYWY?oc=5)

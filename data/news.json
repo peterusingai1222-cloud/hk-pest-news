@@ -1,7 +1,30 @@
 {
-  "generated": "2026-12-17T11:23:51.866709+00:00",
+  "generated": "2026-12-17T22:31:10.700007+00:00",
   "count": 272,
   "items": [
+    {
+      "id": "7aedb924d25e",
+      "title": "科學滅鼠追蹤剿「大本營」 跨部門片區防治",
+      "summary": "科學滅鼠追蹤剿「大本營」 跨部門片區防治",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "中",
+      "priority_reason": "防治",
+      "districts": [],
+      "first_seen": "2026-12-17T19:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "科學滅鼠追蹤剿「大本營」 跨部門片區防治",
+          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNamI1bU0zWWx3NnBjU1VQVnRGa2h6R3MwR2Y0Wlc1R0pWbVN3cnA0RkVKbkxvcVZVTGEtckF6NDZHNU8yU1J6V1VZQ0RwUFcwWFJlN196ZFp2c1hCZVg3X0lxOVhiLVZmVGlPdkliLS1ESWZzS3hwaWkxcTYyeFU1Z3hCcnhrbUU3eFk1c1dtRUJvcHcxYlRjSmpHV3FQOWlBaFVoNGtVVTVxM0ZLSGNidmZfQTFncHdPQzg3RjVOZFV6ZndTZjR2SzZycE9PYVBtNE9NdmtZMjllX3FlOWpzWXNhdWppYjhiYUlYU1h3dmFTZlBOQVBPUk1yZkFaME1PUlUzcmkzdFFlSGlkNGh0YmhCUkw1RTZaUGxVMm5WVGNwcHF2ZDZPVG1yNzhpODI4R0FSZVgxUS1FUnJ5cktudnF5OA?oc=5",
+          "media": "星島頭條",
+          "published": "2026-12-17T19:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "b86e850be1e4",
       "title": "am730. . 好活潑咁走嚟走去 https://www.am730.com.hk/article/1069681 #九龍城 #鼠患 #滅鼠 #am730",
@@ -30,7 +53,7 @@
     {
       "id": "ad1ce5f1efdd",
       "title": "貓捉老鼠戰！輝達晶片遭美國限制 中國科技巨頭另闢管道取得算力",
-      "summary": "貓捉老鼠戰！輝達晶片遭美國限制 中國科技巨頭另闢管道取得算力",
+      "summary": "貓捉老鼠戰！輝達晶片遭美國限制 中國科技巨頭另闢管道取得算力（共 2 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -45,6 +68,13 @@
           "title": "貓捉老鼠戰！輝達晶片遭美國限制 中國科技巨頭另闢管道取得算力",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPem1EcmlYZnB3MDlNUW5KZUw4VWRDd1RMVUdacVM5blg2dVJENUNjY1RYNmtSWjRuVXhvR29hcEVJdm9tUWZZN2hQR01nX3QxQjExWmRwQi1vTHhLUzJSNXlRejEyUFlBNmVGSVlCMm80aEJPNEhuaGx1Y1pHSGM1T0N0c1NBVEpwaFZkcQ?oc=5",
           "media": "PChome Online 新聞",
+          "published": "2026-12-17T09:49:56+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "貓捉老鼠戰！輝達晶片遭美國限制 中國科技巨頭另闢管道取得算力",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3eTlxUF9ZNGpLYXRmdy1HTTd1Z1BTZHp2Snd4czgyT1hkTVZqUk5UUjA0M0F5WjE0bHp6WDNzazluWWJSdkM4anl6VmJMbDVDZ0wtV2s0ZUJ3cnlXU2pz?oc=5",
+          "media": "科技島",
           "published": "2026-12-17T09:49:56+00:00",
           "tier": "media"
         }
@@ -139,6 +169,32 @@
           "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOcHl6YTFheTM1aERMRy1OT2FPbHpxUTBmN2RScXNOcENIUUlZMFpLU0VJbGwwUkRRVXhoWEtaRVdBaTdMU0tBcjY2RnhuS3hJWi1xZXh2R3V6UVNFWjBQYjIzRDMxWUxmRWVUYTJMaG9wU0F0OFBfbWlxaVhNV3RicURvbnMzQzFYbFpiUjk4WTNKdW5sYWhFYmZscVBORVEwSkdrVHAxOGh1ckxGUkRMdmh6bVVuSGVMalFPVGIyQU5KanBaUkt6emdrd0V3REhHTnRPbnZsTzBleVZEYWdGWlZKcnEtbWliaWlRM25SQVFGS29KREhiRWFHcTJld1pJemsyNjNOZnBOa29oeTZpQ044SEthT2JXaWpFSEttRjBuQThXZzU4eHRIVENGZ041VG1rcUZLeGFrbGt5RkVReHc3TTVsTU5UTUJMYjBvaWcwTjhwU3ozck9ISmIxWVRnYktKOUluVEg?oc=5",
           "media": "巴士的報",
           "published": "2026-12-17T06:58:38+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "54977ac3c392",
+      "title": "九龍城後巷現鼠患 群鼠捕鼠籠中覓食 (14:12) - 20261217 - 港聞",
+      "summary": "九龍城後巷現鼠患 群鼠捕鼠籠中覓食 (14:12) - 20261217 - 港聞",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患",
+        "技術及藥劑"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [
+        "九龍城"
+      ],
+      "first_seen": "2026-12-17T06:12:07+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "九龍城後巷現鼠患 群鼠捕鼠籠中覓食 (14:12) - 20261217 - 港聞",
+          "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQenFBTU5neG9lZ3NKZmFTY1JyeEhKVmFIWl9tWVdwalluamFET2o1d2h1ZElNdy1VYVR6d2ZJVVdENUVwN25jNHlRQ0EtQ3Zyd1lqTEdwckpmQ1RLTGwxTEZTMjV0dmdRUnExMzNQNkw1bUlEdHBxSng1d1dlTTBzWXZFRXFIVElGX3h3ZjZaNGFtV09MUnAyTTdhZk5XeFRvZ1I5enBVdzRRQ2lFMVVXUlZfMGRMaTJEZllTVFM3eUdpWTNCcHIwcmdSTmVEX1dya3ZtYlpmNlAtakU2Zk1NdFgwaS1hdlhXOExjWTlRTUtYZ2J6NGdXSXVSbFlOWUk1WE5WVkl3SG9OQXRLSFNjeGRtVERqTmxXNmdGbGd0d3NRcmVVZEJ6VlZ3T19SYnc5dHZ1R2VWMkZ0dDdjOHNLY1R6SW5va2hpLWJXLTRjUmE?oc=5",
+          "media": "明報新聞網",
+          "published": "2026-12-17T06:12:07+00:00",
           "tier": "media"
         }
       ]
@@ -268,7 +324,7 @@
     {
       "id": "e4655c69ab79",
       "title": "貓捉老鼠！美新規難防堵陸企繞道歐洲、南韓開新走私路線- 政治圈",
-      "summary": "貓捉老鼠！美新規難防堵陸企繞道歐洲、南韓開新走私路線- 政治圈",
+      "summary": "貓捉老鼠！美新規難防堵陸企繞道歐洲、南韓開新走私路線- 政治圈（共 2 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -284,6 +340,13 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5IVV80QzQ2VlJpd2d3TVNEOWRIN01xUVB0WXUyeEpXV3Rrak1vWVc4Tl9pTEVHbHE3bm5KSXpMOEJUcU1NdHZNSTFnMDgzNjFNMGZhcGNwRUE2eFl6R3ZwWmoxWm1RdW9DRWFtVVFn?oc=5",
           "media": "中時新聞網",
           "published": "2026-12-17T01:18:05+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "《國際產業》貓捉老鼠!美新規難防堵 陸企繞道歐洲、南韓開新走私路線",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUlMtb1Bod3RFa21tTUJJZzZDMzhwUjU3Vks4U21LU0F5V1dpbDdxYWFYN19LQXYxLUdtMFRnV0hrUkJOQU9xekVMU2U4eXZsZ1ducG5wVUJDTXA5RVdNV3d2amt1aE9wNFdKUUlkYV83djVHTm5iTGdQYkljTnJ0UWhHZ050WnFi?oc=5",
+          "media": "富聯網",
+          "published": "2026-12-17T02:08:00+00:00",
           "tier": "media"
         }
       ]
@@ -6849,53 +6912,6 @@
           "media": "Investing.com 香港 - 股市報價& 財經新聞",
           "published": "2026-11-17T23:27:11+00:00",
           "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "94b8b2668647",
-      "title": "珀麗灣沙灘現老鼠藥 專家斥危害小童健康 管理處稱已提醒承辦商",
-      "summary": "珀麗灣沙灘現老鼠藥 專家斥危害小童健康 管理處稱已提醒承辦商",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "中",
-      "priority_reason": "提醒",
-      "districts": [],
-      "first_seen": "2026-11-17T16:37:06+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "珀麗灣沙灘現老鼠藥 專家斥危害小童健康 管理處稱已提醒承辦商",
-          "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNa0pyZWVjYl9TNl84dlhmMmtEdDRkWlRkRF8xUDdRczd1NjBHVVRtekVBZDlfcjBZY2lpNms0WUdTUjFpZFpXcFlwUTBlLVpoRWtsay1CX0pfRlBSbGV6M3BoRVdLUDRDY0tQRXYyLW15T3VCYjNCTmtiSmFkYk41WUdhLXhwWmVWMnVUbW4wUGRxYjQwWW1yZy10THhmM1h4WTBhQVlpcENLVk1ubG1Sa3lINWhNaVZ4NDhRcGw1Y2tfQlNoYXJXS25leXFxRDljTkgzMUpzRmphV0ttekFCbjZvSmw2ZkFNN3VDVmR6N1c5NUx3MFNMSWpwblZSVzdyeldTMUUyNjQ0eG9UcXdLRFI3a3ZsNE4yLUxxVDdwdzZyR2lmTDVQZ1d2TDAwZU5ZQ2M3MVlQVFdIN1Jqd3VndllIc19VaDN1ZUNIT0RFVjRXNlNsbDFVUFFZVUtXYmhqRUFES1UxQWY0MGZCNXlUak9OUDdmZjdmZEtFZVVhYUtfSUxKMVdSYlpvU1Zza0V3MXN0WDBPVC1JN1p4Ynp6RHh4SnRuUVU0eHkzUVJJQlgwNjlVRmdZZXlyeDljUjRzLVRtZ1VqOGU?oc=5",
-          "media": "香港01",
-          "published": "2026-11-17T16:37:06+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "119d741f1af6",
-      "title": "衞生署舉行「白水晶」跨部門公共衞生演習 提升防控新型傳染病的應變能力和防範意識（附圖）",
-      "summary": "衞生署衞生防護中心（中心）今日（十一月十七日）聯同多個政府部門和輔助部隊舉行代號「白水晶」的公共衞生演習，旨在提升本港應對新型傳染病的應變能力，並加強持份者對突發公共衞生事件的防範意識。是次實地演習約有110名代表參…",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患",
-        "政府政策及執法"
-      ],
-      "priority": "高",
-      "priority_reason": "鼠疫、醫院、爆發",
-      "districts": [],
-      "first_seen": "2026-11-17T11:55:00+00:00",
-      "tier": "official",
-      "sources": [
-        {
-          "title": "衞生署舉行「白水晶」跨部門公共衞生演習 提升防控新型傳染病的應變能力和防範意識（附圖）",
-          "url": "https://www.info.gov.hk/gia/general/202611/17/P2026111700409.htm",
-          "media": "政府新聞公報 RSS",
-          "published": "2026-11-17T11:55:00+00:00",
-          "tier": "official"
         }
       ]
     }
