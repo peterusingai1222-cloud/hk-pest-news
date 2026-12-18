@@ -1,9 +1,14 @@
 {
-  "time": "2026-12-17T22:31:10.700007+00:00",
-  "fetched": 594,
-  "kept": 20,
-  "new_events": 2,
-  "merged": 2,
-  "errors": [],
+  "time": "2026-12-18T11:01:44.423185+00:00",
+  "fetched": 576,
+  "kept": 13,
+  "new_events": 6,
+  "merged": 3,
+  "errors": [
+    {
+      "source": "gn_site_hket",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "drafts_pending": 0
 }

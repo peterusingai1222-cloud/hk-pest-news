@@ -1,11 +1,166 @@
 {
-  "generated": "2026-12-17T22:31:10.700007+00:00",
-  "count": 272,
+  "generated": "2026-12-18T11:01:44.423185+00:00",
+  "count": 275,
   "items": [
+    {
+      "id": "0e7c90949492",
+      "title": "新增一宗外地傳入登革熱個案 病人潛伏期曾到越南",
+      "summary": "新增一宗外地傳入登革熱個案 病人潛伏期曾到越南",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱",
+      "districts": [],
+      "first_seen": "2026-12-18T09:46:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "新增一宗外地傳入登革熱個案 病人潛伏期曾到越南",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jZ0NGUTgwTjdsaU9Oa3l3TnlpeWs1d0RlSEE2M2hTTnA2dGltZThzbHQ2OURPS3BjSGt0TnY0dmdHUlRNbTJEWXMwNzBiTnZBWjJZYmhYTU0wNTRCT2czelNDdDVkRVlxdXBEeTl5VQ?oc=5",
+          "media": "香港電台新聞網",
+          "published": "2026-12-18T09:46:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "fcb0bb062aba",
+      "title": "Health authorities warn of dengue and chikungunya risks as holidays approach; urge mosquito bite prevention measures.",
+      "summary": "Health authorities warn of dengue and chikungunya risks as holidays approach; urge mosquito bite prevention …",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-18T09:15:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "Health authorities warn of dengue and chikungunya risks as holidays approach; urge mosquito bite prevention measures.",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSUxxbEJIdVlHWGhoUmlrUjJxSUpNdkZLbDF3blpoUHlRdnEwdkwxTGZGOU5MQjhCcTU2UDFLU0xLZmloc0xJUDdOaXhicDZlTDFuem5pRXlHZl9KOTBtamtYeHRGa3NKbHdwTi1nOWZEbVpQckdXMjgzTk9tZ0swT0xudzdzalJzVnRvZHJNZ1F3UEkwcDZLN3dCN3hZQk53cmdXSmVVN1U1Z3RhWF95SklsQklwX2ltUGJkREo2VnVubVFacGs3aHdHS2VGOV9xVU5OMFFkaThOMGllUEVQcmRuZUhzM2NwdUx2MHB2N3VPNEhhcWlzVlJ4cw?oc=5",
+          "media": "巴士的報",
+          "published": "2026-12-18T09:15:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "8d99d1709ab0",
+      "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+      "summary": "衞生署衞生防護中心（中心）今日（十二月十八日）公布登革熱和基孔肯雅熱的最新情況。中心提醒市民雖然已踏入冬季，但有時氣温仍然溫和，間中亦有驟雨，令蚊子有機會滋生。另外、聖誕及新年假期將至，不少市民會前往東南亞等蚊傳疾病…（共 2 個來源報道）",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病",
+        "政府政策及執法"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱、基孔肯雅熱、本地個案",
+      "districts": [],
+      "first_seen": "2026-12-18T09:15:00+00:00",
+      "tier": "official",
+      "sources": [
+        {
+          "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+          "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800470.htm",
+          "media": "政府新聞公報 RSS",
+          "published": "2026-12-18T09:15:00+00:00",
+          "tier": "official"
+        },
+        {
+          "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEZW4wWmU1bnVJZ3pmNWNYTkdObm5ST01lV05wUHQyamY1OURlR1Y0bkhqNVRUNUZFNDBKX0Vlc1lzZ1dYYlRfZHQ5NGxRVjk1VkRDaUNpMVd4QXBoM2VnVklhdjdvenhFNXlnWmpXRWM5Z0U?oc=5",
+          "media": "www.info.gov.hk",
+          "published": "2026-12-18T10:12:15+00:00",
+          "tier": "official"
+        }
+      ]
+    },
+    {
+      "id": "86e2020f27ee",
+      "title": "食環署成立「滅鼠特遣隊」 署長主持誓師儀式",
+      "summary": "食環署成立「滅鼠特遣隊」 署長主持誓師儀式（共 2 個來源報道）",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患",
+        "政府政策及執法"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-18T08:31:28+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "食環署成立「滅鼠特遣隊」 署長主持誓師儀式",
+          "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOd2l3NkhxYzFJdjlLNWRDeVlLcy1DMW5tZzhmb2FIb1R4bWhJcmZYYTNyZTRxbmstd2IzTW1rYlc0aFZkVmFlTnN3QVpRNXBKU3Vpc1REOFhLSHlYTlZ2OWRobzZPWE5ZdEJzQ3BMUm5DUUtYSjNaRS1fWFZmc05iYTBtb0lHOGtrNEk4OGJzS3VwVmxxRzhDUzR6OXJLdndmLVRvRG9oSjQtRXEwUlk4VE5PSnhweHdMRTRrRFJLVGlHMzctd1BzTzhwYmpUc0N4RDB4cFVjd1lteVJkQWp4VGJmZGNsQ1JsVER2cFJvZ05FQW9PVS1HdzJmSVlTUXByWU9yNjZXbmVaTk9iQ21iUGpjSExTV0QxdEdaSWIwcllrOHNoanBPSTNHUUUzOVVwRkN0Um5ZVVlUZjk3?oc=5",
+          "media": "am730",
+          "published": "2026-12-18T08:31:28+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "滅鼠特遣隊",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTTcwZFlwRE5pNXVCNmdpcVpRRXpaV3BrRi0yYjdOVUlwY0RUTVNtS04taTNlb2Y1OGFfVkZScDV5SndlZXBoSjFja3hxSmEzREQ4SENBeWQ1OUZYZ1VkNUhGRkNjQjdUdzROb3I3SGVMYTlzZno1YTJHb2JkanIybTNnakRlWnlU?oc=5",
+          "media": "am730",
+          "published": "2026-12-18T08:48:21+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "637ce830ea43",
+      "title": "食環署調整滅鼠策略 跨部門片區治理追蹤鼠患源頭",
+      "summary": "食環署調整滅鼠策略 跨部門片區治理追蹤鼠患源頭",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患",
+        "政府政策及執法"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-18T01:22:32+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "食環署調整滅鼠策略 跨部門片區治理追蹤鼠患源頭",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa29KeWRNZDhuQnJFVjQ3SUstU0xVRS1US25lV3lxX1NEYXd1bDJhYkNvVDZVZG5YTmxWeFNraTVnaVBnYldpblFvRVBPdU5FWEFzdDJCcHdlcnBmXzNUeUViYV9OM0lSSjhiN2J0cFd5dk9kUnBEbzJLbjdlTnJjQ2h5d1BmWHNxUGx5NnVFZTd4MGM4U3lZTDhPZ0E5Z3NPUzZxMA?oc=5",
+          "media": "Singtaousa",
+          "published": "2026-12-18T01:22:32+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "458d2c3f98ed",
+      "title": "借外婆狸花貓滅鼠 老人為看毛孩苦學視訊連線 網笑：貓才是親生",
+      "summary": "借外婆狸花貓滅鼠 老人為看毛孩苦學視訊連線 網笑：貓才是親生",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-18T00:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "借外婆狸花貓滅鼠 老人為看毛孩苦學視訊連線 網笑：貓才是親生",
+          "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNdkhUdXpLbWlGMkJqdW9EbDVhdXZ4S3hVVThsblpQd2NnZm1SOFBjN09tQjI5MktEc21SRl80Unhhbzc1bEJ6bmJnQUsxQUZaUHRScU41OU51ZWpuZ2tCenlqRE81N2xaVXlidDFQOGpqMlNtTVZhQllNcU8zQXhJNExwbkZVUDBfYWdoWEkwR3V6NTJhXzdJN2JRZFpuQXpxS2JKQmJLcjdzcmExQU1TYnVyOENBbDQyTkVtd3F6eTZBN0xoVmdHeTR2R1Bab3FQWVRDQktHLWNWZ3lGVDhFZ0x0Y3ROOUpneldZRnRQZEhkdmNISXpScWRlOWxaT2VwWnNkakY5ODZ1cm80dmdmQ1RpckNLWHhmYTc0aGwxcU5HeFVJUjBKc2dEMkVOdTBia3MtaEVmVVJfSGZHXzVsTG1NNGlXUGw4eERnYzVQNFpZT1l3SXBjcmJSNEhhRlVYUTBYVEFxQ2R5eXpJVHY1dks3YmJMNFc2M3ZmME9qV3pQMERZN21GNGRmWW0yOGJhMzVqTEVJdlluYkl1WlRuYWotN1lnUQ?oc=5",
+          "media": "香港01",
+          "published": "2026-12-18T00:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "7aedb924d25e",
       "title": "科學滅鼠追蹤剿「大本營」 跨部門片區防治",
-      "summary": "科學滅鼠追蹤剿「大本營」 跨部門片區防治",
+      "summary": "科學滅鼠追蹤剿「大本營」 跨部門片區防治（共 2 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -21,6 +176,13 @@
           "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNamI1bU0zWWx3NnBjU1VQVnRGa2h6R3MwR2Y0Wlc1R0pWbVN3cnA0RkVKbkxvcVZVTGEtckF6NDZHNU8yU1J6V1VZQ0RwUFcwWFJlN196ZFp2c1hCZVg3X0lxOVhiLVZmVGlPdkliLS1ESWZzS3hwaWkxcTYyeFU1Z3hCcnhrbUU3eFk1c1dtRUJvcHcxYlRjSmpHV3FQOWlBaFVoNGtVVTVxM0ZLSGNidmZfQTFncHdPQzg3RjVOZFV6ZndTZjR2SzZycE9PYVBtNE9NdmtZMjllX3FlOWpzWXNhdWppYjhiYUlYU1h3dmFTZlBOQVBPUk1yZkFaME1PUlUzcmkzdFFlSGlkNGh0YmhCUkw1RTZaUGxVMm5WVGNwcHF2ZDZPVG1yNzhpODI4R0FSZVgxUS1FUnJ5cktudnF5OA?oc=5",
           "media": "星島頭條",
           "published": "2026-12-17T19:00:00+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "科學滅鼠追蹤剿「大本營」 跨部門片區防治",
+          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNWDRkcG1uYzhLcVBseVd2NkxOUl9jMGNYUmoyLV9jMHd5alJfckIwWEYyTjVMNE9BcFVLNEtfeTVrRUFyZ0NJN0ZmSVV3SEROS0ZaNF9MNWNlSEpvbEo1RzhRRXpYa0dmZUdSNHpQZFRGb0x6RFRfR2tPcVVybC04ODFialhVMHNxZDJmaUdtMFdYVF81SDk0ekwxTkVwazF2aTBUR3dwbW1yR1pzemUydkMxb3F5VS1NZjFTVGJwdWM3VFQwVVE1V1U4cFFfVXhlTXV2M3k4Y3BXeXpjb3dGMTVWREU3dWU2dkpxeXAxRk5kTFM4WVdYMGQ5RkFJbTIwX3NGa0d2S2xsdnd2SmpkUTVWLTIzQXFFTlQ0U0N4Q0MwZUZIeEN4LXFsRUExNllBOUN0ZmNWM0s2RlUyYnRsdG9B0gGKAUFVX3lxTFBLeEh1dV90dktMMlZXd3g1WVRUc0hITk16SkpGaERBTWppR2puR3pUd2VSMHZ5YzJuOHJqR2xEUEtuRjhnX2Y0ZnYwT3Y2OEFLOHpMRWhNTWZnVW02RmVNVVBwVG9XclZPYzl3dm9pTEo1S2dsUWU1LVRheW9uM1duTklfY3V5amxsdw?oc=5",
+          "media": "singtao.ca",
+          "published": "2026-12-17T23:26:56+00:00",
           "tier": "media"
         }
       ]
@@ -6841,76 +7003,6 @@
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcjRkaGxWaGE3V0d2ZlBreHE0Qjd0MFA5TG9pcC1Dd0NjSi16dkR6ZkczT1V0Z3hVU2w1ejFTblhnNDEwWWI5eXNYLWtHY3RhQ2UwRUxGcEtFbzlQaTNCUHEwb0RfSG9Wd0pIdlNBQ3JDQmhfbWdrb1FXeWJVVXQxVm1Ea1dPZGotUERR?oc=5",
           "media": "on.cc東網",
           "published": "2026-11-18T11:13:53+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "40411a0729ad",
-      "title": "葵涌大隴街斜坡滅鼠 食環署捕80活鼠填18 鼠洞",
-      "summary": "葵涌大隴街斜坡滅鼠 食環署捕80活鼠填18 鼠洞",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患",
-        "政府政策及執法"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-18T02:40:44+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "葵涌大隴街斜坡滅鼠 食環署捕80活鼠填18 鼠洞",
-          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNcElfdlFTaGF5eXhTNUc1REdINmdlbjdqYmRybGNjU0VyRE5CZWJoeE50eWFQakdLQzNXUHdheWNfYlBaeGpPdnFsa2VUQ25GMjVQTlduNUx6Y0x6OXVxS1V3Z052dlRmWFZOazJQeE5LZmVSZ0JSdDlDUWs2ZE1vY1pCV1Z3MnZDWUp3TFpzeHRHeXkyNXVFWjFJQ1p6RkZRZVF4a25DQnIwQ0VxYXFWaHdxb2YwUEtpbXlXazBoRTM2VS1XX29wSHI5ZFdVZ1pOYUVBRDJ0bWE0bDZ1TlQ3RnZJNERTTmJpMzg4RDFQLTNjekVJOW53UEJla0hLSk5Bb0huam5sX1RMeW5uc1E1dGdyOVdiZnhFV0s2eVVRZnlfcDk1dmlmVzVBYWpnWkxSOEpjMlk1TXBuZ3BEMGhQRmY1RGY?oc=5",
-          "media": "巴士的報",
-          "published": "2026-11-18T02:40:44+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "9e1b98dac87e",
-      "title": "廚餘亂放隨時變曱甴溫床 拆解最常中招5大廚餘迷思 附蝸居防臭收納術",
-      "summary": "廚餘亂放隨時變曱甴溫床 拆解最常中招5大廚餘迷思 附蝸居防臭收納術",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "蟑螂及室內害蟲"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-18T01:53:39+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "廚餘亂放隨時變曱甴溫床 拆解最常中招5大廚餘迷思 附蝸居防臭收納術",
-          "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQMDlveFFHNHVtOHFJR1pIYzhjelNpOHFzUnRTN0tXV0FzRlBNSzhUTlA4TFJMdlFQSEJZZmRhd3h0SHJCT01TZE1HVlhMVjBHVUNtWnZSLVRzZVBYODRIYzNldUdJVUFmek5oNGh1aUZmRVJiLS11czFlWlBiVVJTYkV3ZlJwWUJXQXU4aEFnZGtRRGdWRmpPSUlNTVVJQ3hSdHhJZV93VGFsRHFKeDVUb3U1Sms0NXA2ZlZNSmhhVG9RU09TaFdMMklaYW10X0J4WHBqUER0Q255d1h5MkNnamZZdEtSRHpKbDhwTXZ1S1FyRXVZYWpiNFJ0anQ3U3ZFM0VsR2dINmNraFlaZmx0Z2Q3YlRzUmR0VTR5ZENoVjFvTUYteXkzZkNLQ3gtbkVyaVJWbHgzRzlfdUQyODVBXy1rdmRyQWtQTGsyVjRLYm02azdKaUlsd3RLWVJtVFlNWUtkMDFUNE5KZkdIX0poUGxVZDdiQUJuVUVMSEJlTHVZTjZJUlM4bA?oc=5",
-          "media": "Sundaykiss",
-          "published": "2026-11-18T01:53:39+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "61bd1560a8c8",
-      "title": "秘魯登革熱病例攀升，Co-Diagnostics獲當地經銷商測試訂單 作者 Investing.com",
-      "summary": "秘魯登革熱病例攀升，Co-Diagnostics獲當地經銷商測試訂單 作者 Investing.com",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "蚊患及病媒疾病"
-      ],
-      "priority": "高",
-      "priority_reason": "登革熱",
-      "districts": [],
-      "first_seen": "2026-11-17T23:27:11+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "秘魯登革熱病例攀升，Co-Diagnostics獲當地經銷商測試訂單 作者 Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzN042amJPYjV3REhlVkl5UnNPazBkTmJPVHBqRTRhZnN0bl9YSy01czhHWlN2MGZuX2F0ekd3OWZTR1VRX1o1cTMzaTJ0RFVjQVFnVTJzRFFhelhiYW8tUmdvbkxoT2lHOXZVTjJ6NjI?oc=5",
-          "media": "Investing.com 香港 - 股市報價& 財經新聞",
-          "published": "2026-11-17T23:27:11+00:00",
           "tier": "media"
         }
       ]
