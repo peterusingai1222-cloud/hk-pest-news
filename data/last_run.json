@@ -1,9 +1,9 @@
 {
-  "time": "2026-12-18T16:31:12.853182+00:00",
-  "fetched": 575,
-  "kept": 12,
-  "new_events": 0,
-  "merged": 0,
+  "time": "2026-12-19T01:06:59.989552+00:00",
+  "fetched": 480,
+  "kept": 11,
+  "new_events": 2,
+  "merged": 1,
   "errors": [],
   "drafts_pending": 0
 }
