@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-19）
 
-過去24小時共 9 個事件；高關注 2 個。
+過去24小時共 10 個事件；高關注 3 個。
 
 ## 【高】新增一宗外地傳入登革熱個案 病人潛伏期曾到越南
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -15,6 +15,13 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/18/P2026121800470.htm)；[www.info.gov.hk](https://news.google.com/rss/articles/CBMic0FVX3lxTFBEZW4wWmU1bnVJZ3pmNWNYTkdObm5ST01lV05wUHQyamY1OURlR1Y0bkhqNVRUNUZFNDBKX0Vlc1lzZ1dYYlRfZHQ5NGxRVjk1VkRDaUNpMVd4QXBoM2VnVklhdjdvenhFNXlnWmpXRWM5Z0U?oc=5)
+
+## 【高】天氣寒冷市民應注意健康
+- 類別：技術及藥劑、政府政策及執法；地區：未註明
+- 摘要：衞生署今日（十二月十九日）表示，由於天氣寒冷，市民特別是重點人群包括長者、長期病患者、戶外工作人士、孕婦、嬰幼兒和兒童應採取適當措施，保障健康。 長者和長期病患者 ———————— 一般而言，長者皮下脂肪較少，加上體…
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/19/P2026121900289.htm)
 
 ## 【中】科學滅鼠追蹤剿「大本營」 跨部門片區防治
 - 類別：鼠患；地區：未註明
