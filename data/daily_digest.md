@@ -1,6 +1,6 @@
-# 香港蟲害管理新聞每日摘要（2026-12-19）
+# 香港蟲害管理新聞每日摘要（2026-12-20）
 
-過去24小時共 6 個事件；高關注 2 個。
+過去24小時共 5 個事件；高關注 2 個。
 
 ## 【高】新增一宗外地傳入登革熱個案 病人潛伏期曾到越南
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -15,13 +15,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/19/P2026121900289.htm)
-
-## 【中】科學滅鼠追蹤剿「大本營」 跨部門片區防治
-- 類別：鼠患；地區：未註明
-- 摘要：科學滅鼠追蹤剿「大本營」 跨部門片區防治（共 2 個來源報道）
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[星島頭條](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNamI1bU0zWWx3NnBjU1VQVnRGa2h6R3MwR2Y0Wlc1R0pWbVN3cnA0RkVKbkxvcVZVTGEtckF6NDZHNU8yU1J6V1VZQ0RwUFcwWFJlN196ZFp2c1hCZVg3X0lxOVhiLVZmVGlPdkliLS1ESWZzS3hwaWkxcTYyeFU1Z3hCcnhrbUU3eFk1c1dtRUJvcHcxYlRjSmpHV3FQOWlBaFVoNGtVVTVxM0ZLSGNidmZfQTFncHdPQzg3RjVOZFV6ZndTZjR2SzZycE9PYVBtNE9NdmtZMjllX3FlOWpzWXNhdWppYjhiYUlYU1h3dmFTZlBOQVBPUk1yZkFaME1PUlUzcmkzdFFlSGlkNGh0YmhCUkw1RTZaUGxVMm5WVGNwcHF2ZDZPVG1yNzhpODI4R0FSZVgxUS1FUnJ5cktudnF5OA?oc=5)；[singtao.ca](https://news.google.com/rss/articles/CBMiwgJBVV95cUxNWDRkcG1uYzhLcVBseVd2NkxOUl9jMGNYUmoyLV9jMHd5alJfckIwWEYyTjVMNE9BcFVLNEtfeTVrRUFyZ0NJN0ZmSVV3SEROS0ZaNF9MNWNlSEpvbEo1RzhRRXpYa0dmZUdSNHpQZFRGb0x6RFRfR2tPcVVybC04ODFialhVMHNxZDJmaUdtMFdYVF81SDk0ekwxTkVwazF2aTBUR3dwbW1yR1pzemUydkMxb3F5VS1NZjFTVGJwdWM3VFQwVVE1V1U4cFFfVXhlTXV2M3k4Y3BXeXpjb3dGMTVWREU3dWU2dkpxeXAxRk5kTFM4WVdYMGQ5RkFJbTIwX3NGa0d2S2xsdnd2SmpkUTVWLTIzQXFFTlQ0U0N4Q0MwZUZIeEN4LXFsRUExNllBOUN0ZmNWM0s2RlUyYnRsdG9B0gGKAUFVX3lxTFBLeEh1dV90dktMMlZXd3g1WVRUc0hITk16SkpGaERBTWppR2puR3pUd2VSMHZ5YzJuOHJqR2xEUEtuRjhnX2Y0ZnYwT3Y2OEFLOHpMRWhNTWZnVW02RmVNVVBwVG9XclZPYzl3dm9pTEo1S2dsUWU1LVRheW9uM1duTklfY3V5amxsdw?oc=5)
 
 ## 【低】【Emily】食環滅鼠隊誓師 袁旭健勉「追根究底」 - 20261219 - 港聞
 - 類別：鼠患；地區：未註明

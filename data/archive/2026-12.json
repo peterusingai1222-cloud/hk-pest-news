@@ -1098,5 +1098,92 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-19T05:57:50.665795+00:00"
+  },
+  {
+    "id": "f0307d1e0e98",
+    "title": "香港仔老鼠逛商場 網民慨嘆：愈嚟愈污糟",
+    "description": "",
+    "first_seen": "2026-11-19T23:58:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "香港仔老鼠逛商場 網民慨嘆：愈嚟愈污糟",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xR25paTZKeUNpVUxtSE1faTdRNzlwQzFFcl84ZXFxc1gxa25GTnVCd3paWjZOOGdjcEFfYUduWnF1UUpyRVNkRFl3OXNXSmxQNkE?oc=5",
+        "media": "am730",
+        "published": "2026-11-19T23:58:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "高",
+    "priority_reason": "商場",
+    "summary": "香港仔老鼠逛商場 網民慨嘆：愈嚟愈污糟",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-20T22:44:11.750561+00:00"
+  },
+  {
+    "id": "5909f556ba5c",
+    "title": "鴨脷靼商場驚現老鼠",
+    "description": "",
+    "first_seen": "2026-11-19T20:40:49+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "鴨脷靼商場驚現老鼠",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa0ZKWS1WUkF3VGJjRWpZdnp5Y21ZU2NpNGJ1R3NZOV9tN0lBSmJ2ZktMRV82Q1Z4d1BGR1A1N21oblVpSDBzRkNhcV84OUJ6Y211dnlMdHVQNFFrNDUzc1A1bzBwOUI3c0VZWG94QTNjMUIxckF2TGRaS2t1Y1ctUGNMYnNRTGZrYUloUGNRNHNobjZOZV8wZDQ4V01aVkpzNGppNEpXc0FjMldRWVpBd21aRVJUT1F3SUUzcXlCVHBLa21wZHNUSHpR?oc=5",
+        "media": "metrohk.com.hk",
+        "published": "2026-11-19T20:40:49+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "高",
+    "priority_reason": "商場",
+    "summary": "鴨脷靼商場驚現老鼠",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-20T05:58:02.142699+00:00"
+  },
+  {
+    "id": "ab55e88c5244",
+    "title": "香港仔商場有老鼠 當眾行走零懼色 網民慨嘆：越嚟越污糟",
+    "description": "",
+    "first_seen": "2026-11-19T16:04:36+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "香港仔商場有老鼠 當眾行走零懼色 網民慨嘆：越嚟越污糟",
+        "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxOVEZybVpfVTZRdDBLV0VfcG0tdHpRVDN2UGhLUllhMmJhbG40SVFlLW10NmhkQnhUMDJfM0NFUTE4c2R4MzFQbTFfUlJ6VnhJTzlTUGIyMkplOExzMXByaXhuYkkxV0xuZkNuZGZQT1FRd3l1YWhMWTA2NkhjYnBIaU03OVZMcE8tZGttNzNlakVXWFVyMVFLV0hTMDRQR25uMTNtZWJ4Z2RYVVlWazd4MG1MTUR0MGZUbTRhVmRPZng2cW1HaktublR4VG1ZWGltSEx4bEwxZTFiMnZmWmZHX09lcnlRUGp5U3U4ZXJQLUROT3IzVWJXcUlwUDF3UzAyVEhNZFh6VGFoUDc2SllPVV9yWFF0ekhQMUZCeVBKMWtIZHFGMUVWZTg3X2JJQ3kzOUlGTHllU2E4ZGx6eDAzRDFZWElPZWppdERTQVhXYWlxbmQyclNRTExhWGp4azh5X1hRSkhXd0VzckFpY1ZWdEpJWkV6Y3YwbUcyaGp6azFfZw?oc=5",
+        "media": "香港01",
+        "published": "2026-11-19T16:04:36+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "高",
+    "priority_reason": "商場",
+    "summary": "香港仔商場有老鼠 當眾行走零懼色 網民慨嘆：越嚟越污糟",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-20T11:44:06.860123+00:00"
   }
 ]
