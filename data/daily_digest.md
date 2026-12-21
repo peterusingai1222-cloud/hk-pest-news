@@ -1,20 +1,20 @@
-# 香港蟲害管理新聞每日摘要（2026-12-21）
+# 香港蟲害管理新聞每日摘要（2026-12-22）
 
-過去24小時共 5 個事件；高關注 2 個。
+過去24小時共 5 個事件；高關注 0 個。
 
-## 【高】高雄爆「登革熱群聚」！去過苓雅國民市場 案例又增加
+## 【低】Stroller Mosquito Net Replacement Parts Market Demand to Advance by 2035 as E-Commerce Expands Replacement Access
 - 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：高雄爆「登革熱群聚」！去過苓雅國民市場 案例又增加
+- 摘要：Stroller Mosquito Net Replacement Parts Market Demand to Advance by 2035 as E-Commerce Expands Replacement A…
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[TVBS新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9GZlpua3VUMkl2UnJKNHI2NEpQa2N3R2VSaE5Wd2V4NVFEUmRhSGdMSnE2WElFT0NuWURaMXN1MTlxX0V3QjhqVFNLeWplQQ?oc=5)
+- 來源：[IndexBox](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTl9EM3k3bVNSYlNqNFVCUE84NTc4cjRubkpRdGFZTDFOdXoxeFN3c0VrLVZuOUhxVkN0d1h3U251Wk9OMkVFVHdmNjFmZkl6dEtHeTJlYWh3VTBjMGlmSThIOExWTXBnWTZFZG4xVjJpXzd6OERCa0dMYkxBejl2LXJMaTZvRlJjOWNTWi1GczhseDZoZWtNUnpOWG1uR1NZbFJ1aGMzbDVpaXpvOVkyR0ZsSHFxVUpjWjBOUmlFZEdrNDVFd1VyVmt2WFpGTmthNEV2aEZ4MGdpeDg?oc=5)
 
-## 【高】高雄增2例本土登革熱 曾在苓雅國民市場活動
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：高雄增2例本土登革熱 曾在苓雅國民市場活動
+## 【低】十大中文金曲｜泳兒入行20年獲頒「優秀流行歌手大獎」 決心擺脫柔弱望操出「老鼠仔」
+- 類別：鼠患；地區：未註明
+- 摘要：十大中文金曲｜泳兒入行20年獲頒「優秀流行歌手大獎」 決心擺脫柔弱望操出「老鼠仔」
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[公視新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EajdTTzVtNzV0MnNxVDVzMndMaXVOX05VeGExR2hPUmJpTmxleDF3Z2NEb25rek1qZ0dqaWV0ekZZRld5Rnl6X01uaDU2TGs?oc=5)
+- 來源：[星島頭條](https://news.google.com/rss/articles/CBMi6gNBVV95cUxNWnp1UUFFSXBEUDBOXzJwbElHdVZkRkdybk83aS1ITFYzdVpsaEl3VlZWN1l2cWowUkk1ZEV5Ql82a2V3LWw4NEtNeGs0NFBVam5JT2dfcWp6S0g0MTVoYzZZRTBPNjNObUFLcEVzQUJNQWRHdFBoUDdCTkNjaTZHWE9RU2VLR3FXMkN0TGRtYmFILXNfcEQyU2F4ZjV1Nlh0eEY3ckE4SGVIc3U4RjNsaXNpM2JpVUtpM2tCS015WDRTVm1tWkpQRVM0TGJKU24ya1NjZ0s5dTFja2tkTWJRejQwbnp2eVBuWTlTOEZSYlVadkRIaHgxYzhleDNxSERlOURKSzVhMzBGV2w3Zi1WaTFVWkNJUjNwMXRJdDhNS2gwLUhZTTR1UUhQWEVhbHNKTndYelNQT0s4ZXlVQk8wWEwxYXNxbGk0dlI2TC1Yb3BUMlA2ckpER21FVGd1aGNOZjBJV3JoNFhTWkdlTERnZHZ1TlpXSS10VzBrSUFEc3dreXkzc0R6MnF5WlZhRDR2U0Yta3NSWW0yOTRlWm5GT0R6R3F2MmZuV2Q4cGF4Zzc0ZmFQWmdncFdwRTNIS1FyMjl2OWIyTy03TFctSG5UZHQwUVpyWFlLT2JwcGhONWZVMmJlT0RYczdn?oc=5)
 
 ## 【低】防「標租蟑螂」！國有地現狀標租條件 保證金變貴20倍
 - 類別：蟑螂及室內害蟲；地區：未註明
@@ -30,9 +30,9 @@
 - 狀態：已發布
 - 來源：[香港01](https://news.google.com/rss/articles/CBMiyANBVV95cUxNcWRFZEdyYlZ5WnJ4alVIQ0s2MHlFMHJTaGFyYmxsN0NEck1ZYUhUcENBR3pZM1dtb1otUG50TEd2eFdGSlRBQjBBRnEwcEdObmwtOHVab2hjN3BKcVV2R2hCbUhGYnNOWEpVWHV5X3I4NU5XcEk0QjVJNlVjRzhubkU1QXVtcG1GY3VPTmQ3dTFBNHhZYlZRYzNEaFQ3aVJfWHJ4MGNEUzVWd0hsRTJoUTBiYVRjeFh6Vkl3TjRNT1NqRnpVTElRZGM4NGpIOFQ1cUU5bl9sLS1HRll6RzhOVmZYaDAwYUNMR0R0MkxWZFlLQ2t5TmFxR2RjaEl0dnkzUEJhYzRVM08xbWxlZlpHellzU1FsQjhoSFY2a3VMNlo0YjNyX2FLU05Uck1MT0gyd1YzODBrY3ZFdllST0tkTW9jcnpGLS05cXR2ZW90S3BOQXdiNjVsVmhUeXBiZ3R2YUc5RHhtbGJMLUlVLWJpU2JDYTMwbVFtUUpzeUFQc3RtMUpTdXRuY2Q4Yk1rZnpvWlc4MjVndXEteDhuOWJlTmFfZGRCeXQtdTlrdGlXcGV1aTBoV1o3Q3RPSHlQcUtMczJyZVJobnU?oc=5)
 
-## 【低】英國貓咪咖啡館有近30隻貓 竟因鼠患猖獗停業
-- 類別：鼠患；地區：未註明
-- 摘要：英國貓咪咖啡館有近30隻貓 竟因鼠患猖獗停業
+## 【低】阿伯賣蟑螂藥「100%對人體無害」 客一吃傻眼：是肉鬆！隔4年再掀熱議
+- 類別：蟑螂及室內害蟲；地區：未註明
+- 摘要：阿伯賣蟑螂藥「100%對人體無害」 客一吃傻眼：是肉鬆！隔4年再掀熱議
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tNUlReXR2RGhCWmVDai12TlotS3lUc2FVaWlXOUlPMVpRMl9xblJxYmNiLUVNaEhLZkRRRjVJODd2LTA4dlZqdDRXcXRVRjdRUGlBREtSLURPdzdsbmJJOExn0gFnQVVfeXFMUGs5T2hYYV9hcG9VaXM4M2VrSHZndFJSYnY0b210Rmt0dGlUYW5XZzdGUGp3N1FoZ0tnWWRwWWdYME9LY3kzdzM1LVFVYVhQV1dKZzVqUUNjMkVNaG9McXZQZFZ4Q25UVQ?oc=5)
+- 來源：[三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GOUVUaTdWaTNRQlI0eVREV0Rac3hqLW1UZ1BxYjhIbFVrNGdNQXFNeC1SdlhfOWplU1A5ejA3bUF0SEJtTTF5UtIBTEFVX3lxTE5HVTRPX0J0NGV4NU93V1QwemZzaVdubmxzdXRuREoxNmtMV0txRXRGSjJMY3ViSDdkU2htUXFkOWVGYUcxMi1Ga21sOVc?oc=5)
