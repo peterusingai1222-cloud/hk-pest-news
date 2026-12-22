@@ -1,6 +1,6 @@
-# 香港蟲害管理新聞每日摘要（2026-12-22）
+# 香港蟲害管理新聞每日摘要（2026-12-23）
 
-過去24小時共 16 個事件；高關注 3 個。
+過去24小時共 15 個事件；高關注 4 個。
 
 ## 【高】國民市場登革熱群聚3例！高雄急採檢701人結果曝
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -15,6 +15,13 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTE8zcENtZkZFQmlQUWJ2YXhUbTNVQUd4QXF1UzlvVXhORHNzNlN3WUdFcGJRMHRsNnRZR0lrWV9WYm1jSFB4anJLaXdWOG5KcFNEVEptUHFxR0xXUGxVYVZIR3c2aVRDc0ZlMVY5Vm9DdXN3UktVYVFYODliY1Ntdw?oc=5)
+
+## 【高】超強聖嬰有利病媒蚊生存！本土2起登革熱群聚仍監測中 疾管署曝最新情況
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：超強聖嬰有利病媒蚊生存！本土2起登革熱群聚仍監測中 疾管署曝最新情況
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBieTZ1dEE0eHp4Rl9XVk9VWDhKekxwYnQteW5zMW5iYWNFWkpNQXZfYlpBOGU4RWFzUkRIYVNXY25TLTAyTVYyYmd1MHBsSk84MERqQjlmMmFIOXc?oc=5)
 
 ## 【高】高雄登革熱2起群聚持續監控！苓雅市場成高風險區 今年全台累計36例本土病例
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -92,20 +99,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[星島頭條](https://news.google.com/rss/articles/CBMi6gNBVV95cUxNWnp1UUFFSXBEUDBOXzJwbElHdVZkRkdybk83aS1ITFYzdVpsaEl3VlZWN1l2cWowUkk1ZEV5Ql82a2V3LWw4NEtNeGs0NFBVam5JT2dfcWp6S0g0MTVoYzZZRTBPNjNObUFLcEVzQUJNQWRHdFBoUDdCTkNjaTZHWE9RU2VLR3FXMkN0TGRtYmFILXNfcEQyU2F4ZjV1Nlh0eEY3ckE4SGVIc3U4RjNsaXNpM2JpVUtpM2tCS015WDRTVm1tWkpQRVM0TGJKU24ya1NjZ0s5dTFja2tkTWJRejQwbnp2eVBuWTlTOEZSYlVadkRIaHgxYzhleDNxSERlOURKSzVhMzBGV2w3Zi1WaTFVWkNJUjNwMXRJdDhNS2gwLUhZTTR1UUhQWEVhbHNKTndYelNQT0s4ZXlVQk8wWEwxYXNxbGk0dlI2TC1Yb3BUMlA2ckpER21FVGd1aGNOZjBJV3JoNFhTWkdlTERnZHZ1TlpXSS10VzBrSUFEc3dreXkzc0R6MnF5WlZhRDR2U0Yta3NSWW0yOTRlWm5GT0R6R3F2MmZuV2Q4cGF4Zzc0ZmFQWmdncFdwRTNIS1FyMjl2OWIyTy03TFctSG5UZHQwUVpyWFlLT2JwcGhONWZVMmJlT0RYczdn?oc=5)
-
-## 【低】防「標租蟑螂」！國有地現狀標租條件 保證金變貴20倍
-- 類別：蟑螂及室內害蟲；地區：未註明
-- 摘要：防「標租蟑螂」！國有地現狀標租條件 保證金變貴20倍
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9lbmh6X29HNkkyTnpJNWxNNXQyd1RLQzIzeV9SOXJXb2pFajhTbEY0LVdxUW14VzJMR1VrWUsxUHZPdG92aGZaZXl4bWxzZzR3X3QxeWZUck9GemYwS056LW5Pb2NGVzFlZW40dGl3?oc=5)
-
-## 【低】東張西望｜神秘男深夜餵鴿惹鼠患 街坊每晚窗邊蒐證與餵鴿男對峙
-- 類別：鼠患；地區：未註明
-- 摘要：東張西望｜神秘男深夜餵鴿惹鼠患 街坊每晚窗邊蒐證與餵鴿男對峙
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[香港01](https://news.google.com/rss/articles/CBMiyANBVV95cUxNcWRFZEdyYlZ5WnJ4alVIQ0s2MHlFMHJTaGFyYmxsN0NEck1ZYUhUcENBR3pZM1dtb1otUG50TEd2eFdGSlRBQjBBRnEwcEdObmwtOHVab2hjN3BKcVV2R2hCbUhGYnNOWEpVWHV5X3I4NU5XcEk0QjVJNlVjRzhubkU1QXVtcG1GY3VPTmQ3dTFBNHhZYlZRYzNEaFQ3aVJfWHJ4MGNEUzVWd0hsRTJoUTBiYVRjeFh6Vkl3TjRNT1NqRnpVTElRZGM4NGpIOFQ1cUU5bl9sLS1HRll6RzhOVmZYaDAwYUNMR0R0MkxWZFlLQ2t5TmFxR2RjaEl0dnkzUEJhYzRVM08xbWxlZlpHellzU1FsQjhoSFY2a3VMNlo0YjNyX2FLU05Uck1MT0gyd1YzODBrY3ZFdllST0tkTW9jcnpGLS05cXR2ZW90S3BOQXdiNjVsVmhUeXBiZ3R2YUc5RHhtbGJMLUlVLWJpU2JDYTMwbVFtUUpzeUFQc3RtMUpTdXRuY2Q4Yk1rZnpvWlc4MjVndXEteDhuOWJlTmFfZGRCeXQtdTlrdGlXcGV1aTBoV1o3Q3RPSHlQcUtMczJyZVJobnU?oc=5)
 
 ## 【低】阿伯賣蟑螂藥「100%對人體無害」 客一吃傻眼：是肉鬆！隔4年再掀熱議
 - 類別：蟑螂及室內害蟲；地區：未註明
