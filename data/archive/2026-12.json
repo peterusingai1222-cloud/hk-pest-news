@@ -2445,5 +2445,34 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-23T06:01:38.434044+00:00"
+  },
+  {
+    "id": "48fef14052ce",
+    "title": "以蚊治蚊｜巴西「特殊帶菌蚊」化身抗疫奇兵 登革熱感染率大跌近7成",
+    "description": "",
+    "first_seen": "2026-11-23T11:35:33+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "以蚊治蚊｜巴西「特殊帶菌蚊」化身抗疫奇兵 登革熱感染率大跌近7成",
+        "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPWjh0VFlzMW95ZVpUN213X1AtaG5nM0FERUd6SmRKN3RCSERVbU9mb0xwVndmb0EtZUZSalhvSFNMd3dJRS1rRU9zSkFHbGpfdWxBaGhyTU1PM0VwQVVLa2N2TlNFMlFSWWdJMU9UdXhnTVl4dG9pdTBCWlA0UUFjczdsQy1CQzFiVlo5OWFzZXJfaDdLNmhScHBfU2tMM1g0UXdKUF95cUFPVF9YeTN4bEo1aktpeVVrMm1tSm9qYVJ1S3VIbjRIamlMNkhQX2xPQ1cyd1RuNUdjbjNLOVBtTmJrWTR4dkVROUJUeHhkU1RHU3R6aVlhblN1RDhhQ0lzRUhMNW91ZUc4ZWpzdlFCbVVGeTE2WXgyYU5VeC1BNWVySlFPdnYyOVVGcDNmanh6MXdGbWtZTmtyMzZtN1ZuUnlrSjFYem4zN2pJTEJMMl9WVU5DRWl3WVkwY1NiN25BMVFHSEFqWGQtRVFVdFpzVm5KV2ViWDJNeDZ5VFU3WjhIWU8xSzFrT1N5MklleGdPRzItV2I3UlFKYmF5dV9va2ItX0lsZw?oc=5",
+        "media": "星島頭條",
+        "published": "2026-11-23T11:35:33+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "categories": [
+      "蚊患及病媒疾病"
+    ],
+    "districts": [],
+    "priority": "高",
+    "priority_reason": "登革熱",
+    "summary": "以蚊治蚊｜巴西「特殊帶菌蚊」化身抗疫奇兵 登革熱感染率大跌近7成",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-23T22:50:48.183142+00:00"
   }
 ]

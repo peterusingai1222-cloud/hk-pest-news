@@ -1,6 +1,13 @@
 # 香港蟲害管理新聞每日摘要（2026-12-23）
 
-過去24小時共 13 個事件；高關注 4 個。
+過去24小時共 15 個事件；高關注 5 個。
+
+## 【高】高雄本土登革熱再加1！國民市場群聚擴大累計3例 基因定序證實為「新越南病毒株」
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：高雄本土登革熱再加1！國民市場群聚擴大累計3例 基因定序證實為「新越南病毒株」
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtMjlPM2Q4NTZQR013ck1fUHRmZ2tfSllXLUpRMTg3clhackZVazJxby1PYWJJeXFvVlB0RUkzc1UtWEVFY3drdVNNeDJ5UENndEJBN3BZb0NoeUk?oc=5)
 
 ## 【高】國民市場登革熱群聚3例！高雄急採檢701人結果曝
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -43,6 +50,13 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tNUlReXR2RGhCWmVDai12TlotS3lUc2FVaWlXOUlPMVpRMl9xblJxYmNiLUVNaEhLZkRRRjVJODd2LTA4dlZqdDRXcXRVRjdRUGlBREtSLURPdzdsbmJJOExn0gFnQVVfeXFMUGs5T2hYYV9hcG9VaXM4M2VrSHZndFJSYnY0b210Rmt0dGlUYW5XZzdGUGp3N1FoZ0tnWWRwWWdYME9LY3kzdzM1LVFVYVhQV1dKZzVqUUNjMkVNaG9McXZQZFZ4Q25UVQ?oc=5)；[大紀元時報香港](https://news.google.com/rss/articles/CBMiX0FVX3lxTE92M2lsZ2FuSFRUUVlEaDQ1Vl9mT0hsNXl1V2M2NEkwczQ2Q21MRWRtV2hCenVlU1I4ZDN5NHp5TjF2V1pOVVduQzV2TzR6OG1uelJpck9PeFJjMTZYZHQ0?oc=5)
+
+## 【低】東張西望跟進｜科大美心飯堂4月售賣中湯含曱甴殘肢 認罪遭判罰3000元
+- 類別：蟑螂及室內害蟲；地區：未註明
+- 摘要：東張西望跟進｜科大美心飯堂4月售賣中湯含曱甴殘肢 認罪遭判罰3000元
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[myTV SUPER](https://news.google.com/rss/articles/CBMiggRBVV95cUxPM2JySHV1S2ZCYlJzaGw0S2Rmd3l1aVplNWcwbDd2bFBlZ2tmU2dtT2dxQ190bXhHVV8yNXh2Wk5lRmpLVm1iU2xiM3lILXpINktZODNjUG95c0sxcW5OQ2x4cTI4dDJBMEFXaTFMRzFicFNMbGd1RGhIUHJNOHNacGpyWTM4ZjdkOXVlQUlIUWlMMmZRTm56bTNtdThMS0Zzd2k5Mk5XNHlXTGlnY0gzWWMtc0E1QjF6Y01tb3VGay1tdjZWSE9VR21jbHNFTFMtMmFHOFBRYWIzZ2dTdVpYVUhRSWtxbjZsaHRhTzExOHctd09nbjdzZVc5SmRTbUVNYWJ5LWI4UUVrQjFSWE1CcEduUi1hZVljRTI2WV9NMGszZDA3MDd0VmJqWHEtRDF2TUcxUW5pUjh4eUJZZHQzOGdhT2JJMU53OUhJcEZTMzJNQk1oVXYtdVRWRXBGMHAycDhKTmQ3WW5rRktKREdKalJxSldBaHJDTjJXQUtrQkJ3V2J0djZ0UnlQMUdDWmdnMHZmeEJES05Sb18tTzY5dXRnWG9aY21CTHBsZUNzb2FVak9ZSWM1Y3BoMHF0N3I5angyQVRSVlowNFI5LXJVQk9CQlYzd19GZGthVzktOG1jQjlCQmo3SEZLeHNWYklXMThkN1RadlhINnV6RzgzaUtB?oc=5)
 
 ## 【低】科大美心飯堂賣蟑螂湯 罰3千元
 - 類別：蟑螂及室內害蟲；地區：未註明
