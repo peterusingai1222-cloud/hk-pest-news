@@ -2474,5 +2474,64 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-23T22:50:48.183142+00:00"
+  },
+  {
+    "id": "8309182d6107",
+    "title": "香港仔商場現鼠蹤｜食環：發消除蟲鼠通知 已向涉事處所提檢控",
+    "description": "",
+    "first_seen": "2026-11-23T14:06:38+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "香港仔商場現鼠蹤｜食環：發消除蟲鼠通知 已向涉事處所提檢控",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBxSllxdmVOR2Y1Zkt2clZUbVE5b1h2STNMek5GSTlVeVNHN1BvTVN2YnVaUVNHR2Q3dTlXV0JZd0toSG1wYktFekhDWmhvdw?oc=5",
+        "media": "香港01",
+        "published": "2026-11-23T14:06:38+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "categories": [
+      "鼠患",
+      "政府政策及執法"
+    ],
+    "districts": [],
+    "priority": "高",
+    "priority_reason": "檢控、消除蟲鼠通知、商場",
+    "summary": "香港仔商場現鼠蹤｜食環：發消除蟲鼠通知 已向涉事處所提檢控",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-24T11:43:39.062327+00:00"
+  },
+  {
+    "id": "eb2f56250db0",
+    "title": "Central Visayas logs 21,357 dengue cases, 119 deaths",
+    "description": "",
+    "first_seen": "2026-11-23T12:42:57+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "Central Visayas logs 21,357 dengue cases, 119 deaths",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSDRaNVpqU01oakFiaU9CTFZhT3JaZDkxQjliTlpvNDZfWDc4R3ZQWGdHQUhBT1MtVWl1YWktNW5Ua2xnenhxYjM4LThleUFVR3oyeFgxQU9kQmotVjdxd3hyclFaQmZucVFDdVg1ZXZUNVgySDRxbzRIaVBMdDJzSGVRVmd5YkNSc2JsRUdCblNvcmtPTV9N?oc=5",
+        "media": "BusinessMirror",
+        "published": "2026-11-23T12:42:57+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "categories": [
+      "蚊患及病媒疾病"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "Central Visayas logs 21,357 dengue cases, 119 deaths",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-23T22:50:48.183142+00:00"
   }
 ]

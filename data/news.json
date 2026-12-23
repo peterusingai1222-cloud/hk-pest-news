@@ -1,7 +1,33 @@
 {
-  "generated": "2026-12-23T12:04:30.760918+00:00",
-  "count": 260,
+  "generated": "2026-12-23T17:39:27.330098+00:00",
+  "count": 259,
   "items": [
+    {
+      "id": "5a8144e85728",
+      "title": "(有片) 直擊食環署「夜鼠隊」尖沙咀金巴利道後巷布籠滅鼠- 香港",
+      "summary": "(有片) 直擊食環署「夜鼠隊」尖沙咀金巴利道後巷布籠滅鼠- 香港",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患",
+        "政府政策及執法"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [
+        "尖沙咀"
+      ],
+      "first_seen": "2026-12-23T16:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "(有片) 直擊食環署「夜鼠隊」尖沙咀金巴利道後巷布籠滅鼠- 香港",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uMFA0cUNEbDNiUWV2N0I0UjRSaXE0Um1FSkwwcktiTXFmTVZ2ZWVYbVEzbTRhNzZ5R2JrempnSXcyNW9DU2VoNllNMmlpTUQ0RFVMSDM5ckVDbU5CQ3hBNXhZeWZFTVY4Tm5lYUFiMnE5bHZjb1ZJ?oc=5",
+          "media": "香港文匯報",
+          "published": "2026-12-23T16:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "cff1420282a9",
       "title": "東張西望跟進｜科大美心飯堂4月售賣中湯含曱甴殘肢 認罪遭判罰3000元",
@@ -6457,53 +6483,6 @@
           "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNeTctV1lLaFRubE91Q0hBQWhNXzdUN2pJbm9nWHl6TkFvSW5RMy1SdFM1UnVndWE2UE9HdDJtRTc0cE8tNlBQdVB0bGxGLUpYRzlTYV9NRkdNOFpVS19WajZVcTR1Q2tKV1BsYmxPTDhjSmxEdEJic1ZuQVNlZjZPdVpteUVYXzVVOUtiYmgxNEZzZHJZU3Z2ckVRLW1mMk1pU0lSa1U1RDBIQnlYdTlaQl9yS0lkRVd5T3FOblRnU0FaYkhBUFB0RkF1RENnZ3NSaGxONXdiNkY1SUlWWjNuczNLbVJTSkdFeU14amhzNWN4eTNzbjR4N1pVV2tvOThvMm01cTZBdXVrOVZQeXlDOFowdHNsZUNKS0FjVkNaUlJvV1p1a1JQTllMN05BMGN0MXo3akIwUEhOS2V5cVM4?oc=5",
           "media": "東方日報",
           "published": "2026-11-23T20:22:26+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "8309182d6107",
-      "title": "香港仔商場現鼠蹤｜食環：發消除蟲鼠通知 已向涉事處所提檢控",
-      "summary": "香港仔商場現鼠蹤｜食環：發消除蟲鼠通知 已向涉事處所提檢控",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患",
-        "政府政策及執法"
-      ],
-      "priority": "高",
-      "priority_reason": "檢控、消除蟲鼠通知、商場",
-      "districts": [],
-      "first_seen": "2026-11-23T14:06:38+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "香港仔商場現鼠蹤｜食環：發消除蟲鼠通知 已向涉事處所提檢控",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBxSllxdmVOR2Y1Zkt2clZUbVE5b1h2STNMek5GSTlVeVNHN1BvTVN2YnVaUVNHR2Q3dTlXV0JZd0toSG1wYktFekhDWmhvdw?oc=5",
-          "media": "香港01",
-          "published": "2026-11-23T14:06:38+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "eb2f56250db0",
-      "title": "Central Visayas logs 21,357 dengue cases, 119 deaths",
-      "summary": "Central Visayas logs 21,357 dengue cases, 119 deaths",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "蚊患及病媒疾病"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-23T12:42:57+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "Central Visayas logs 21,357 dengue cases, 119 deaths",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSDRaNVpqU01oakFiaU9CTFZhT3JaZDkxQjliTlpvNDZfWDc4R3ZQWGdHQUhBT1MtVWl1YWktNW5Ua2xnenhxYjM4LThleUFVR3oyeFgxQU9kQmotVjdxd3hyclFaQmZucVFDdVg1ZXZUNVgySDRxbzRIaVBMdDJzSGVRVmd5YkNSc2JsRUdCblNvcmtPTV9N?oc=5",
-          "media": "BusinessMirror",
-          "published": "2026-11-23T12:42:57+00:00",
           "tier": "media"
         }
       ]
