@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-23）
 
-過去24小時共 15 個事件；高關注 4 個。
+過去24小時共 13 個事件；高關注 4 個。
 
 ## 【高】國民市場登革熱群聚3例！高雄急採檢701人結果曝
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -44,6 +44,13 @@
 - 狀態：已發布
 - 來源：[大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tNUlReXR2RGhCWmVDai12TlotS3lUc2FVaWlXOUlPMVpRMl9xblJxYmNiLUVNaEhLZkRRRjVJODd2LTA4dlZqdDRXcXRVRjdRUGlBREtSLURPdzdsbmJJOExn0gFnQVVfeXFMUGs5T2hYYV9hcG9VaXM4M2VrSHZndFJSYnY0b210Rmt0dGlUYW5XZzdGUGp3N1FoZ0tnWWRwWWdYME9LY3kzdzM1LVFVYVhQV1dKZzVqUUNjMkVNaG9McXZQZFZ4Q25UVQ?oc=5)；[大紀元時報香港](https://news.google.com/rss/articles/CBMiX0FVX3lxTE92M2lsZ2FuSFRUUVlEaDQ1Vl9mT0hsNXl1V2M2NEkwczQ2Q21MRWRtV2hCenVlU1I4ZDN5NHp5TjF2V1pOVVduQzV2TzR6OG1uelJpck9PeFJjMTZYZHQ0?oc=5)
 
+## 【低】科大美心飯堂賣蟑螂湯 罰3千元
+- 類別：蟑螂及室內害蟲；地區：未註明
+- 摘要：科大美心飯堂賣蟑螂湯 罰3千元
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[東方日報](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPVlBYMTFMLWVNcDlQejlXeVA4MU1sMHFxUko2RVhYR09MTkJPNVZMcXRuNDFjX0ZxMWtET0tjdWhfc202QmZCeVpZdVU0SmpNWUlBLTI5YzZIYm1relJPWGJaVGNSXzNucmdyb2VKd1NhaTRxczdmZ21hbGtpQUVrNGhJck15S2VGSHE4Zm1PZkp6NHBTZ0Rhb1ZES3d1bkVOX05wY0VPdmhOTDNqMEc4TmJOVmNHU2d6T0pTcG1OMnV4bGZoY3VYZExwd2stb3dkVEZ2UTRHbXBUSXBiU2FDbmNCa0R4bnA2WjY2b0tSdkltRklBZHJZM2NWVmU0N0I2U2VoUTdMLXY2d0ZKek40T1dzbXY5UXlZVEJnZzJpTTRMbXRhMHo2TWdTUzBqaUFST2xWWmFQZE13SGk1UGpXeTRVNA?oc=5)
+
 ## 【低】美心科大飯堂湯內含蟑螂 判罰5千元及須繳交化驗費
 - 類別：蟑螂及室內害蟲；地區：未註明
 - 摘要：美心科大飯堂湯內含蟑螂 判罰5千元及須繳交化驗費
@@ -85,24 +92,3 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[TVB](https://news.google.com/rss/articles/CBMiiwNBVV95cUxNaU91THRfNTZJOUllbXVvSkNxUU5hbmVxRm9MWWVZNzBnRWswYndVSm1SSkJyc0dPUnZjbHNZOVNORndfZTNGVWZtTkZtM3E2RFhBMWlVRzlMVW9YTkI0SmhFbTRldmhZVVpSdzZXaWR5QXFRb2ZYeXl6U3Z6bEZiUVVwZ05IX3pRblY4LThYVGNDX0Z2UlZfaUhtakNpd09KRWJuaHFFM0N2TG1YLXJNRFRkZlJGdGhPZ0w1Y2U4RU52WWJneEhXZHhOTjBMemprZjBscEladXFZdjR0RF8wbEx0LVRDMFBSaHlNem43TC1mamdBdEd6cmU2czRmZDA3SlQ2WmMxaVhVT25vNlBLVkt3cXpKQXh5aTR6X3pzU0pIWE40T0JXUkE0XzZaQV81cE9PNlpqMHJES1JtbHZqbTRyYkxoYTRlb0NwWG1heTRQTmYwcTVXS0tVcE56Rk0wd1U5cDJOdXR3UlBmSk5rVWZhZXZmc0RxUGE1NDdLUmt6YnNlR3ZBdUVtMA?oc=5)
-
-## 【低】Stroller Mosquito Net Replacement Parts Market Demand to Advance by 2035 as E-Commerce Expands Replacement Access
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：Stroller Mosquito Net Replacement Parts Market Demand to Advance by 2035 as E-Commerce Expands Replacement A…
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[IndexBox](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTl9EM3k3bVNSYlNqNFVCUE84NTc4cjRubkpRdGFZTDFOdXoxeFN3c0VrLVZuOUhxVkN0d1h3U251Wk9OMkVFVHdmNjFmZkl6dEtHeTJlYWh3VTBjMGlmSThIOExWTXBnWTZFZG4xVjJpXzd6OERCa0dMYkxBejl2LXJMaTZvRlJjOWNTWi1GczhseDZoZWtNUnpOWG1uR1NZbFJ1aGMzbDVpaXpvOVkyR0ZsSHFxVUpjWjBOUmlFZEdrNDVFd1VyVmt2WFpGTmthNEV2aEZ4MGdpeDg?oc=5)
-
-## 【低】十大中文金曲｜泳兒入行20年獲頒「優秀流行歌手大獎」 決心擺脫柔弱望操出「老鼠仔」
-- 類別：鼠患；地區：未註明
-- 摘要：十大中文金曲｜泳兒入行20年獲頒「優秀流行歌手大獎」 決心擺脫柔弱望操出「老鼠仔」
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[星島頭條](https://news.google.com/rss/articles/CBMi6gNBVV95cUxNWnp1UUFFSXBEUDBOXzJwbElHdVZkRkdybk83aS1ITFYzdVpsaEl3VlZWN1l2cWowUkk1ZEV5Ql82a2V3LWw4NEtNeGs0NFBVam5JT2dfcWp6S0g0MTVoYzZZRTBPNjNObUFLcEVzQUJNQWRHdFBoUDdCTkNjaTZHWE9RU2VLR3FXMkN0TGRtYmFILXNfcEQyU2F4ZjV1Nlh0eEY3ckE4SGVIc3U4RjNsaXNpM2JpVUtpM2tCS015WDRTVm1tWkpQRVM0TGJKU24ya1NjZ0s5dTFja2tkTWJRejQwbnp2eVBuWTlTOEZSYlVadkRIaHgxYzhleDNxSERlOURKSzVhMzBGV2w3Zi1WaTFVWkNJUjNwMXRJdDhNS2gwLUhZTTR1UUhQWEVhbHNKTndYelNQT0s4ZXlVQk8wWEwxYXNxbGk0dlI2TC1Yb3BUMlA2ckpER21FVGd1aGNOZjBJV3JoNFhTWkdlTERnZHZ1TlpXSS10VzBrSUFEc3dreXkzc0R6MnF5WlZhRDR2U0Yta3NSWW0yOTRlWm5GT0R6R3F2MmZuV2Q4cGF4Zzc0ZmFQWmdncFdwRTNIS1FyMjl2OWIyTy03TFctSG5UZHQwUVpyWFlLT2JwcGhONWZVMmJlT0RYczdn?oc=5)
-
-## 【低】阿伯賣蟑螂藥「100%對人體無害」 客一吃傻眼：是肉鬆！隔4年再掀熱議
-- 類別：蟑螂及室內害蟲；地區：未註明
-- 摘要：阿伯賣蟑螂藥「100%對人體無害」 客一吃傻眼：是肉鬆！隔4年再掀熱議
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GOUVUaTdWaTNRQlI0eVREV0Rac3hqLW1UZ1BxYjhIbFVrNGdNQXFNeC1SdlhfOWplU1A5ejA3bUF0SEJtTTF5UtIBTEFVX3lxTE5HVTRPX0J0NGV4NU93V1QwemZzaVdubmxzdXRuREoxNmtMV0txRXRGSjJMY3ViSDdkU2htUXFkOWVGYUcxMi1Ga21sOVc?oc=5)

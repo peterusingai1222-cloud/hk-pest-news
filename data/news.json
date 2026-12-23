@@ -1,7 +1,30 @@
 {
-  "generated": "2026-12-22T17:45:27.871752+00:00",
-  "count": 262,
+  "generated": "2026-12-23T02:03:05.925941+00:00",
+  "count": 259,
   "items": [
+    {
+      "id": "a6f04a45e94d",
+      "title": "科大美心飯堂賣蟑螂湯 罰3千元",
+      "summary": "科大美心飯堂賣蟑螂湯 罰3千元",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蟑螂及室內害蟲"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-22T19:36:15+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "科大美心飯堂賣蟑螂湯 罰3千元",
+          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPVlBYMTFMLWVNcDlQejlXeVA4MU1sMHFxUko2RVhYR09MTkJPNVZMcXRuNDFjX0ZxMWtET0tjdWhfc202QmZCeVpZdVU0SmpNWUlBLTI5YzZIYm1relJPWGJaVGNSXzNucmdyb2VKd1NhaTRxczdmZ21hbGtpQUVrNGhJck15S2VGSHE4Zm1PZkp6NHBTZ0Rhb1ZES3d1bkVOX05wY0VPdmhOTDNqMEc4TmJOVmNHU2d6T0pTcG1OMnV4bGZoY3VYZExwd2stb3dkVEZ2UTRHbXBUSXBiU2FDbmNCa0R4bnA2WjY2b0tSdkltRklBZHJZM2NWVmU0N0I2U2VoUTdMLXY2d0ZKek40T1dzbXY5UXlZVEJnZzJpTTRMbXRhMHo2TWdTUzBqaUFST2xWWmFQZE13SGk1UGpXeTRVNA?oc=5",
+          "media": "東方日報",
+          "published": "2026-12-22T19:36:15+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "33c202b1aaa7",
       "title": "美心科大飯堂湯內含蟑螂 判罰5千元及須繳交化驗費",
@@ -6458,100 +6481,6 @@
           "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPWjh0VFlzMW95ZVpUN213X1AtaG5nM0FERUd6SmRKN3RCSERVbU9mb0xwVndmb0EtZUZSalhvSFNMd3dJRS1rRU9zSkFHbGpfdWxBaGhyTU1PM0VwQVVLa2N2TlNFMlFSWWdJMU9UdXhnTVl4dG9pdTBCWlA0UUFjczdsQy1CQzFiVlo5OWFzZXJfaDdLNmhScHBfU2tMM1g0UXdKUF95cUFPVF9YeTN4bEo1aktpeVVrMm1tSm9qYVJ1S3VIbjRIamlMNkhQX2xPQ1cyd1RuNUdjbjNLOVBtTmJrWTR4dkVROUJUeHhkU1RHU3R6aVlhblN1RDhhQ0lzRUhMNW91ZUc4ZWpzdlFCbVVGeTE2WXgyYU5VeC1BNWVySlFPdnYyOVVGcDNmanh6MXdGbWtZTmtyMzZtN1ZuUnlrSjFYem4zN2pJTEJMMl9WVU5DRWl3WVkwY1NiN25BMVFHSEFqWGQtRVFVdFpzVm5KV2ViWDJNeDZ5VFU3WjhIWU8xSzFrT1N5MklleGdPRzItV2I3UlFKYmF5dV9va2ItX0lsZw?oc=5",
           "media": "星島頭條",
           "published": "2026-11-23T11:35:33+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "11832065814e",
-      "title": "悉尼發現第二個紅火蟻巢穴 或已存在一年",
-      "summary": "悉尼發現第二個紅火蟻巢穴 或已存在一年",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "樹木及戶外蟲害"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-23T01:50:00+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "悉尼發現第二個紅火蟻巢穴 或已存在一年",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vbTZrNUdzeVowQTFPVWNSakRqb3huZ3FqNWhtUTlWbWllZVhscFFvZ0MwYUtNVTVlc1laM0lwRlFkWVZxeER1Zjd3SW5raGlxeExHbjR0eGpDRUxyY0tlYXpIWjlmMmfSAWdBVV95cUxOb202azVHc3laMEExT1VjUmpEam94bmdxajVobVE5Vm1pZWVYbHBRb2dDMGFLTVU1ZXNZWjNJcEZRZFlWcXhEdWY3d0lua2hpcXhMR240dHhqQ0VMcmNLZWF6SFo5ZjJn?oc=5",
-          "media": "大紀元",
-          "published": "2026-11-23T01:50:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "c5266b30fad7",
-      "title": "屯門泥圍官民聯手滅鼠 4個月檢獲133隻",
-      "summary": "屯門泥圍官民聯手滅鼠 4個月檢獲133隻",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [
-        "屯門"
-      ],
-      "first_seen": "2026-11-23T01:39:25+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "屯門泥圍官民聯手滅鼠 4個月檢獲133隻",
-          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPMkhkU1pPZlpJcEwwVlVKQ1B5UnFHMVoxUGU3S1gwUV9USjhlYk1SQi1GT1RnVEFFU1ZUeWt3SmlLTW1WQlc3T2s5c3l3ZEVpREY0OEYySUExRUhUb1lidHo2cmpKOHV2VnI4aTZlWlRoZjFnaW1mY3RQNWNzUkd1TUZWU2ZLWWVGY0NRRkszZlZiOGk1SFZUU21SbWszMFQxWVFuZDRETUdNTUhnRVd0Yjk1N1Z2N2VRLVZ6X1FER3NlclVxOFM2LWo3UldpN2RER3hDUXE2c096Xy1xY2tVcHdBdW9MV2ZvX3cycTFJSk1pVmtHbm56ZWFHbzlJck5KVy02dms3RmV4UnRac0FYZk90bVRpTnRVdk9mcTFTUWw?oc=5",
-          "media": "巴士的報",
-          "published": "2026-11-23T01:39:25+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "a7bf1f4720aa",
-      "title": "橘貓潛伏民居5個月無人知 偷吃貓糧用貓砂盆 屋主誤當是大老鼠",
-      "summary": "橘貓潛伏民居5個月無人知 偷吃貓糧用貓砂盆 屋主誤當是大老鼠",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-23T00:00:29+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "橘貓潛伏民居5個月無人知 偷吃貓糧用貓砂盆 屋主誤當是大老鼠",
-          "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPS0xveFJPS2llVVpLaHNpaFdBMGR0ZUYzNFhFdTRrNzBpTkdNckhUVkxoQWhXT1c4Y0tJd1J3d2Zvem9fZC1lcFJsX0JBQ1BxSFFueFJad0JOcm02UnlxbTNwdTZSWEUtV2Flb3BRUndIQWpJWHBSeDRXbzVIWEdkZ2hkekxkeGMwU1Yzd2REQzB0LXhpaV9UUlJmVmFhanFOd2F3c2hZR0U4bGxDbHJGcjltSjU3OXM0VnJNS3FsdmdaV0RpWFpBVm9CLWVQQ1pRekhDa2haN3pwaThSanpvRE9MV0E3cXppcDZHTnVhYVFfZWlxNURzbnlBUHA1RlN0RllENGJfdFU3Sk1FanpWeGVJOERscG4zSmxUV2R4UXY0bFh0aE5tTGdQbXh3dVlLTld1anVuQ1Y3UFc3eUFOSmRFdVgxd3VEbVI5YzZXZHZyWk5PcEVoMVo4SkFOT05iNm1TalVLTTB4bU9Qa0M1U0tIdGI0ejJ3azB1d29BUkRxWjc2a0E4SjFnRDR6RWZJZjhORjRHZ1RBalFyY3pXWm80dG1OUQ?oc=5",
-          "media": "香港01",
-          "published": "2026-11-23T00:00:29+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "d399520a777d",
-      "title": "聖嬰現象恐延續至明年春季 臺南強化環境巡查防範登革熱疫情",
-      "summary": "聖嬰現象恐延續至明年春季 臺南強化環境巡查防範登革熱疫情",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "蚊患及病媒疾病"
-      ],
-      "priority": "高",
-      "priority_reason": "登革熱",
-      "districts": [],
-      "first_seen": "2026-11-22T23:45:29+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "聖嬰現象恐延續至明年春季 臺南強化環境巡查防範登革熱疫情",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrcC15a3pITkJNVEtpTGhDbi1hOFdKSjI4ck8ycFlrU1VzQm1pREhlR1ltVDc0MzczcGt0M3dVbXRvRHNBdkpCdkZOTkNnaC0xa2c?oc=5",
-          "media": "蕃新聞",
-          "published": "2026-11-22T23:45:29+00:00",
           "tier": "media"
         }
       ]
