@@ -1,6 +1,13 @@
 # 香港蟲害管理新聞每日摘要（2026-12-25）
 
-過去24小時共 19 個事件；高關注 1 個。
+過去24小時共 19 個事件；高關注 2 個。
+
+## 【高】天氣寒冷市民應注意健康
+- 類別：技術及藥劑、政府政策及執法；地區：未註明
+- 摘要：衞生署今日（十二月二十五日）表示，由於天氣寒冷，市民特別是重點人群包括長者、長期病患者、戶外工作人士、孕婦、嬰幼兒和兒童應採取適當措施，保障健康。 長者和長期病患者 ———————— 一般而言，長者皮下脂肪較少，加上…
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/25/P2026122500442.htm)
 
 ## 【高】食環署柴灣展開片區滅鼠排查 巡查55間食物業處所提16 宗檢控
 - 類別：鼠患、政府政策及執法；地區：未註明
@@ -16,6 +23,13 @@
 - 狀態：已發布
 - 來源：[dotdotnews](https://news.google.com/rss/articles/CBMiekFVX3lxTE80N19TeGhKdVdXdWlXQWtsRFk2MUU0OUtGR09nUWE1ZWstNV9RY0lVQl94c29yLWVVOV9WbndTc3pZM1RnTFUxUDBVOVEyYVJqdDZ0VW9aOExjSlZDbUE3UDNKdlROREl4TUJUZzNmSDI2RVhDNm1PdXhR?oc=5)；[am730](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQV2kzU2h2QWpINWRmZ0RSY19rd25RZ0YwdXJyRENpMGlkclhHcFN2bnF2QzRZaXAyNTg0S0VPNjZpdm9JZTRVMzA2NnZJV3hiV2c?oc=5)
 
+## 【中】女子坐「機艙老鼠」旁勇敢拍下犯案過程 提醒貴重物品務必隨身
+- 類別：鼠患；地區：未註明
+- 摘要：女子坐「機艙老鼠」旁勇敢拍下犯案過程 提醒貴重物品務必隨身（共 2 個來源報道）
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYjd4cnB5amNULUMxdVM4dnBYX00wcFFyV1NnU3JoM2Zkam91TzRDN0k2V1Npdm9IUVFUSmxXMWVFTG5abWFWd1ItNS1SYnJUaU1fcWJZVmNGem9NWjBWVzNhY2JialF3MEgyZS04Vm9aSUlVY0ctdWc3LTE3dm9DZUN2LVZqX0JVUEFz?oc=5)；[on.cc東網](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOV1FjQjRaNXR6djBuaUlHOUxrWUg4RFozNU9MNm8zdWtKeHB1RmhJWEJwdWM3WUpSOXJZbmZQZEFPZ2UtODdhLWh4eWk1TWVvUlVTTlJRT0lBdk5jOGtETVFid1lEU1AtV2YyeUgzSWg3TzJWeVFlenY5TVpVV2VhT25OaW5Wb3poLWhQRE9ROXB4MHVEdVk3WFFKYkR4MVhfLWpBbERka3dCMFlKOUpiZFNBT0t5Z1R1VjVYeF8zdE0tLWR5NWJES2VSVGM5Y2xmVUdmek9YTWF4R1dvQW01QzJnRWNFbVNaRlZTQk1sb1BDaFhORVBCUmlONmdBWTNVaGxYSFh5bTcyblBoMWc2NEtxb3Zqd0g5VnBUOW1LdU8xUmlsT1dITW5PVUxpcFNUZWJsX2tUdklMSjV0bWJTN0FB?oc=5)
+
 ## 【中】一線搜查｜網購「曱甴粉」當蛋白粉爆紅？ 部分列明野生原料 專家警告反阻吸收兼增患病風險
 - 類別：蟑螂及室內害蟲；地區：未註明
 - 摘要：一線搜查｜網購「曱甴粉」當蛋白粉爆紅？ 部分列明野生原料 專家警告反阻吸收兼增患病風險
@@ -23,19 +37,19 @@
 - 狀態：已發布
 - 來源：[i-CABLE](https://news.google.com/rss/articles/CBMiyAJBVV95cUxPWjhxakJ6R0wtMlpVTHMtSnEta0xsd3FqeVdJNXd5aVQ3LU1kQmdjTWJ1OTVkNW5zcktnYTB0NFNfVGhuVHA1MTBuRExsZG9JSFBfckZsU3lfLXVPT2NQdkcycnFVRk4xUGcwZDJqazRtRWhrd3NoZE5VSXVXV1BMdFZSdHd0OHJ0clFWYndyTmIxZFZpcnVtRG5iamNJaDJDU1F0RS1kTERWRzdFZmZJRS1TOVdPMVJvVFRSUmtyV0FLUTBlN054NndROHozZkZ0bW9tUFE1b2RPQ1NaWjU4alMtT0RPVF9WOHBscEMzdjYwMVQ0Rkp6bExUbHk0RE9ETE82MTJXdlJaMl9Bblk2WHBZSnU0RUVoUDdpYXFOWU1teDJSRWo5cHRqWndkMERoY0p2ZzhoVWp1R212TmlnaUhxaU84YXIy?oc=5)
 
-## 【中】女子坐「機艙老鼠」旁勇敢拍下犯案過程 提醒貴重物品務必隨身
-- 類別：鼠患；地區：未註明
-- 摘要：女子坐「機艙老鼠」旁勇敢拍下犯案過程 提醒貴重物品務必隨身
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYjd4cnB5amNULUMxdVM4dnBYX00wcFFyV1NnU3JoM2Zkam91TzRDN0k2V1Npdm9IUVFUSmxXMWVFTG5abWFWd1ItNS1SYnJUaU1fcWJZVmNGem9NWjBWVzNhY2JialF3MEgyZS04Vm9aSUlVY0ctdWc3LTE3dm9DZUN2LVZqX0JVUEFz?oc=5)
-
 ## 【低】港女飛越南直擊「機艙老鼠」 鄰座男旁若無人偷摷他人行李 拍片助失主報警
 - 類別：鼠患；地區：未註明
 - 摘要：港女飛越南直擊「機艙老鼠」 鄰座男旁若無人偷摷他人行李 拍片助失主報警（共 5 個來源報道）
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[星島頭條](https://news.google.com/rss/articles/CBMi7ANBVV95cUxORWVjMjVoOURFa2xJc3lrWjV0a3FiR2dEZzh1VU53eEtmT2VudUpOTWI0VGhSeUh0VVRCU2dzeHg1T0Q3Wk1mLTNOZGh2Q3RjWnVIa2NfMnNQNWpnV0VWTTBRSHJZUDJqV2tCcW5mYzBfUmQyb243X3B3TUE4NHJRamRpcDZJOGJxUTlmbm1aSFNVNjdqTlJ2dzRxSUZMX3cxenFKN29MNUg5Tm5YQWtmcWZnalVwYjkyekxBZE1rMmZ0RU9hS2pUNm9yQTR5RlBrVWJ3VXZDVGtGWWRCYXBHQ0xUdTFPUm5Ub3JoVzhJM3ZsSXpRTjB4OGw3TUtySXhxejY1QjltR2ZYX18taEVUTzFlc21rbi0wQUNlaV8tTFVXaTBBOEUxTU1jeGhGMjdkbEVEWUNQUGp5NHg1MnVsZ195OTN6RWc5MkdnZGNnSHhOWG8wTVBOQkZlUVIzU29NeWZwUGx3VGZCTGh6bDRiTjlveTV2MFNiZ3phdjRQcmR3SFpwbkt2V2hNLUZzNHl6Z2tMTnBDSnFKZ0tBYjFLNGJoOGQwaTQyR1F0Z2h0LXRXTnJpRTR0TGkxV2gwRWZYc2dHbWFyYUE5bm1WUWFYMU4zSmtkWXVnVEp1ZjF5Zmd0dUFCT0dPcXdPVVA?oc=5)；[singtao.ca](https://news.google.com/rss/articles/CBMi9gNBVV95cUxQemdVaTItYW42U1p4V0pra0EtMjFfcnVwRlRKWnBmZ2VZUUR1RHNacG5KQzFPSzJRN3NpdDJ3alo5aEwyWExPZFNTZF9HZF95X1J0OXFUWGdQRVFETHE0Qy15eXJjVGZNT1BPLU01TDY5TjVHaUdlRFJiNVh3UzE1RjlKVGc5cGEtSGNiY1h0b29NLVhPeVFoTVQ0YW5ReWxKSWxwcTFwVVNldVlkOWU3QWtDX0dMYWtPUGVEMlc2S3dnbjRwd01kNnZ1dEJMTnVzQUlpQ0JvOENSLWJQaHlLUVlVTjg0elJuSmwyXzJHWmo5UFAwZzlrM1lMRFN0YW40TUFuTUY4b09WLVVLa1pfOHZkcUhPeW5QNUY4ZUV6eVB0b252TVVZTXMwN3JkV3IxUklhY1ZUVTFNWFdEYVZmRndFOHBzek9QZlE1QTlWNDI2UjdxeHIxT3gycHE5UWhvQXZMdmtpS3dmMFN1bVdiWkwxQV9iN3ZieTN3THM0bTZLdWZvOEhxQk5CeGV5c2w3RTM2Y09pcHhHdG5LdnVpZUJScXJfY0l4STVfd0t5MUY4YWZraG5FczRfcGNnRXRtQkVNZUZvcU9CbVQwT2pnOVV0VEtMZ0NrVFIxRnd3dDZTNUVuZzI5VjltSkVfNFNOdzlQTUxn0gGMAUFVX3lxTE9BQVl4UjdxclNvUi1DaXpoVlJrTEhsMGZZclY3X3VyT2VEbnVBVzRzVXFNT21Sa0dmNDI0TzU3WHUzdVhaZHVtTTZHeVczb2d1cG42N2JwSEl0UHhXOExhMWlSUFJqMDJKX1FiT0VsNE1PVnh1NnljWWFQbEkxU0NkZXFGT05KeEFhV2Jl?oc=5)；[dotdotnews](https://news.google.com/rss/articles/CBMiekFVX3lxTE5GLVpGaVUxczljN05RS21XY01XYVRiVUpZRC1lQ0FkMGdLLVFJdjRjNkl3TmhTTC1sQ0EyUWdEY2JGc0N4aUQxcDVfWFF0ZGZKbkY3VTloM1piR1lsT1lRcU9Gbi1LaWIyWWJ6LWRDcGdYRlRMLXJUbl9B?oc=5)；[TVB](https://news.google.com/rss/articles/CBMiowNBVV95cUxNaU4zdXkxS0VIWTFwWUFRRXBGU2NaWTNhSHpNNTNmZngxcFBfcUVJR3JiTXhOaFMtUXFpcExYUlVSNll1UGxDOFhtR1hTeTIzbkwtWk51cU9rX0xiUVg0bHh6WU9jNGVQNlpkcTZWYTZsLXpjS0QzR2cyZXE4TmRQV2N4ZEI2SjNHbXR2SFpEYzVnQ0dvVUtwZWNndzRtRUxVa1pZbk8xbnc2SkFwY2JzR2FZbnhlc1Q4QlRLYndxTGljejVIejJfOFB5QlQ3ajd3WDl4OGJsYk9YQnZXMDNGOTBlS0M4WnNiODJzYmVPSHhZLWhjM2J3RXR2RDFwa0NPZGVBTXBDZVF2MFdQbjVmdVlMWU1KQWo1WFhsdlh5NTJSdlF1WTVrSWs1WC01UENJaldkMi0xc2wtbFJHdmpCQi02V2w3dWdxTmF4dlhEbktyVlpSYnlSWnhTMVRyRml5T0JXRXZ1S3o2cGNkamdmdEVadll0TlpWdTJVV25hdGFscWpyQzhYallhMDQ3UFpXbzJyMFZQOUYtLTVFLVJQWm55VQ?oc=5)；[TVB](https://news.google.com/rss/articles/CBMirwNBVV95cUxORVF4SDFLc0VXOEh2RUVMVjZqN296MWxQZ1dOMm1VVmFIVEh5MHpxVDY1REVYUFZncTdDMmlBdmRYdWlDUUdwWmdwRDhramtQUGFiQ0w1eHE0OElrMmxrUGdNOVlid0l0TmVOZWI3RTBQaTZaUzM2aXN4WC04cEJQbl9rMUl3TVY0bk44d3Yxb3R5LV9SQkRDaGg2N3ByUnFoLTlHeUw0QndmSy1ZUG5TMG12QnVDWHI1Q1hsTjRwNVRkdHc3WnhhcGV0cFZHSi1xYnJEcFdCcVVjODZmTHpXcEZPdGp6aHdNdktnNnpndExFUFhVVnhVc3J3YnpXMnFTY3R1S1hZRUlHRGZqRFlZbkhlYmdaSFNVREhVZ3JQdFBtRzhvdC1EdlE5cGpTUWprVFJvLWxIckFYNHVzVUNTWXM1VExKZ1Q0V1ZTUmx6dVBYRkkySkUyY2RkQkJXQUd4a0t4bHprVkU0UGRpaUZoVE5LSjdkaU9CY2tITXFFNXA4SDBGcEljNm4yRmpkUUFvN1BYeEZuZEJhMUJ0Skgwb1Rsd1g0QWVtSUlYdEhQYw?oc=5)
+
+## 【低】Utah researchers use iguana protein to cut dengue replication 10,000-fold in lab-grown human cells
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：Utah researchers use iguana protein to cut dengue replication 10,000-fold in lab-grown human cells
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[The Cool Down](https://news.google.com/rss/articles/CBMijAFBVV95cUxNV2Y1dDc1cThVSmRoRHQxU2Y5WTJWVUhOZWZfalE1V1J5RTA3V2lYazB3Q1BqUy0yOEJsQVNNOFMzVGFjWXBPYWJUdHJDV0Nzd1VYZ2o2Ymx4a1diZVNXcEpYdUdhcnVHSGRBQTFmbWJ4Q0ZoNWVRdXk3VFBrdnVHdzlhbFMxYmpIZXFMMw?oc=5)
 
 ## 【低】【直擊食環滅鼠】夥科企精準治理 早期預警防鼠患 食環署：全港逾二千點抽樣製「無鼠百分比」 由「番薯測試」升級至大數據滅鼠
 - 類別：鼠患、政府政策及執法；地區：未註明
@@ -107,26 +121,12 @@
 - 狀態：已發布
 - 來源：[GOtrip.hk](https://news.google.com/rss/articles/CBMiigJBVV95cUxOS2VxT1JwM1ZZOEt0YVVMTk90OHVQRDFiWDlQMlQ0VVByRHplMEw3M3VvSlFfeFBUVlU4Mlk2dTZ3aXpvZlFidEU5TGlhT0lDcHo5TjRBb2dtZjRyVUVkSjVEODRMZFNhdjcxb3JBQkUyTVhrUWlZVHoyMFV0RGQ4LVBILXRFTUEtbWFOZHpvOEg4RzNEX00tVUprM2JQWExHWmNEUkJCQXVWVTFBUFBrNnBEVWJZNXBNeEdsM1V3cmJDeHRweFJGaHpvbnRXdlNEbjkzbTdxay11a1E1Y251dUhLa1hfX0MtTTVMUVVqNGNHVXZ5OVBCOVZMbnlud0UyREowSlZPX01PQQ?oc=5)
 
-## 【低】港女越南航班目擊鄰座疑為「機艙老鼠」 拍片記錄助失主報警
-- 類別：鼠患；地區：未註明
-- 摘要：港女越南航班目擊鄰座疑為「機艙老鼠」 拍片記錄助失主報警
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[Singtaousa](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbDV5S1lWd1VuNTBwaC1raXFCcFJMTlFBUUtoYzBrMmtjdlZVLUxnVGMyU1ROaV9US0ZPWWhCcWJDZ1U1Z1R2ZXZvTzdRMjh1bERncXJlU1NUX29oaHpGNlB5Mm0yOEJSUk40bzdyNEFwZ3piUUVMNmNvRXc0aVpKZ0wwZ2ZrdlNUZTR3SS1xTnRabFNPekFNbVdR?oc=5)
-
 ## 【低】飛越南遇機艙老鼠 港女乘客直擊鄰座男摷袋盜竊 失主報案｜有片
 - 類別：鼠患；地區：未註明
 - 摘要：飛越南遇機艙老鼠 港女乘客直擊鄰座男摷袋盜竊 失主報案｜有片
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[香港01](https://news.google.com/rss/articles/CBMipgNBVV95cUxNQ2kxTmVhd0xiRmVhU3hHbEl1b1o0LXVGWkJnSW13U19kUVpGeEV5dDhZX1lCOWlSVndiOENCXzU0bHVEaE9zM015V01LckJIVEFRNEdXVWZYaU1WN3hQaWZ2Q0pCZkJmRVZBalRpR2Vsdl9HTU5leF9jNEk1QkVsLUtrMjBPaXdIaWx2ZXM2WU9JQjQyTUdkX0M4U1ZxYUk1dDRyeXRPY2wwRjFSOF9TZXJnY0FQLTEzQ3BaVWZqdjNSZ3BhLUpWNTE3enUwbHNOUnVjZUxGRmtCTUJ6MXdDVGtrYWRHaUxoLWtRNEJMNTNvdnlJS0dYSzhpWTZZbVZvSnFCZkY0NG5lT28zXzdwd1RJSWVLc3liMEFCQzF4ZmxnMzdmZ01yYThTMEhVdkZOaW83dHpFOG9xbHM0b3c4US0tcVZjWGUtVXBpV19NUE5VZDgyMHB0TmlpNmlLWjd1QXZRZklYZmxqQTVlWGtlc1BZY05FVk9QMmJyZUJza0tmSF9rdFUxTUpnSGhCeTUzM2pNZEMyRXd3WTdjRmRtOF9EdkFUUQ?oc=5)
-
-## 【低】【直擊食環滅鼠】「獵鼠隊」油尖出動 11個月捉逾2萬隻 香港文匯報記者直擊 多處黑點撒餌「引鼠入甕」
-- 類別：鼠患；地區：未註明
-- 摘要：【直擊食環滅鼠】「獵鼠隊」油尖出動 11個月捉逾2萬隻 香港文匯報記者直擊 多處黑點撒餌「引鼠入甕」
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZSnZYc3NDbkJTb1VQYjk0V1M2Z3phSDFMbWEtejBLM3lVbU83MFNDTHAxRmxReXo5Z1FVc013V1RTTU1BT2dlQ2RBbWM2MHNlRE0td283UUd3akROcUNma2NPTV9obk9WVjdKYzhEMU1ZMlR0MlN3?oc=5)
 
 ## 【低】(有片) 直擊食環署「夜鼠隊」尖沙咀金巴利道後巷布籠滅鼠- 香港
 - 類別：鼠患、政府政策及執法；地區：尖沙咀
