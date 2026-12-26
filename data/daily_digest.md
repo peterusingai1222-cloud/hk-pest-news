@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-26）
 
-過去24小時共 14 個事件；高關注 2 個。
+過去24小時共 10 個事件；高關注 1 個。
 
 ## 【高】天氣寒冷市民應注意健康
 - 類別：技術及藥劑、政府政策及執法；地區：未註明
@@ -8,13 +8,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/25/P2026122500442.htm)
-
-## 【高】食環署柴灣展開片區滅鼠排查 巡查55間食物業處所提16 宗檢控
-- 類別：鼠患、政府政策及執法；地區：未註明
-- 摘要：食環署柴灣展開片區滅鼠排查 巡查55間食物業處所提16 宗檢控
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[巴士的報](https://news.google.com/rss/articles/CBMi5gJBVV95cUxPaTdScHpZOFJteHBPS0U5cTYxX2dKMjgyOVNzeUozakszblBwVHRoMmxPNllaVHRWNjRVZXdIU3g2QkpvSUVySjRiVE1wTjhDeUl2bFgtZVB1U1Z1aFhCN1ppOTA2eTBrOWE5bUdvTGZCS082UWVHRUs3cmh2MG5mZ25PNEl1Ukg2aVBHY1BOZjlmNV9OaG1rWFZ0RUtjWnNTWGZ4WE5VeTBVc0pzVDYzaXBjWUVOYl93NEJEcEhrYWg2LURNckpMUV8wcE5Zc1JSVFRKRzRTVE5SaF9ZNU9MMGZVdjBpa2JGNi1KbVByamg5Sk14X284RnJYc3FFV0NuV3ZiOFlZZHVzT3VMOGxDOW9JS3Y5Qm4waEI1RmNSakJwTF8wamdyRGk2WkRvUTZrM3FNcGJiUlJMREJuaWFtOERRT3BJdGhfdFRONTVEbElydU1tNHlPckpoc0VhUE9RUGg1MHNn?oc=5)
 
 ## 【中】女子坐「機艙老鼠」旁勇敢拍下犯案過程 提醒貴重物品務必隨身
 - 類別：鼠患；地區：未註明
@@ -58,13 +51,6 @@
 - 狀態：已發布
 - 來源：[東方日報](https://news.google.com/rss/articles/CBMi_gJBVV95cUxOZm95ZDBFejFzWXh5TTVfcG96MXhyTVpNOEJXMG9WQjktSFBGbUNVNFk4MnkxTE9MOEQtMkJ3dkQ5VGpYc2ktZHVUU21wLXdBRnVsclpOMjN1XzBaaUI1NERvZFBUeEhGUDVYR1pCRW5CSWZRcnJvemNKbmF0SWtlWlIwT1VhOWpjeDZiLTNUVWR3WGZwd0JHR2M1eko0cUpjRG1QMGhvUE9GUWxYZzUzcFNoTlF2YVFlRmlyb1FybGdOZ1JYdGZJT21MLW1Oc1BfU3lhdHl4eFVOVVdFTHo4UjdGTzFPLWw4UGFRYzNpSlFaeWNVNTVpZlIxNnNuVmhUS0ZLa2s0WlNzaUhRR1VadUF6VTk5X2VYTEpobGQ1YUJvSXVQQ0MzWG9VMFBSQ2lZdU1OVnRhTzd6LWQ3YTA1SjNiMGFsQ3lHWmhsS3UwZ0FWX1ZSMkhEOXdURUVHZ2VOQVZwczVhX3UyX00zRlJLYnNFeHBqNDI0M0V0MEF3?oc=5)
 
-## 【低】港人搭東南亞航班驚遇「飛機老鼠」 目擊鄰座男偷取外籍客財物 附正確處理手法
-- 類別：鼠患；地區：未註明
-- 摘要：港人搭東南亞航班驚遇「飛機老鼠」 目擊鄰座男偷取外籍客財物 附正確處理手法
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[U Travel](https://news.google.com/rss/articles/CBMi6ANBVV95cUxQSTJiUy1GTmJ0OWp1TzRSblI2OVpteHlrdm41dGZ4UHB1eXVSU1p1bzM1MC1Tb1RlUjZZaE9NX0ZsME9VUDFkNWNxZXZ6YmlzYmRxdkVqX0xJX01qZGVxTDFNd1labHM3ZThRWldEWHJaSHBPVUozcWR4TE9QZEhuVG5FUkNRTTNLaktEcFpxOVFscDk4V3VXUmd0MGtZVVNWTmg3SWhfUGZPRGJ5a1RXcEZ3NFgxZmdZRWhQNTlISGdKTEdldWhkSXFKWGVRNE1wSEJhRkVVMjBqYjVnY05lMWdZRHh6NnlOWFdPeEw4WndFUzd3VGV2SzJ4TXItVG00YmZfbmRyR0pVdXNKNzMwd1Q2N3BkU290bk1WTjNqOXJSQlMwVEN1WjRBWlBtYmhxV2ZVWTNIbUx6WG5XUElaVGlBcF94Sm9yVlFudndZeWVteTlIV284Nmc0ZmF5aWlkVm5LaUhTWHIyQ2hhVHpsS3AyZU5vRFZGaHdXZkxvUVRJN2lQdk4zSk1yc1U4d1lNSEVGblByRG1xNmFOSVRUNGMwN2NOS2Z4MzJiZTRlOE1welk2VHdNbko1eFF6UlNUbDhUeU9EdHFyLXM4dERkb0FPNGVSWFpvVkRvdW8tZWd5eHJwU1NWeQ?oc=5)
-
 ## 【低】今日新聞8分鐘｜飛越南遇機艙老鼠｜外賣煲仔飯突自焚
 - 類別：鼠患；地區：未註明
 - 摘要：今日新聞8分鐘｜飛越南遇機艙老鼠｜外賣煲仔飯突自焚
@@ -85,17 +71,3 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[香港01](https://news.google.com/rss/articles/CBMijgNBVV95cUxPZ2hTcVFRY1Z5ZGV1eGlwNVJpRjYxVFF4Rm9RUFZpR1pKcnBXV01pS0wtZmxrbkxndDVBVS1PM0ZRbFdfdnJPREVVQmpEZUVXMDlGZ3VhU2hEdEJWUmhVMDhZWVZQdnItc21nUzU3aExFUUlzX3lqSk5meEJTOTBCb0ptSkh2eExyUnhtRW52dnRad0hlX25LcW40cXFHZXZnbGdQelcxWWFoODEzMmk3UEtPbFVUTlRpTVBfNWZ2NXlHYU9ja1dHX1JlOVA1dmdHSHJTUVpDd0dDT0xNUVFjWGxYNVRWQndEWkpjQ1JVa1dNamJRVmk3ajlXVVY4LXppRnZfOUxkdEVVdjZPWlhjLWcyQ2FKYy1KeHl2Nk1vSmZGUGc2aHczY3V2R3EwanMtUDVJck5yaUJHMHZ0a2FNNzE0RFAxWVE0LXVlTHkwMGNfekJ2NmJZNGE0MGRuTGZDYW1qMnVrUEFRZnRBRm1TRG9OOUtWR1VYWkdLcUc2NFpyV2Y3MmhHNHZIM1JHZw?oc=5)
-
-## 【低】飛越南遇機艙老鼠 港女乘客直擊鄰座男摷袋盜竊 失主報案｜有片
-- 類別：鼠患；地區：未註明
-- 摘要：飛越南遇機艙老鼠 港女乘客直擊鄰座男摷袋盜竊 失主報案｜有片
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[香港01](https://news.google.com/rss/articles/CBMipgNBVV95cUxNQ2kxTmVhd0xiRmVhU3hHbEl1b1o0LXVGWkJnSW13U19kUVpGeEV5dDhZX1lCOWlSVndiOENCXzU0bHVEaE9zM015V01LckJIVEFRNEdXVWZYaU1WN3hQaWZ2Q0pCZkJmRVZBalRpR2Vsdl9HTU5leF9jNEk1QkVsLUtrMjBPaXdIaWx2ZXM2WU9JQjQyTUdkX0M4U1ZxYUk1dDRyeXRPY2wwRjFSOF9TZXJnY0FQLTEzQ3BaVWZqdjNSZ3BhLUpWNTE3enUwbHNOUnVjZUxGRmtCTUJ6MXdDVGtrYWRHaUxoLWtRNEJMNTNvdnlJS0dYSzhpWTZZbVZvSnFCZkY0NG5lT28zXzdwd1RJSWVLc3liMEFCQzF4ZmxnMzdmZ01yYThTMEhVdkZOaW83dHpFOG9xbHM0b3c4US0tcVZjWGUtVXBpV19NUE5VZDgyMHB0TmlpNmlLWjd1QXZRZklYZmxqQTVlWGtlc1BZY05FVk9QMmJyZUJza0tmSF9rdFUxTUpnSGhCeTUzM2pNZEMyRXd3WTdjRmRtOF9EdkFUUQ?oc=5)
-
-## 【低】(有片) 直擊食環署「夜鼠隊」尖沙咀金巴利道後巷布籠滅鼠- 香港
-- 類別：鼠患、政府政策及執法；地區：尖沙咀
-- 摘要：(有片) 直擊食環署「夜鼠隊」尖沙咀金巴利道後巷布籠滅鼠- 香港
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE1uMFA0cUNEbDNiUWV2N0I0UjRSaXE0Um1FSkwwcktiTXFmTVZ2ZWVYbVEzbTRhNzZ5R2JrempnSXcyNW9DU2VoNllNMmlpTUQ0RFVMSDM5ckVDbU5CQ3hBNXhZeWZFTVY4Tm5lYUFiMnE5bHZjb1ZJ?oc=5)
