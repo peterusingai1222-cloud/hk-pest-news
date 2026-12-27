@@ -1,5 +1,63 @@
 [
   {
+    "id": "92c42208fefc",
+    "title": "高雄登革熱今＋0！王宏榮視察國民市場下達三大防疫指令攤商啟動2週健康監測、安排二度採檢| 徐炳文 | 地方新聞",
+    "description": "",
+    "first_seen": "2026-12-27T00:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "高雄登革熱今＋0！王宏榮視察國民市場下達三大防疫指令攤商啟動2週健康監測、安排二度採檢| 徐炳文 | 地方新聞",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mdlozOGhhTnNrYWxLdjMySzhBVEFlaG90S3kySGktdGczSWlJYnd1LWR4Skc1Ty1jbXpRMHFqaTJZd2NKbTQ1SGlyR3hjQQ?oc=5",
+        "media": "風傳媒",
+        "published": "2026-12-27T00:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "categories": [
+      "蚊患及病媒疾病"
+    ],
+    "districts": [],
+    "priority": "高",
+    "priority_reason": "登革熱",
+    "summary": "高雄登革熱今＋0！王宏榮視察國民市場下達三大防疫指令攤商啟動2週健康監測、安排二度採檢| 徐炳文 | 地方新聞",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-27T01:18:42.249526+00:00"
+  },
+  {
+    "id": "f04155bee08f",
+    "title": "鼠蹤處處 街市收檔變老鼠食堂",
+    "description": "",
+    "first_seen": "2026-12-26T20:00:48+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "鼠蹤處處 街市收檔變老鼠食堂",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2N0ZU1YX3JrQm9lRXA4ZVk0bE1LRUFwWlZZd1FIaHNudmhiVDhIcUliQmpNSEItUE1lU3Y4aUhJLUtuYThLLWVSckJ3Z0d3NE9NNmhSc1B6VUthS0o5djB5STNoNkZDV0pUUWVrcUZQeHg4MGRiX2RHSFdlODk5M2NRcXdnOEMxdl93?oc=5",
+        "media": "on.cc東網",
+        "published": "2026-12-26T20:00:48+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "高",
+    "priority_reason": "街市",
+    "summary": "鼠蹤處處 街市收檔變老鼠食堂",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-27T01:18:42.249526+00:00"
+  },
+  {
     "id": "4c6b73c14da4",
     "title": "高雄新增3例本土登革熱！國民市場爆群聚 疾管署籲防蚊工作別鬆懈",
     "description": "",
@@ -6787,161 +6845,6 @@
     "priority": "低",
     "priority_reason": "一般資訊",
     "summary": "重慶父為仔儲20萬禮金慘遭白蟻蛀爛 銀行耗5小時鑑別挽回近15萬",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-27T05:59:10.858215+00:00"
-  },
-  {
-    "id": "2e73400f697e",
-    "title": "報章要聞｜星島：食環署雷霆行動滅鼠／大公：國醫大師推動中西醫協作治腫瘤",
-    "description": "",
-    "first_seen": "2026-11-27T00:35:00+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "報章要聞｜星島：食環署雷霆行動滅鼠／大公：國醫大師推動中西醫協作治腫瘤",
-        "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQUlo3N1RMZmZ2UzB4TlZrNDRvZWM3NGFycFpfTVgzV1NJaDVXdFlaLWV5YndodjdfVHRnRDhaY2FkQllzdlpXY0prSlI4bGhGR3I1RDVMMU16WEljeWdaeVZyQ2JwOXl3UWNhZE9Xb2Joa1F0bzBtNlFwVFpsdlhlZF9JR2l6WmZDSkhZNFY1X1pJTUwyQzRYWUZHTldqakd1Zm5hOVVHbllackJkRFNFaTBIb0E0RFdLX2FSVzVabVhxc0tfUDNsc1NJQmp1Ym9vUFBibDJqandHWTdjaUg4UzltTGhtOEN2dFBISHNOc1ZNLUhjWU9pRHMtSnpEMkg1Ujl4czhJOTlxdlJpV3dMYW9UYzRwTHNFQ1lUSm13Qm93ZzVic25rTHd4cUhNRzZPdWR5aEdzOXlrdldibFBaQ3piNDlfajFyZHlBOENiTG8tc0djLWRmcUNmSC1GVFNodzJHWEVjU0hIdk0zMnZrV2lBeTNXQUloYzQtcjRnal9mbWY0bVJMMldobU5TNFVhRjZiem1Udm5GV3dkZU5adjFwVnZBMlpKYW9Cd1JFQXA2d3hoWGlab3QwZw?oc=5",
-        "media": "TVB",
-        "published": "2026-11-27T00:35:00+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "categories": [
-      "鼠患",
-      "政府政策及執法"
-    ],
-    "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "報章要聞｜星島：食環署雷霆行動滅鼠／大公：國醫大師推動中西醫協作治腫瘤",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-27T22:54:24.882161+00:00"
-  },
-  {
-    "id": "95f9525f28b1",
-    "title": "鼠患｜指市民在社交平台反映助迅速跟進 食環署多招齊下改善鼠蹤",
-    "description": "",
-    "first_seen": "2026-11-27T00:02:00+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "鼠患｜指市民在社交平台反映助迅速跟進 食環署多招齊下改善鼠蹤",
-        "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxOTFVGUDNjanBPZWxYdUhQVk0zX19DejFGZ2dHMWdUV1QyRWRQSm5ZRW9sTTFUV1pPa0ptQVB2dHVxVzAyNU42VzlqT0tRQkxBaVV6ZVpLTVdHNUJvZ05heDRGemlYM3FtSlptbjBRSzlEeDYyRUFJbV80N0VMbnhoWGgtX2gtVmUzd3dLYXZrNnpMc1MwOWNVaVhNR3RVY1JZMkJsVmxLR2JjUXBxSUwtU2E2TjhwWlJ2NzhWTFNrQjdlRndkSVViWTkzZ1gxODRnSmlDQThOMDhpTi1WalIzMWc2anY5SGZsQmUyeEVvd1Ywa3FBWFI3TmhKWVNCb21wb092VklQMDNnWV9yWW81UlBuTlBkbnlHV2JYWE1Zc0JGdGdsYUg3TzViYnVoSGg0VGdPYmRpZXJmRDFSaFpoNWdKRVNoeXFrT0MwNmtwZk1GZVhRWVhqWXpfWTNVWmcxSzZ6cnRsaU5ORE5fZXVLMHhVMHBuc1R3ZUVzMl8zNUl5T0VqdGdESGVEb3lNamdtTFJ5UzB6NWpSeHZsVHBqM0RidWZFNDg?oc=5",
-        "media": "星島頭條",
-        "published": "2026-11-27T00:02:00+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "categories": [
-      "鼠患",
-      "政府政策及執法"
-    ],
-    "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "鼠患｜指市民在社交平台反映助迅速跟進 食環署多招齊下改善鼠蹤",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-27T05:59:10.858215+00:00"
-  },
-  {
-    "id": "992978c452d9",
-    "title": "Pat McAfee Stars in Netflix's Mosquito Bowl",
-    "description": "",
-    "first_seen": "2026-11-26T23:23:28+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "Pat McAfee Stars in Netflix's Mosquito Bowl",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa1RQV1JrOTFjV1dLdzZrTm9hdHJmZTdBWEtvbWV1MzA3UWxDS05PcUJSYzUyYXRvMDQxSklrQk1pSGR2RnBYLXk4ZEhCTV96STFsWDd6V3pHRk9xcVFaczZCX0llR2M0SHo2Nlk4dU0wcVh0b2tYQ19ZQUgwcmdteHZzQ1JGU050NU91ekxyLWU?oc=5",
-        "media": "Wisevoter",
-        "published": "2026-11-26T23:23:28+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "categories": [
-      "蚊患及病媒疾病"
-    ],
-    "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "Pat McAfee Stars in Netflix's Mosquito Bowl",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-27T05:59:10.858215+00:00"
-  },
-  {
-    "id": "14c3834364d6",
-    "title": "Dengue claims 46 lives in Negros Island Region; children hardest hit",
-    "description": "",
-    "first_seen": "2026-11-26T22:57:46+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "Dengue claims 46 lives in Negros Island Region; children hardest hit",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLVg5cWZuR3dyeEpYeWFHVXBNWENPRjAzazZHcTlncEE4Wlg1S2ZTYzIxZXlhcG1tZG9oOFZwNl9Da2djTDM1eE90T3JVdWJZSUJRSTljVGlpcHFzTWF2Z09EYVhaczBCWHljRGpwN1JYWm5taVdsbDgwdkFBMVRoNGVzUHdXeEpPQ3JSU3hZU09hYTMtSklHTl9rbmdvUdIBowFBVV95cUxONVBXeG1wMGdET05CY2pqRm5EOE9INWhNdnpIaUJqYVlyQXRCQ0ViTlJXVkdhUWFGTm9GMHgxenJpbUtSWGFFMkhDdDMzSEQxWWJSVGRoZUo5anNsWU5yaThtSUt2WnhxNmJuUFNJQUozLTlOOHhMY1pldVlUMHZ6VlFWR0tCMzR3VWJqYmN6dngzVG1YM3dDYUpkb042RG1iY3BF?oc=5",
-        "media": "Visayan Daily Star",
-        "published": "2026-11-26T22:57:46+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "categories": [
-      "蚊患及病媒疾病"
-    ],
-    "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "Dengue claims 46 lives in Negros Island Region; children hardest hit",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-27T05:59:10.858215+00:00"
-  },
-  {
-    "id": "f8274a29e3af",
-    "title": "食環署展開雷霆行動直搗巢穴精準滅鼠",
-    "description": "",
-    "first_seen": "2026-11-26T19:00:00+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "食環署展開雷霆行動直搗巢穴精準滅鼠",
-        "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPa1hxUTN2ZE40UHAxeFpLYWVBbzc5MkExeUh0MTQzbWZiNWZoSmRydThxZTdKOGlKVV9uQjhySmlicWRHSHZ2LVpRUFlHQV9VV19SZjN1NUxTajROZGYyMkV0SU15TGJvMElTYzY3eVdXd3FiM3d2TG5jVEI2cUFmdGVTZWlOTVJXLU9ELWtSWnRabDQ2d0JwZHU2MXN3c05HUU9kMS0tVlRLemt2OFppVDBjeFEyMnRzeFRNa3ZuLUl1dEZtSmJnT0JUbXdsc1F1am04YUp3NXlIT2lBR0s5WElOV1NoLTNsOV9sR3FFTGRxXzUtZ1lidWo3anBVZ2kzS2JfUFdCQjlaQV9OMzRvWEpRYV9oVm5RMXBQVTZXTE9raHp5TU0ybTJvcw?oc=5",
-        "media": "星島頭條",
-        "published": "2026-11-26T19:00:00+00:00",
-        "tier": "media"
-      },
-      {
-        "title": "鼠患｜今年首10月捕捉14.2萬隻老鼠破紀錄 食環署展開雷霆行動直搗巢穴精準滅鼠",
-        "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxOcmY4VUJOOWxOZ1RMdmJJaHJLZV9NMVRRM3lzTkNieVZOa2hiWEdjSDBuS290RkpBRjRVNkVCaEdqTjZVbExucnBEbDB0SEhKdzM0VndYZU50MzhUZ3dhTlR2RFFjZjA2aElzYzhpbXVjQ3dVMnc1Y1RMS0dVZmhQbFNpOXBtbkF0bGFXcVM4R0lyWGZ0dVk0a2ZzVjdEQ3BJTlRDZDFZcUdKZklPblBoaG1PRGRLQkJOME1kY2k4eHdqWk9zQnFXZ2ZGbFZGSS04U0FCOGVGUm81VllzM1dHMXpRV29PR3lCRDJNZGFfVFQ4cmZnRm0tLUhrR19hcE92b0JMbmRJRzZSYVc1cDBxQnpPajZLYVFfMlkxOFp6VW5aSTIxY21xdHRLa3VvaWF6SW1JSGFCVXV1WWZqd3lmX1ZHaUxJaTdUcEZSQzVwZHhlVkRVX0NvUG8tVmJBeTd6Nk9sallYV1R6MlhLam04RzFabFA0Zmd5VzlzU3lKN0gxeVp6UzZjRWJKcDBKb2l3RGw0TnViY19mUFFNblRNSlFwczU5NlVWNlF4RW04dWtRaTR6SElNNXh6am54dllsUjZzMGdHc3VOeUtqN0w0T1EwalNUajZVYmZieUxR?oc=5",
-        "media": "星島頭條",
-        "published": "2026-11-27T00:00:00+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "categories": [
-      "鼠患",
-      "政府政策及執法"
-    ],
-    "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "食環署展開雷霆行動直搗巢穴精準滅鼠（共 2 個來源報道）",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
