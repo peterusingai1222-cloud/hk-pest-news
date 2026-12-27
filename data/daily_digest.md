@@ -1,4 +1,4 @@
-# 香港蟲害管理新聞每日摘要（2026-12-27）
+# 香港蟲害管理新聞每日摘要（2026-12-28）
 
 過去24小時共 3 個事件；高關注 2 個。
 
@@ -16,9 +16,9 @@
 - 狀態：已發布
 - 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2N0ZU1YX3JrQm9lRXA4ZVk0bE1LRUFwWlZZd1FIaHNudmhiVDhIcUliQmpNSEItUE1lU3Y4aUhJLUtuYThLLWVSckJ3Z0d3NE9NNmhSc1B6VUthS0o5djB5STNoNkZDV0pUUWVrcUZQeHg4MGRiX2RHSFdlODk5M2NRcXdnOEMxdl93?oc=5)
 
-## 【低】超級聖嬰｜厄爾尼諾暖冬恐令明年蚊患加劇 蚊卵無水撐8個月 家居3處易中招
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：超級聖嬰｜厄爾尼諾暖冬恐令明年蚊患加劇 蚊卵無水撐8個月 家居3處易中招
+## 【低】馬模88歲名宿睡夢中被老鼠咬傷，被迫截去三分之一左腿
+- 類別：鼠患；地區：未註明
+- 摘要：馬模88歲名宿睡夢中被老鼠咬傷，被迫截去三分之一左腿
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[香港經濟日報HKET](https://news.google.com/rss/articles/CBMi6wNBVV95cUxOQ2hYMnEyOG1kdEVlVHRQOGh2eGRkekl5Q0hseER6d1lHYmw0a3Y0REpza2VycHNYakRua1lsUDdwWHNwaVFwdWlENElmbzUtZ2ExWTR0em9uOXZoY3dRc3RKLWg1TUdLNzNOZHh1Z1R6OUc5djlXZkhMRHVRR05iMnpxcFJLMV9UTjBXRUgwaVlMTmI1Q1pWTlFtT2RMU1FZVzA0ZDR0dnVyTzgzczBaaVFpczZMNjVXd2dpNUR0azhPMUJGTmJCVTFVTDVacms0RE4xandkX3pvME8zOGR0TzVpM094SHhSbEw5ekNHallvTzJtR3hVV2V3cUNxX29Nd3dNS0tBa0FzcFMxR2lRVVV2NzVuN0JfU1BXd21uMmZsQUxCdmVJc3JmZHplQkRnTHBIQlIzYzZIbmRERlp6TUlOeEZRQlk4RlEzeXJrVEdrakV3MHJrRlJnTzE1TTJJbHZRZnlWdUVFQzhHTXpLNkRncU5EbDlRZklrVzdwT09wRkFuQ2VKUklRX3VhWkNTOVItWTM0NVc5LTJOQ1lhaThvbDlZcHNQUEhxQ292MUNsSHh0SzdCVTRsS2NoMmJMZnFibU5IQVZQTXpEbnAwTDVWQzc0dDEzelNNYXo5eWpSdE1IcWpNbHRvRQ?oc=5)
+- 來源：[懂球帝](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PV291dUhDTUY1Zm5UVFR1b1JnR015ZDUyTm9XbDhHN3dkMk54d2Q3YTliay1ucE1ERHNRYkc5cWJHeHl5R0hMYXlzRl9wWXpKZF9KNnAwQTRlbWM?oc=5)
