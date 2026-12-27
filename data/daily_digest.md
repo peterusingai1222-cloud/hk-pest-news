@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-27）
 
-過去24小時共 4 個事件；高關注 3 個。
+過去24小時共 3 個事件；高關注 2 個。
 
 ## 【高】高雄登革熱今＋0！王宏榮視察國民市場下達三大防疫指令攤商啟動2週健康監測、安排二度採檢| 徐炳文 | 地方新聞
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -15,13 +15,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2N0ZU1YX3JrQm9lRXA4ZVk0bE1LRUFwWlZZd1FIaHNudmhiVDhIcUliQmpNSEItUE1lU3Y4aUhJLUtuYThLLWVSckJ3Z0d3NE9NNmhSc1B6VUthS0o5djB5STNoNkZDV0pUUWVrcUZQeHg4MGRiX2RHSFdlODk5M2NRcXdnOEMxdl93?oc=5)
-
-## 【高】高雄新增3例本土登革熱！國民市場爆群聚 疾管署籲防蚊工作別鬆懈
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：高雄新增3例本土登革熱！國民市場爆群聚 疾管署籲防蚊工作別鬆懈
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMdUtvVXRYcE9IRWFaTnhzdmI5VE5NTm42Mnh6UGVFMFpPYnJMOE9UeXk3ZmFycHBsSnNSS2tHZ1lKNHYxRDliY0JmTTdtSzYwV2oxMEFn?oc=5)
 
 ## 【低】超級聖嬰｜厄爾尼諾暖冬恐令明年蚊患加劇 蚊卵無水撐8個月 家居3處易中招
 - 類別：蚊患及病媒疾病；地區：未註明
