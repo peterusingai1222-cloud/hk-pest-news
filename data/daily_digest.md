@@ -1,20 +1,20 @@
 # 香港蟲害管理新聞每日摘要（2026-12-28）
 
-過去24小時共 3 個事件；高關注 2 個。
+過去24小時共 3 個事件；高關注 1 個。
 
-## 【高】高雄登革熱今＋0！王宏榮視察國民市場下達三大防疫指令攤商啟動2週健康監測、安排二度採檢| 徐炳文 | 地方新聞
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：高雄登革熱今＋0！王宏榮視察國民市場下達三大防疫指令攤商啟動2週健康監測、安排二度採檢| 徐炳文 | 地方新聞
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[風傳媒](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mdlozOGhhTnNrYWxLdjMySzhBVEFlaG90S3kySGktdGczSWlJYnd1LWR4Skc1Ty1jbXpRMHFqaTJZd2NKbTQ1SGlyR3hjQQ?oc=5)
-
-## 【高】鼠蹤處處 街市收檔變老鼠食堂
+## 【高】正論：忽然積極清街市卻對鼠患不作為｜評論｜港澳｜on.cc東網
 - 類別：鼠患；地區：未註明
-- 摘要：鼠蹤處處 街市收檔變老鼠食堂
+- 摘要：正論：忽然積極清街市卻對鼠患不作為｜評論｜港澳｜on.cc東網（共 2 個來源報道）
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2N0ZU1YX3JrQm9lRXA4ZVk0bE1LRUFwWlZZd1FIaHNudmhiVDhIcUliQmpNSEItUE1lU3Y4aUhJLUtuYThLLWVSckJ3Z0d3NE9NNmhSc1B6VUthS0o5djB5STNoNkZDV0pUUWVrcUZQeHg4MGRiX2RHSFdlODk5M2NRcXdnOEMxdl93?oc=5)
+- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMikwFBVV95cUxNS0pLdTMtRENSdmpPODJaczhlVnVPdVpPc05mNDYtRFlYZHpHZHJnTXZza1Q2V3dValN2dkk0QUdwdGxOM3llZWtOMXpLU2pQc3Z6SXdDNjZwWE1wZ1NOM3R5MExQUDZ3RHd2LURRS2NNclh1VUNGRE1qb09IYTZYSGZnWnBRRnVCNEJTcFVQdk5zd3c?oc=5)；[東方日報](https://news.google.com/rss/articles/CBMizgJBVV95cUxPT2I1OV9OQjBHQllpSlJ2SmFlNTdqbmR5Y0poNEppMlZVYVF0dS1tVHZaUnVkc1JuYVhhNlZENVhIUDJzRTViOUtTUHl0MXFPdUt5dUZnaVJBX1V5REtRMmI1TUNRbWtTYzdOUW1EdTJtMXdHeEgzRWt0N0dzc2xiT0ZXWXM2UVM4ZFZCVjJsMFpreDJwaEVILXdGTENhSnV0VmctZEVXWnhWSW5MSlRRTURydTlJVHdHbjlHbFhpckFXMkFlQ1RmME9Bdlc3b0IyZ2g0alhUUzhEYi10azVpdGhqLTV4ODZVZFdZTFNmWWl3YTljalBmNFhXX0pPNkVBTmdVTFVzUVVHSThoTnVTS2cwS2tGY25wWEI5V000a1IwcGk1TG8tQjBXenRsSm9VbWhBTEZBSTh4UV9vMEUwSjNpdElNQlZmNkJDQk1R?oc=5)
+
+## 【低】世上最貴電蚊拍？網民顯示卡遭蚊子電爆報銷｜揭秘「Bug」的由來
+- 類別：技術及藥劑；地區：未註明
+- 摘要：世上最貴電蚊拍？網民顯示卡遭蚊子電爆報銷｜揭秘「Bug」的由來
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[香港01](https://news.google.com/rss/articles/CBMinwNBVV95cUxPNzlnOUQybTNueE9KaDZPandBRVgwY09oUk1yVVNpLUt1ZTdPRmRWZUFha3FWQk1zUENNdUNCRjF6dzZYbDB3VF9oTnB6M05YbjBoUWRqNFRXdEF5UjJWVDA0YUhLeG0zR2tYQlg5eDU1alhGMlZ2enhXMFBFcVkwRG5xUFA0bWxVRFFrX2l5aGY3VEYwRXIwSUdTYXpzN0VDYkhCNktUNk55U0tWRmpuclVncEJwZzdJa2hBQzUzYzI2Y0RaZ0ZnenN5ZjdRTXVIelZEWFZnU0lBY0xrRnhCY0xWbk80ellvWGdybTVmUGJ1MERmVk5zc1RnTDhSVS1rd1N5MEtOY0F0WXZDOTN0WU9yQU5SYVBaM2VzelBDcG5rVV9yNVItTXAxVU1fLUlzcjllQTRpX2lmUkdCNml4TEFhUHhBWG1iWjRqMGlhS3dDWXBwTDZYS3VBTWVITUxzWEFaSmI1WlB1Qlp2MG5wYVMxUEpoYnhJMHFhbDFheXJKeml2MkUweFFoVkk1ZjVYZ3lOVHNQWEZYWkY4WnJv?oc=5)
 
 ## 【低】馬模88歲名宿睡夢中被老鼠咬傷，被迫截去三分之一左腿
 - 類別：鼠患；地區：未註明
