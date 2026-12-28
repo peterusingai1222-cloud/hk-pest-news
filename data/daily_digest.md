@@ -1,6 +1,6 @@
-# 香港蟲害管理新聞每日摘要（2026-12-28）
+# 香港蟲害管理新聞每日摘要（2026-12-29）
 
-過去24小時共 3 個事件；高關注 1 個。
+過去24小時共 2 個事件；高關注 1 個。
 
 ## 【高】正論：忽然積極清街市卻對鼠患不作為｜評論｜港澳｜on.cc東網
 - 類別：鼠患；地區：未註明
@@ -15,10 +15,3 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[香港01](https://news.google.com/rss/articles/CBMinwNBVV95cUxPNzlnOUQybTNueE9KaDZPandBRVgwY09oUk1yVVNpLUt1ZTdPRmRWZUFha3FWQk1zUENNdUNCRjF6dzZYbDB3VF9oTnB6M05YbjBoUWRqNFRXdEF5UjJWVDA0YUhLeG0zR2tYQlg5eDU1alhGMlZ2enhXMFBFcVkwRG5xUFA0bWxVRFFrX2l5aGY3VEYwRXIwSUdTYXpzN0VDYkhCNktUNk55U0tWRmpuclVncEJwZzdJa2hBQzUzYzI2Y0RaZ0ZnenN5ZjdRTXVIelZEWFZnU0lBY0xrRnhCY0xWbk80ellvWGdybTVmUGJ1MERmVk5zc1RnTDhSVS1rd1N5MEtOY0F0WXZDOTN0WU9yQU5SYVBaM2VzelBDcG5rVV9yNVItTXAxVU1fLUlzcjllQTRpX2lmUkdCNml4TEFhUHhBWG1iWjRqMGlhS3dDWXBwTDZYS3VBTWVITUxzWEFaSmI1WlB1Qlp2MG5wYVMxUEpoYnhJMHFhbDFheXJKeml2MkUweFFoVkk1ZjVYZ3lOVHNQWEZYWkY4WnJv?oc=5)
-
-## 【低】馬模88歲名宿睡夢中被老鼠咬傷，被迫截去三分之一左腿
-- 類別：鼠患；地區：未註明
-- 摘要：馬模88歲名宿睡夢中被老鼠咬傷，被迫截去三分之一左腿
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[懂球帝](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PV291dUhDTUY1Zm5UVFR1b1JnR015ZDUyTm9XbDhHN3dkMk54d2Q3YTliay1ucE1ERHNRYkc5cWJHeHl5R0hMYXlzRl9wWXpKZF9KNnAwQTRlbWM?oc=5)
