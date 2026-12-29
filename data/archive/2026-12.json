@@ -5350,5 +5350,34 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-29T05:55:41.943002+00:00"
+  },
+  {
+    "id": "5a323a7ce0b8",
+    "title": "高雄鼓山登革熱群聚＋1累計11例 警戒範圍社區擴大採檢無症狀感染",
+    "description": "",
+    "first_seen": "2026-11-29T12:45:35+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "高雄鼓山登革熱群聚＋1累計11例 警戒範圍社區擴大採檢無症狀感染",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMZXVhdXRKZC1aVVF5a1FVeFpjbmp0ZXV5OWplQjdVYkU3cHR6MEdENlRSUFVVb09RZjdQb3diSGlQekJOTHJndjZ5SzB2LWw1?oc=5",
+        "media": "很角色時報",
+        "published": "2026-11-29T12:45:35+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "categories": [
+      "蚊患及病媒疾病"
+    ],
+    "districts": [],
+    "priority": "高",
+    "priority_reason": "登革熱",
+    "summary": "高雄鼓山登革熱群聚＋1累計11例 警戒範圍社區擴大採檢無症狀感染",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-29T22:45:02.297787+00:00"
   }
 ]
