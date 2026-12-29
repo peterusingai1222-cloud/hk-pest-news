@@ -1,5 +1,121 @@
 [
   {
+    "id": "b0905d9268f2",
+    "title": "本澳增2宗登革熱輸入病例",
+    "description": "",
+    "first_seen": "2026-12-29T00:12:10+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "本澳增2宗登革熱輸入病例",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTEtDRVkxbFNTMjBBczBmX053NGhOdFA2RUZ6MFdUWXN4SGRkdlFpOGNwNTIxLUV3SVBWOE5SWkFPOE5FMGhCczlOY1hScGZxSGVLUjRvNklYVXRDUWgtbG54QXc4QlhYWU5IY3RINl9EbWVFNzJYQmZTamhTazV2eVpDS0hhTzhZRmZQT3R3?oc=5",
+        "media": "TDM",
+        "published": "2026-12-29T00:12:10+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "categories": [
+      "蚊患及病媒疾病"
+    ],
+    "districts": [],
+    "priority": "高",
+    "priority_reason": "登革熱",
+    "summary": "本澳增2宗登革熱輸入病例",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-29T04:09:55.551441+00:00"
+  },
+  {
+    "id": "8feca6a4c9b3",
+    "title": "港鐵座椅下驚現老鼠 遭用腳驅趕驚慌彈跳逃竄",
+    "description": "",
+    "first_seen": "2026-12-28T23:58:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "港鐵座椅下驚現老鼠 遭用腳驅趕驚慌彈跳逃竄",
+        "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNWVJwNmxEWnF3Mmp1bTUtZGdZWWNJRHI3cmN2YjI0VG5HT3ZEMmRzVThXZDhoOVJwVG5NY1NOTWlBYlJWSFJiMVZZSHlaaFYxZHR6cTV2amZ1cUdSbkpzVkFIOXVqakdaSVBVUGpybzE3UEZvTi1jRjgzdldzNGVrZExqTzMtd2gyVEFCYmNtUDROc3U5a2Z1UzEtSkhLQk9VREZ5Y3I5UkMzalFiSlhQUlhwRF9pZEpqVXoxT3FtWWExcmN6cGs2RXNRakp4c1d0RzlSaTg3d1A5cnlPUGxFZllUOWxJbnR1Ml9RekpUZXpZLVFDcWtCNXVvclk5MXZqODBOcDMwVzRrVktvWG9lZXEyNmtjMlpGSks1RVBhV0RSbmJHWGg3UTEteFlsNlhqM1hKMkZBSQ?oc=5",
+        "media": "TVB",
+        "published": "2026-12-28T23:58:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "港鐵座椅下驚現老鼠 遭用腳驅趕驚慌彈跳逃竄",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-29T04:09:55.551441+00:00"
+  },
+  {
+    "id": "22c2ca4979ff",
+    "title": "房協推「AI大腦」 預測蚊患、監測防煙門開閂 明年覆蓋23屋邨",
+    "description": "",
+    "first_seen": "2026-12-28T23:00:11+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "房協推「AI大腦」 預測蚊患、監測防煙門開閂 明年覆蓋23屋邨",
+        "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxOWXVEZFpnUlowbk1KRHhtcm81NDA5S3lnOWh1S0k4TmZhd1NMbTI1Z2JZWFBpemxhVHRlcnh6bEVQbGxhTF9SMDNJekhOSGhtWUpjbF91bm5wV0llYU9ZSExyTUtqZEt3TTdteGFOMkEzRkcxQlR0YWRUcXM2U09LSUw0OUh3aTJHaUtYcjVXX2lwTXFnREhaMkJ3ZWkzM0JjUkVSLWgzVzh2VDhRV3RnTzdLV01ZU3JhTHZJUEl0dUdtcE1IMHhLemw3OEhHenZEQmdZQkdIX3BXMVQzYllyZUVZc3l5VUFuc09SQ0UxMWl5N1hXZTE3ZFB3MW5PQW9BalBmNkdhNzdhY3Q0UmlBSkJIY0tWaUQwRDJ1RUVkQkRTcG9HaTUwRDJ4U09iZGxqbF9hYWs1TlZpWkhwUG9XZXA3QUJxbE9qcGNtS3lKM0NacDlIOFJ5V21kV1FudzdyblVLdFMySks2R2s3aUhaY3VWdThDRk8xd3ZFT2VNZHJBUkFIU2FxUA?oc=5",
+        "media": "香港01",
+        "published": "2026-12-28T23:00:11+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "categories": [
+      "蚊患及病媒疾病"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "房協推「AI大腦」 預測蚊患、監測防煙門開閂 明年覆蓋23屋邨",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-29T04:09:55.551441+00:00"
+  },
+  {
+    "id": "f20dddf7beb5",
+    "title": "配音名伶 Eve Brenner 逝世 享壽 101 歲 曾為《偉大老鼠偵探》配音",
+    "description": "",
+    "first_seen": "2026-12-28T21:23:49+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "配音名伶 Eve Brenner 逝世 享壽 101 歲 曾為《偉大老鼠偵探》配音",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92QV92TGotNFJ1ZThsNU1sMVZSQzc1eE1Vdktpb3k4aHMyQlZ4WDBVOEVNMFBUbnBFZExWS0NLSU5ncmpmZ3dGcHlMUUVFajgyN3ppWEZlcHNfQVExYWUxRzB1N3RMVVFlRTdqSU1SaGk?oc=5",
+        "media": "www.5news.com.hk",
+        "published": "2026-12-28T21:23:49+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "配音名伶 Eve Brenner 逝世 享壽 101 歲 曾為《偉大老鼠偵探》配音",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-29T04:09:55.551441+00:00"
+  },
+  {
     "id": "2721a015faf2",
     "title": "世上最貴電蚊拍？網民顯示卡遭蚊子電爆報銷｜揭秘「Bug」的由來",
     "description": "",
@@ -6084,128 +6200,5 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-29T22:45:02.297787+00:00"
-  },
-  {
-    "id": "ce51fe4667fc",
-    "title": "理大校園多處發現老鼠 飯堂枱底現蹤跡 食客感不安",
-    "description": "",
-    "first_seen": "2026-11-29T02:22:34+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "理大校園多處發現老鼠 飯堂枱底現蹤跡 食客感不安",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb1ZFNUlGWTZfN2VaYkRHYWYzQUpwTDFyZDYzUHJLX1ZVV0NkOTRPcEtrbWN5ZHBPeEljLW1HdFBYcDlkZ0FfbE04YUxkOXh1TVMyR3BwUzViU0dnemN5ODlFTG54UzJ3WnZkX2o0NEJnaGR2WTBXc19aSlZ2OWtYZkxDMmJOVTYzOWc?oc=5",
-        "media": "Singtaousa",
-        "published": "2026-11-29T02:22:34+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "categories": [
-      "鼠患"
-    ],
-    "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "理大校園多處發現老鼠 飯堂枱底現蹤跡 食客感不安",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-29T05:55:41.943002+00:00"
-  },
-  {
-    "id": "448888f3c235",
-    "title": "紅磡理大U GARDEN餐廳內老鼠現身 鄰桌食客稱反胃",
-    "description": "",
-    "first_seen": "2026-11-29T00:37:17+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "紅磡理大U GARDEN餐廳內老鼠現身 鄰桌食客稱反胃",
-        "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQWU1FaVhFbUZMcDRpQzF0YXJDX0o3ZXpTRDRrR245eVQwX21wNWxJNEFQMTh4bDF0MDVwaDcxYnV1d2VNMzZzVk9JUXl6LUFnSXNBbTYwbVA0a1o2SXJnODhOLWtEUmEyYmRhc0o4bTFjZUd4X1lpWlh5ZVdHOHJZQ09oYmI4ZlVwVTBUbjRPLWIycHpQNGNwVkVHMzI5LTNKbW9VcVpJcEc2VThtckR4Wk1SNEpfalhMM0N4QldocXVFVnh3UkFuaFVmZFhRT2w1ZXZ4bVJkOVVMYzBBdW55NzBfREtia2ZWdEZpTkdUVy1NS1NJN1hKUTlVdXNWMjF4TGZtdUpWQWdKWlhUQ2RXR0Y2d2FEYmRnSFllUHhaVzhRTGpUNjNCcHRBZkxxVjZwcTlVdTFPLXdLOVZGYXdoSXpyX210Z2pBdktNTFNibVlRU29VeFF6cGZibW1QaEVC?oc=5",
-        "media": "新假期",
-        "published": "2026-11-29T00:37:17+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "categories": [
-      "鼠患"
-    ],
-    "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "紅磡理大U GARDEN餐廳內老鼠現身 鄰桌食客稱反胃",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-29T05:55:41.943002+00:00"
-  },
-  {
-    "id": "d3928eab519e",
-    "title": "理大校園多處驚現鼠蹤 飯堂枱底有老鼠爬行 食客：食完有啲反胃",
-    "description": "",
-    "first_seen": "2026-11-28T22:27:21+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "理大校園多處驚現鼠蹤 飯堂枱底有老鼠爬行 食客：食完有啲反胃",
-        "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxOZjlOc0hZNmF3WDRHYml0V0c4S3oxQmtzMTd4RU9faG01WWE5LVljY2RES3RCN2RxQjVaNHBZdFFSYVFDd3dmVTZjVS16R0JDMl9FSlk4MEg3dlB4cUlocHpveVpKd3JqbjBsaGhQck83Z3JTT3ZoUC1rbXRUME4tb1RfSDc4dEpwa1V3NzBWVTk4T0k1TzR5ZGg2bmRSNTRKaW5WUUxzSVpSVHh1VUhmcGNiSUpRdU9lakhSVjQ0b0RrbXRjem9xUy1GQ0xpZ0dNSnBrTkdNUk1yVEVSTGp1V3ZxWkVLdTBHcmN0MkY0YUJmWkdMQmRKRjNUeUFYdFVnclA1NENMZzA5RHVEUklzRW1STWwwNHRFazJlN3BEWnhhbmtrdWF4RjNjMFlTc2NQWTNYdEhFZDFOMllEY0JBYVU2ejQxdzcyM1U3dm9lWFJZMTh4NF81YzRCTHpoVUkyczl0dWc0Y25lZGNGMXM0amN5NzczaWdHMlU4dkN3Q3FkSkJiQXlCQzNvUjBEdmdHZi1NZk9WallOR1hnUDBYSXc3a0k?oc=5",
-        "media": "星島頭條",
-        "published": "2026-11-28T22:27:21+00:00",
-        "tier": "media"
-      },
-      {
-        "title": "理大校園多處驚現鼠蹤 飯堂枱底有老鼠爬行 食客：食完有啲反胃",
-        "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxPQzhITkM2VlYyaTY1aTJzcjJGVlU1RzhvSVNyOHhDcVZEY3FNS1dhZHpzcDBNSnIzTHA5TTI1eFFEX09oeGxKWEZwbVpzYUxlcHMzSkw2NXM3ZjJHazRUUFRrWFlYbzZNU1BncDdaY2V0WDFkWjFrcjREMDRpYi1iOF9CQm9NTmVUdWxoTktWUVVadzhpbnhwN2I0SFpweHRtallMWVNlRl9WMTNTX1hDZnRydWVXZDUtOW43NmF6X3lWdmk0T1hZTmx1T21pYXplU0lZOVJsNERwYXlsVm1TbTZma3NIMzN2VndDUHI3X2tvSXlRTGpPeHpvSlFQU1dmRFI5YlJlS09sTkRIaHUxOEk2TlNlRFhFMHU2QjhMRmoyWkhrQjE0NlRKNHpuRlNWNmFjSjl3YzZIbFJ2NkkwSVVKSlMzemxmX1R5WENicGZlSjBBenNTa3dqczZ3TUJ6QXdTREJNMXRWSmpjOE04cVBfWGVRcDBQb19DbVZ2bmNtdVVSZl9LdUlYV3FZcVRCM0FnbTNLUEE4NEIydGp0dG5SVVM1cXo3aXR6WmRTUdIBigFBVV95cUxORDF3ZmhtSGtUay1pWEQ3TURsVXlQaEFnaV8tdEFmUUdWanVMYXdOVDhqX3Z6NUM5MFVPRWF0LUpiRGVxeEgyMldrTnhTZTliYXZjTW83Z0JjYWtWem9US2VtUEctYndULVdsTktNd2FhdTItWldtR3lQTklraTcwZ2JBdTJWMXgtYXc?oc=5",
-        "media": "singtao.ca",
-        "published": "2026-11-28T22:37:25+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "categories": [
-      "鼠患"
-    ],
-    "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "理大校園多處驚現鼠蹤 飯堂枱底有老鼠爬行 食客：食完有啲反胃（共 2 個來源報道）",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-29T05:55:41.943002+00:00"
-  },
-  {
-    "id": "b6278a36d7a1",
-    "title": "理大U GARDEN餐廳有老鼠走動 網民稱一度以為是雀鳥",
-    "description": "",
-    "first_seen": "2026-11-28T22:22:33+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "理大U GARDEN餐廳有老鼠走動 網民稱一度以為是雀鳥",
-        "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOakVyMEZ0UnNwM2s5Q3FTV0xmelBOdWJkcTFtZGdsdFRSRzVzU3hLZFhSV0hRMXpVTElibVItQXMwVTBfYnE1YzkxdnJBZmdtQ0Q5MGpoR1lzQ1d4TEd0YXRKZ2JpSzNRZnNISUMwVkF4Ty1DMnBDUEZjUVFVdlZCNjhVZjM5SEp0Rk95NzdhYVgyRWwwdE9sQ19leE5IcVlrTWtpUFFfcXk1UEhUVnpDSU1rdENMU2I0SzJpR2Y1RURVOXJiVWhtVzF5S3dESExRVU5tZnhFVF9ySFZmRkNKX2pubnJ1NnA4NXQwRTNSM2lxc0szZERaaU1fQm5WSHJBLWN6SWwwMTVqR0dxVk5mc0kxenlzVlJTbGdoTVRxUndDa3J3LXNrM0RpU05MaDdzMWh5TnhmVDhrQlZQaU45LWJocVNMZFU3NEVUQ0xsaXJBa3dRakU0NEtJY3BTQ0kzX2dZbVJwTHdRR3lD?oc=5",
-        "media": "新假期",
-        "published": "2026-11-28T22:22:33+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "categories": [
-      "鼠患"
-    ],
-    "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "理大U GARDEN餐廳有老鼠走動 網民稱一度以為是雀鳥",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-29T05:55:41.943002+00:00"
   }
 ]

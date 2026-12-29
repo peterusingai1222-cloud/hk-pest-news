@@ -1,17 +1,31 @@
 # 香港蟲害管理新聞每日摘要（2026-12-29）
 
-過去24小時共 2 個事件；高關注 1 個。
+過去24小時共 4 個事件；高關注 1 個。
 
-## 【高】正論：忽然積極清街市卻對鼠患不作為｜評論｜港澳｜on.cc東網
+## 【高】本澳增2宗登革熱輸入病例
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：本澳增2宗登革熱輸入病例
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[TDM](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTEtDRVkxbFNTMjBBczBmX053NGhOdFA2RUZ6MFdUWXN4SGRkdlFpOGNwNTIxLUV3SVBWOE5SWkFPOE5FMGhCczlOY1hScGZxSGVLUjRvNklYVXRDUWgtbG54QXc4QlhYWU5IY3RINl9EbWVFNzJYQmZTamhTazV2eVpDS0hhTzhZRmZQT3R3?oc=5)
+
+## 【低】港鐵座椅下驚現老鼠 遭用腳驅趕驚慌彈跳逃竄
 - 類別：鼠患；地區：未註明
-- 摘要：正論：忽然積極清街市卻對鼠患不作為｜評論｜港澳｜on.cc東網（共 2 個來源報道）
+- 摘要：港鐵座椅下驚現老鼠 遭用腳驅趕驚慌彈跳逃竄
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMikwFBVV95cUxNS0pLdTMtRENSdmpPODJaczhlVnVPdVpPc05mNDYtRFlYZHpHZHJnTXZza1Q2V3dValN2dkk0QUdwdGxOM3llZWtOMXpLU2pQc3Z6SXdDNjZwWE1wZ1NOM3R5MExQUDZ3RHd2LURRS2NNclh1VUNGRE1qb09IYTZYSGZnWnBRRnVCNEJTcFVQdk5zd3c?oc=5)；[東方日報](https://news.google.com/rss/articles/CBMizgJBVV95cUxPT2I1OV9OQjBHQllpSlJ2SmFlNTdqbmR5Y0poNEppMlZVYVF0dS1tVHZaUnVkc1JuYVhhNlZENVhIUDJzRTViOUtTUHl0MXFPdUt5dUZnaVJBX1V5REtRMmI1TUNRbWtTYzdOUW1EdTJtMXdHeEgzRWt0N0dzc2xiT0ZXWXM2UVM4ZFZCVjJsMFpreDJwaEVILXdGTENhSnV0VmctZEVXWnhWSW5MSlRRTURydTlJVHdHbjlHbFhpckFXMkFlQ1RmME9Bdlc3b0IyZ2g0alhUUzhEYi10azVpdGhqLTV4ODZVZFdZTFNmWWl3YTljalBmNFhXX0pPNkVBTmdVTFVzUVVHSThoTnVTS2cwS2tGY25wWEI5V000a1IwcGk1TG8tQjBXenRsSm9VbWhBTEZBSTh4UV9vMEUwSjNpdElNQlZmNkJDQk1R?oc=5)
+- 來源：[TVB](https://news.google.com/rss/articles/CBMitwJBVV95cUxNWVJwNmxEWnF3Mmp1bTUtZGdZWWNJRHI3cmN2YjI0VG5HT3ZEMmRzVThXZDhoOVJwVG5NY1NOTWlBYlJWSFJiMVZZSHlaaFYxZHR6cTV2amZ1cUdSbkpzVkFIOXVqakdaSVBVUGpybzE3UEZvTi1jRjgzdldzNGVrZExqTzMtd2gyVEFCYmNtUDROc3U5a2Z1UzEtSkhLQk9VREZ5Y3I5UkMzalFiSlhQUlhwRF9pZEpqVXoxT3FtWWExcmN6cGs2RXNRakp4c1d0RzlSaTg3d1A5cnlPUGxFZllUOWxJbnR1Ml9RekpUZXpZLVFDcWtCNXVvclk5MXZqODBOcDMwVzRrVktvWG9lZXEyNmtjMlpGSks1RVBhV0RSbmJHWGg3UTEteFlsNlhqM1hKMkZBSQ?oc=5)
 
-## 【低】世上最貴電蚊拍？網民顯示卡遭蚊子電爆報銷｜揭秘「Bug」的由來
-- 類別：技術及藥劑；地區：未註明
-- 摘要：世上最貴電蚊拍？網民顯示卡遭蚊子電爆報銷｜揭秘「Bug」的由來
+## 【低】房協推「AI大腦」 預測蚊患、監測防煙門開閂 明年覆蓋23屋邨
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：房協推「AI大腦」 預測蚊患、監測防煙門開閂 明年覆蓋23屋邨
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[香港01](https://news.google.com/rss/articles/CBMinwNBVV95cUxPNzlnOUQybTNueE9KaDZPandBRVgwY09oUk1yVVNpLUt1ZTdPRmRWZUFha3FWQk1zUENNdUNCRjF6dzZYbDB3VF9oTnB6M05YbjBoUWRqNFRXdEF5UjJWVDA0YUhLeG0zR2tYQlg5eDU1alhGMlZ2enhXMFBFcVkwRG5xUFA0bWxVRFFrX2l5aGY3VEYwRXIwSUdTYXpzN0VDYkhCNktUNk55U0tWRmpuclVncEJwZzdJa2hBQzUzYzI2Y0RaZ0ZnenN5ZjdRTXVIelZEWFZnU0lBY0xrRnhCY0xWbk80ellvWGdybTVmUGJ1MERmVk5zc1RnTDhSVS1rd1N5MEtOY0F0WXZDOTN0WU9yQU5SYVBaM2VzelBDcG5rVV9yNVItTXAxVU1fLUlzcjllQTRpX2lmUkdCNml4TEFhUHhBWG1iWjRqMGlhS3dDWXBwTDZYS3VBTWVITUxzWEFaSmI1WlB1Qlp2MG5wYVMxUEpoYnhJMHFhbDFheXJKeml2MkUweFFoVkk1ZjVYZ3lOVHNQWEZYWkY4WnJv?oc=5)
+- 來源：[香港01](https://news.google.com/rss/articles/CBMiiANBVV95cUxOWXVEZFpnUlowbk1KRHhtcm81NDA5S3lnOWh1S0k4TmZhd1NMbTI1Z2JZWFBpemxhVHRlcnh6bEVQbGxhTF9SMDNJekhOSGhtWUpjbF91bm5wV0llYU9ZSExyTUtqZEt3TTdteGFOMkEzRkcxQlR0YWRUcXM2U09LSUw0OUh3aTJHaUtYcjVXX2lwTXFnREhaMkJ3ZWkzM0JjUkVSLWgzVzh2VDhRV3RnTzdLV01ZU3JhTHZJUEl0dUdtcE1IMHhLemw3OEhHenZEQmdZQkdIX3BXMVQzYllyZUVZc3l5VUFuc09SQ0UxMWl5N1hXZTE3ZFB3MW5PQW9BalBmNkdhNzdhY3Q0UmlBSkJIY0tWaUQwRDJ1RUVkQkRTcG9HaTUwRDJ4U09iZGxqbF9hYWs1TlZpWkhwUG9XZXA3QUJxbE9qcGNtS3lKM0NacDlIOFJ5V21kV1FudzdyblVLdFMySks2R2s3aUhaY3VWdThDRk8xd3ZFT2VNZHJBUkFIU2FxUA?oc=5)
+
+## 【低】配音名伶 Eve Brenner 逝世 享壽 101 歲 曾為《偉大老鼠偵探》配音
+- 類別：鼠患；地區：未註明
+- 摘要：配音名伶 Eve Brenner 逝世 享壽 101 歲 曾為《偉大老鼠偵探》配音
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[www.5news.com.hk](https://news.google.com/rss/articles/CBMicEFVX3lxTE92QV92TGotNFJ1ZThsNU1sMVZSQzc1eE1Vdktpb3k4aHMyQlZ4WDBVOEVNMFBUbnBFZExWS0NLSU5ncmpmZ3dGcHlMUUVFajgyN3ppWEZlcHNfQVExYWUxRzB1N3RMVVFlRTdqSU1SaGk?oc=5)
