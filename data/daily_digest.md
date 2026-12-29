@@ -1,6 +1,6 @@
-# 香港蟲害管理新聞每日摘要（2026-12-29）
+# 香港蟲害管理新聞每日摘要（2026-12-30）
 
-過去24小時共 14 個事件；高關注 8 個。
+過去24小時共 15 個事件；高關注 9 個。
 
 ## 【高】快訊／高雄登革熱噴藥清消！民宅驚見「完整白骨」埋垃圾堆
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -50,6 +50,13 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[華視新聞網](https://news.google.com/rss/articles/CBMibEFVX3lxTE5IY1F4cElmUzlZVy05aUw2UklScGY5cmJ3WVFrWkY4dkEzck9SRGxfVk96SlNlMnY2Tll5WVpHd0lfbzFWV3hES3o0WDJSTVg3LVVlU0IwR2ZRMWkyWmZsWEdtV0NKY2ZLVGJfQg?oc=5)
+
+## 【高】議員批登革熱噴藥未公告賴瑞隆：已要求落實通知| 地方
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：議員批登革熱噴藥未公告賴瑞隆：已要求落實通知| 地方
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[中央社 CNA](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SYWgzU0NqYmJlUkE2ZmN0LTQzQ2gtRFZhOTVGQTdQemc2NTRKdDFBbGtaX0NVN0NMLS1VVG5lUk9QZFdRSElwMzlFNGxuNllGUVdIb29tZnBZdEI5aXEw?oc=5)
 
 ## 【高】本澳增2宗登革熱輸入病例
 - 類別：蚊患及病媒疾病；地區：未註明

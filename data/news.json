@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T13:23:42.583968+00:00",
-  "count": 211,
+  "generated": "2026-12-29T18:22:42.412387+00:00",
+  "count": 212,
   "items": [
     {
       "id": "567668fe3eb0",
@@ -159,6 +159,29 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IY1F4cElmUzlZVy05aUw2UklScGY5cmJ3WVFrWkY4dkEzck9SRGxfVk96SlNlMnY2Tll5WVpHd0lfbzFWV3hES3o0WDJSTVg3LVVlU0IwR2ZRMWkyWmZsWEdtV0NKY2ZLVGJfQg?oc=5",
           "media": "華視新聞網",
           "published": "2026-12-29T08:28:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "705fa4b303db",
+      "title": "議員批登革熱噴藥未公告賴瑞隆：已要求落實通知| 地方",
+      "summary": "議員批登革熱噴藥未公告賴瑞隆：已要求落實通知| 地方",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱",
+      "districts": [],
+      "first_seen": "2026-12-29T08:14:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "議員批登革熱噴藥未公告賴瑞隆：已要求落實通知| 地方",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SYWgzU0NqYmJlUkE2ZmN0LTQzQ2gtRFZhOTVGQTdQemc2NTRKdDFBbGtaX0NVN0NMLS1VVG5lUk9QZFdRSElwMzlFNGxuNllGUVdIb29tZnBZdEI5aXEw?oc=5",
+          "media": "中央社 CNA",
+          "published": "2026-12-29T08:14:00+00:00",
           "tier": "media"
         }
       ]
