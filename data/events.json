@@ -29,6 +29,35 @@
     "updated": "2026-12-30T12:38:46.647008+00:00"
   },
   {
+    "id": "8d79a2bbb899",
+    "title": "台南新市廟會遶境驚見「廟會蟑螂」？送2顆糖討錢 竟叫店家先撈起芝麻球",
+    "description": "",
+    "first_seen": "2026-12-30T09:37:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "台南新市廟會遶境驚見「廟會蟑螂」？送2顆糖討錢 竟叫店家先撈起芝麻球",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZLWhwY2tIMTRlY2k0WDdaNXBWemI3eXA5eTdaMUFlNGxPVndmWXBoY19OUl9YTVZMUlZwNl9XaV9WRDFtY0xMUzZTc1R3Zw?oc=5",
+        "media": "newsdaily.tw",
+        "published": "2026-12-30T09:37:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "categories": [
+      "蟑螂及室內害蟲"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "台南新市廟會遶境驚見「廟會蟑螂」？送2顆糖討錢 竟叫店家先撈起芝麻球",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-30T18:09:48.260086+00:00"
+  },
+  {
     "id": "db71f80ef568",
     "title": "網上熱話｜DAISO驚見「曱甴家族」 網民爭相入手笑稱心理治療減輕恐懼",
     "description": "",
@@ -84,7 +113,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-30T12:38:46.647008+00:00"
+    "updated": "2026-12-30T18:09:48.260086+00:00"
   },
   {
     "id": "4e94d35c346a",

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T12:38:46.647008+00:00",
-  "count": 212,
+  "generated": "2026-12-30T18:09:48.260086+00:00",
+  "count": 213,
   "items": [
     {
       "id": "2f3a947fdd3c",
@@ -21,6 +21,29 @@
           "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOcEFBR1B2a3JGX1lVT2pJNFNqTG9jSmdXR0RXSFJERVJFdVA1bkRqUzhDQjBZcUtfLTdkWGxYS2hhcWJNRjRPRXVRT3dOb3Z6Tl9aYldzdm5aUUlnbUVLcU40a2oxdW5xeEhHa3FzdWsyVk55eS1aVkhQeXFtRzdlVFdoc21hbVBxY1k3UmVBX01vQ21EZFMzeE1JMVAwdnFvMFdxb3JDOGZDSXptS2d0ZlJxdGFGUkUzQWtFWG1WQldoZ2lQWFAtVnNDWmVYV01iYS1DMEliNDUyenUwaUY4T0kydThTV3NOU285M01ZdnhXMmdiVm9ZQ2tEY3pWZmJ1cmFRbi0xUjcxc0F5am1SQTNNaUJRQkM1WnlVREVlM0xGdGZTVDNPOFZVUzI4aEdiSUhhdDJ5YUhkMkswZWFpNUhHRlE5SnM?oc=5",
           "media": "新假期",
           "published": "2026-12-30T10:38:23+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "8d79a2bbb899",
+      "title": "台南新市廟會遶境驚見「廟會蟑螂」？送2顆糖討錢 竟叫店家先撈起芝麻球",
+      "summary": "台南新市廟會遶境驚見「廟會蟑螂」？送2顆糖討錢 竟叫店家先撈起芝麻球",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蟑螂及室內害蟲"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-30T09:37:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "台南新市廟會遶境驚見「廟會蟑螂」？送2顆糖討錢 竟叫店家先撈起芝麻球",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZLWhwY2tIMTRlY2k0WDdaNXBWemI3eXA5eTdaMUFlNGxPVndmWXBoY19OUl9YTVZMUlZwNl9XaV9WRDFtY0xMUzZTc1R3Zw?oc=5",
+          "media": "newsdaily.tw",
+          "published": "2026-12-30T09:37:00+00:00",
           "tier": "media"
         }
       ]
