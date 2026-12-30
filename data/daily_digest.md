@@ -9,6 +9,13 @@
 - 狀態：已發布
 - 來源：[ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBaOV9XZFdCR3RoYkh1UFVNaVV5Yml0dnUtNEg5MXQxRXJOZWhoQUt4cHhPeVl2VHhmVGpkNVlUUjBGeWgwNGZ6LUoxLW0xMkJHSFpRZXpCQUF1RGU5cHfSAUtBVV95cUxPbTFURnpMX2dmMXc1ZENSZVZ2NmxGMUJuVURjamFMUjJ3X1BEazVBRWxoMFdzZ1k3Rkk5QjNlRHBpUU55b0tMVmtzLVE?oc=5)；[台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTE00ZnFVSHpZbUZxbW1zcUVQblFvRjNFS1pBMzVTQ3ZCajhfT1pMblU4T2xsRVhmMTVYbnhFb3RvZ2VIdFdXaVczbUpDUHFKMXJVNHh2bzFaZw?oc=5)
 
+## 【高】高雄登革熱清消爆命案！獨居男倒臥垃圾堆「化成白骨」...身份曝光
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：高雄登革熱清消爆命案！獨居男倒臥垃圾堆「化成白骨」...身份曝光
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[Yahoo新聞](https://news.google.com/rss/articles/CBMijwNBVV95cUxNOHppOFkxZ3R4ellfa3FxSXhvQjQwZXgzU3hJamw2N0VOYzQyT3lYdGlHajE2dU5EaE5KNlJtQ3RaSE1zU0xwVHgtLVdwVkFDT2E3UlhGLUoxNFU5TmhBSGc4dFczVFJqZC1YT05WZXpsUG5ZeWJoRjZja0FtTzZMRkRUcWZpWFZpb0xMYzQzVXVyQVlRckV5d0tSSHJEZFNHY0p4N1hLSHJmRlJ5WkNQeDA3VV83eGNkSHJWdFlpRXBacXdjSG9KWkVfOXg0R3RwWThmZkxEbnhPRnBiUVh0cjNvS2xFSk9XdGNNajJycDEwZXR5Z0ZNS3RaNTc2SkJ5d2pFaXFCdm5JNURyU3U1UkFVLTdSS3VUeDgxZlBwbFFrWnRYUExaVXJKblRxZEpnZmgwVmRlMWUyY1RrRXdlWXpLek5rVjBDWEIxbmhWdkhmQTlKUXh2X010T29qdlFxcjdKSTJ2Smt3NW15YWJJeFNvZHpubm1jNndxSHFLX0h2Ykt1Xy01VlY2ZllyY3c?oc=5)
+
 ## 【高】驚！高雄登革熱噴藥清消「民宅內竟見一具白骨」 衛生局人員嚇壞急報警
 - 類別：蚊患及病媒疾病；地區：未註明
 - 摘要：驚！高雄登革熱噴藥清消「民宅內竟見一具白骨」 衛生局人員嚇壞急報警
@@ -58,12 +65,26 @@
 - 狀態：已發布
 - 來源：[中央社 CNA](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SYWgzU0NqYmJlUkE2ZmN0LTQzQ2gtRFZhOTVGQTdQemc2NTRKdDFBbGtaX0NVN0NMLS1VVG5lUk9QZFdRSElwMzlFNGxuNllGUVdIb29tZnBZdEI5aXEw?oc=5)
 
-## 【高】本澳增2宗登革熱輸入病例
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：本澳增2宗登革熱輸入病例
+## 【低】DAISO「曱甴家族」公仔現身分店 網民反應兩極
+- 類別：蟑螂及室內害蟲；地區：未註明
+- 摘要：DAISO「曱甴家族」公仔現身分店 網民反應兩極
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[TDM](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTEtDRVkxbFNTMjBBczBmX053NGhOdFA2RUZ6MFdUWXN4SGRkdlFpOGNwNTIxLUV3SVBWOE5SWkFPOE5FMGhCczlOY1hScGZxSGVLUjRvNklYVXRDUWgtbG54QXc4QlhYWU5IY3RINl9EbWVFNzJYQmZTamhTazV2eVpDS0hhTzhZRmZQT3R3?oc=5)
+- 來源：[新假期](https://news.google.com/rss/articles/CBMixwJBVV95cUxOcEFBR1B2a3JGX1lVT2pJNFNqTG9jSmdXR0RXSFJERVJFdVA1bkRqUzhDQjBZcUtfLTdkWGxYS2hhcWJNRjRPRXVRT3dOb3Z6Tl9aYldzdm5aUUlnbUVLcU40a2oxdW5xeEhHa3FzdWsyVk55eS1aVkhQeXFtRzdlVFdoc21hbVBxY1k3UmVBX01vQ21EZFMzeE1JMVAwdnFvMFdxb3JDOGZDSXptS2d0ZlJxdGFGUkUzQWtFWG1WQldoZ2lQWFAtVnNDWmVYV01iYS1DMEliNDUyenUwaUY4T0kydThTV3NOU285M01ZdnhXMmdiVm9ZQ2tEY3pWZmJ1cmFRbi0xUjcxc0F5am1SQTNNaUJRQkM1WnlVREVlM0xGdGZTVDNPOFZVUzI4aEdiSUhhdDJ5YUhkMkswZWFpNUhHRlE5SnM?oc=5)
+
+## 【低】網上熱話｜DAISO驚見「曱甴家族」 網民爭相入手笑稱心理治療減輕恐懼
+- 類別：蟑螂及室內害蟲；地區：未註明
+- 摘要：網上熱話｜DAISO驚見「曱甴家族」 網民爭相入手笑稱心理治療減輕恐懼
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[am730](https://news.google.com/rss/articles/CBMipANBVV95cUxNVU1ha2NHZDV6Y2dYbWdPeHZKYmMyeVktN1NpeTlyVDRnWmIzd0ExN0xWOWg2REVVNDEzRnRjNFpBZk4zZmZOcTliV1hBbW95Ym9PNm5IY3duSUF6QWtWYkQtay1ZV2N4Q1UxTjZvOGtIQ2lfTkZPZ3M2WHF0X3MzR0RfNS1TeE90UEw5VE5Ca3B5NzVGWVBaeHdBU0Zna3dVbTh0eXJIZDlHU1VMeGN2VV9BMDlnTXp1cWRKZEFESWZIQ2tncUh4d2ZoTkJ4aG0wbFI2OXVBSHdLVnRPV0NZdXlhWTRJYTNZMTBYQ0FrOV84SXdUckhZSkp5V3lWMDExQTcwQU1kNG9BZE5ZT0tUTGJFWEFJVUxGVlBaZTV6SE83SFV6S2MwSzBDay01Y0cwUHA3YjQyLWd6al90ZU1tVk9tdWp2VnFmV0kxN19KY0tFVzlvaEc0S2M4dkp5dEpacE14bVRKUGNfX0I5Tmc4OERIY0x4UnJmOGtEdjJnVnF0eHVnNEhGSXFZN29RVkNaUm1PVDRuSjBWTENBdHRicXZwREg?oc=5)
+
+## 【低】Padma Shri 'Nariyal Amma' used jaggery for pest control. How South Andaman's Class 6-educated farmer devel
+- 類別：技術及藥劑；地區：未註明
+- 摘要：Padma Shri 'Nariyal Amma' used jaggery for pest control. How South Andaman's Class 6-educated farmer devel
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[The Economic Times](https://news.google.com/rss/articles/CBMitgJBVV95cUxOdkxpa2VST3l6Zk1pdm9wV0hLZFpod29nUkR0SUxEUkpkaFJmQlRMZ2pFajJpM3NwZlRPeDRzdVRKNjRhRVVTREs4MDB3MHdTZS1sdWtxYlA5VDZQUm9hM1FpMEtYNTlGNWlnSmFjdmdxQ19yV196MXdKOW1fSV9yek1jNEFobWF0NURCLVliUmJQbmZZb2d1dEcwOXhZWjRQMkdvdzhzUGVyYXI0VmRwcmppWTJmM25feEd6R0k4TUxfOU8zbVhkcVlOb01DSUFaNkRXcXE3aU5pVDM1ZGJMYXpOTG5NVE94YVB0cnlWTzE1R29MR2pYcU9FZVI2S0lMNXFIOXR5TUp3d0ZyVUtkX3lNTVgyWU92YkVtaC12S0YwU3huaVl2UTJORW1rcDc1bmxnQjBB0gG7AkFVX3lxTE0xeWVERzQwTjVkUUtDTU9lOW45cGE0bnhJOS1TX1hpMkx5WmM0bFVSTkRyRzV4LVpHYWlRZ183RXpHX3h4OFpiVHIyYU5WSkIxN2dOWU5pZHdjc0ljUUlmNlcyMGtGNFN5X1gySFRJYkxBUU1ZcTJGQWdoMnhBSk5Qd1BKaThXdGtSMFdYZjEwam1lMURUMXNzT1cwWHRjLVZBQy1ZVG5BZXBXRnJqdlUwdnpkNkttSk9rcFpUUHFyS2V4LXpPN0lLZHZsWnNPbV9TbHlFcDZoRjQybkpGTlBvSEYwalVjazZ3Umh5TUZILWhzbkRNMHBNX2xmem1sTUFqOTFuaWlVSGgzcVNzSnFKaGxVM0tud2t2RUUzUDBQRm4zcGk4enZ3VHVHTUN5WWJaamJTV1pzMUo5Zw?oc=5)
 
 ## 【低】炎明熹孖moon tang 明年二月會展開騷，自爆廁所影曱甴誤將「Pat Pat」攝入鏡| 娛聞雜記
 - 類別：蟑螂及室內害蟲；地區：未註明
@@ -85,24 +106,3 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Td2hEX3pKcWlnSmVxLXJOYVo4VlBTeUpyellJZ21CNllwYi1yT18weGYzV08xVi1GbTBobzdXR2xXRndvZ3QyMGxWQnlPUHpxWFk4?oc=5)
-
-## 【低】港鐵座椅下驚現老鼠 遭用腳驅趕驚慌彈跳逃竄
-- 類別：鼠患；地區：未註明
-- 摘要：港鐵座椅下驚現老鼠 遭用腳驅趕驚慌彈跳逃竄
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[TVB](https://news.google.com/rss/articles/CBMitwJBVV95cUxNWVJwNmxEWnF3Mmp1bTUtZGdZWWNJRHI3cmN2YjI0VG5HT3ZEMmRzVThXZDhoOVJwVG5NY1NOTWlBYlJWSFJiMVZZSHlaaFYxZHR6cTV2amZ1cUdSbkpzVkFIOXVqakdaSVBVUGpybzE3UEZvTi1jRjgzdldzNGVrZExqTzMtd2gyVEFCYmNtUDROc3U5a2Z1UzEtSkhLQk9VREZ5Y3I5UkMzalFiSlhQUlhwRF9pZEpqVXoxT3FtWWExcmN6cGs2RXNRakp4c1d0RzlSaTg3d1A5cnlPUGxFZllUOWxJbnR1Ml9RekpUZXpZLVFDcWtCNXVvclk5MXZqODBOcDMwVzRrVktvWG9lZXEyNmtjMlpGSks1RVBhV0RSbmJHWGg3UTEteFlsNlhqM1hKMkZBSQ?oc=5)
-
-## 【低】房協推「AI大腦」 預測蚊患、監測防煙門開閂 明年覆蓋23屋邨
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：房協推「AI大腦」 預測蚊患、監測防煙門開閂 明年覆蓋23屋邨
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[香港01](https://news.google.com/rss/articles/CBMiiANBVV95cUxOWXVEZFpnUlowbk1KRHhtcm81NDA5S3lnOWh1S0k4TmZhd1NMbTI1Z2JZWFBpemxhVHRlcnh6bEVQbGxhTF9SMDNJekhOSGhtWUpjbF91bm5wV0llYU9ZSExyTUtqZEt3TTdteGFOMkEzRkcxQlR0YWRUcXM2U09LSUw0OUh3aTJHaUtYcjVXX2lwTXFnREhaMkJ3ZWkzM0JjUkVSLWgzVzh2VDhRV3RnTzdLV01ZU3JhTHZJUEl0dUdtcE1IMHhLemw3OEhHenZEQmdZQkdIX3BXMVQzYllyZUVZc3l5VUFuc09SQ0UxMWl5N1hXZTE3ZFB3MW5PQW9BalBmNkdhNzdhY3Q0UmlBSkJIY0tWaUQwRDJ1RUVkQkRTcG9HaTUwRDJ4U09iZGxqbF9hYWs1TlZpWkhwUG9XZXA3QUJxbE9qcGNtS3lKM0NacDlIOFJ5V21kV1FudzdyblVLdFMySks2R2s3aUhaY3VWdThDRk8xd3ZFT2VNZHJBUkFIU2FxUA?oc=5)
-
-## 【低】配音名伶 Eve Brenner 逝世 享壽 101 歲 曾為《偉大老鼠偵探》配音
-- 類別：鼠患；地區：未註明
-- 摘要：配音名伶 Eve Brenner 逝世 享壽 101 歲 曾為《偉大老鼠偵探》配音
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[www.5news.com.hk](https://news.google.com/rss/articles/CBMicEFVX3lxTE92QV92TGotNFJ1ZThsNU1sMVZSQzc1eE1Vdktpb3k4aHMyQlZ4WDBVOEVNMFBUbnBFZExWS0NLSU5ncmpmZ3dGcHlMUUVFajgyN3ppWEZlcHNfQVExYWUxRzB1N3RMVVFlRTdqSU1SaGk?oc=5)
