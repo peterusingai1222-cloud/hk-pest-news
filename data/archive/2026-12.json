@@ -5808,5 +5808,63 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-01T07:12:45.169672+00:00"
+  },
+  {
+    "id": "8e078bdbd7ab",
+    "title": "2男女確診登革熱列輸入病例 多處須滅蚊",
+    "description": "",
+    "first_seen": "2026-12-01T18:05:41+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "2男女確診登革熱列輸入病例 多處須滅蚊",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcnVDaUt5VGZzbk9ZZTFscVdiYmprem1yYVFKOFVlSEVtWmtxdTZ4dktSRU1vdjVybE9XLTV4RzJFMC0yTTlMRUZyc1g2NGRlejNrRmZiRG5CUmNRLXc1cTVXM1E3RFo1eURNRmo2N3AzZXJfaGdXTnZOdmVBbFZScWJmR1ZlMjc5M3UxRm5YakdFTHVxNjJYYzUtcGNVRkZV?oc=5",
+        "media": "TDM",
+        "published": "2026-12-01T18:05:41+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 6,
+    "categories": [
+      "蚊患及病媒疾病"
+    ],
+    "districts": [],
+    "priority": "高",
+    "priority_reason": "登革熱",
+    "summary": "2男女確診登革熱列輸入病例 多處須滅蚊",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-02T12:51:27.803393+00:00"
+  },
+  {
+    "id": "8031d4a95f32",
+    "title": "Abell Pest Control Celebrates Sixth Annual '12 Days of Giving' with a $500 Holiday Gift Card for Every Team Member",
+    "description": "",
+    "first_seen": "2026-12-01T15:12:08+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "Abell Pest Control Celebrates Sixth Annual '12 Days of Giving' with a $500 Holiday Gift Card for Every Team Member",
+        "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQOTNBTllpRGJydGVyOTBmbndOdVFhWDlQZ0hndk5uR3FiQTRYWmJQbWJoejE1VFVOT0ZKbHFtc2s0WDJOVVFKTWJGZ0t4NjFVNHFMQ3VDdmhqM05xdURHSUZWMHNzc2p3U084ZDZXUUMtWWdjMVJTV0NJVGtoQTZuRnVxUnR2Y1hlc3duR3ZueW1mb3h1SGtQWjFtbFJiNmthaUZ3a0dsYXF3Sm9POW1VdEVBMmxTZUZ0NG5sYXpLY2sza1NweVhVeWFPc2dRWUxmMnNXaHdJaTgwSHo0WC1aVThEbmJPMkZWbHdmdTdLMmpvR1o5alVWN1BsaVN2b3pMdnZjN2M5TDN6TGU1WU5FZENnQzczWnNV0gGYAkFVX3lxTFA5M0FOWWlEYnJ0ZXI5MGZud051UWFYOVBnSGd2Tm5HcWJBNFhaYlBtYmh6MTVUVU5PRkpscW1zazRYMk5VUUpNYkZnS3g2MVU0cUxDdUN2aGozTnF1REdJRlYwc3NzandTTzhkNldRQy1ZZ2MxUlNXQ0lUa2hBNm5GdXFSdHZjWGVzd25Hdm55bWZveHVIa1BaMW1sUmI2a2FpRndrR2xhcXdKb085bVV0RUEybFNlRnQ0bmxhektjazNrU3B5WFV5YU9zZ1FZTGYyc1dod0lpODBIejRYLVpVOERuYk8yRlZsd2Z1N0syam9HWjlqVVY3UGxpU3Zvekx2dmM3YzlMM3pMZTVZTkVkQ2dDNzNac1U?oc=5",
+        "media": "The Manila Times",
+        "published": "2026-12-01T15:12:08+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 6,
+    "categories": [
+      "技術及藥劑"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "Abell Pest Control Celebrates Sixth Annual '12 Days of Giving' with a $500 Holiday Gift Card for Every Team …",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-01T23:40:40.943982+00:00"
   }
 ]

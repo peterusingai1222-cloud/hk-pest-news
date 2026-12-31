@@ -1,4 +1,4 @@
-# 香港蟲害管理新聞每日摘要（2026-12-31）
+# 香港蟲害管理新聞每日摘要（2027-01-01）
 
 過去24小時共 7 個事件；高關注 2 個。
 
@@ -23,6 +23,13 @@
 - 狀態：已發布
 - 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/31/P2026123100458.htm)
 
+## 【低】Suthra Punjab Agency launches cleanliness, smog and dengue awareness campaign in Gujar Khan
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：Suthra Punjab Agency launches cleanliness, smog and dengue awareness campaign in Gujar Khan
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[UrduPoint](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdUlsS0dVRGRGMV8zemtsY0c1eTUzSWdQQjJFalFka3Nka255SmpjRDBrVHlYcWkxY3RINnBaOHJFZzRrMDk3WGlQa3NfMDJVcXJCVHcwemVJWEpySkZVSEg3bjN3bWxaZWNhRTdiWm1rOWR1enVEbDBxU05BUzY0dFlXdmpWdWFIc2VUbkV6RVV0NUh5TlJIZkU3Ykk?oc=5)
+
 ## 【低】Dengue Surge - Reducing The Severity And Speeding The Recovery
 - 類別：蚊患及病媒疾病；地區：未註明
 - 摘要：Dengue Surge - Reducing The Severity And Speeding The Recovery
@@ -36,13 +43,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[香港01](https://news.google.com/rss/articles/CBMipwNBVV95cUxOVEtVRWQ4ZkJaMzIyUVM3WmVyejlqcVpTeHJ5dkFTZ0xmaG5BN0lpa3pqRE1BTzVseEhIVzk1M2dNMjlRdm1oMnJST2Y2T29laGxQbEhhcFZfNTV0MTJ3cElNbUhpbVhyeHJyR3lSbVl5VEpkZGpIeFY0SGg2a1d3MndNQTZoVzdDcTBzZ041X1FmbXNVZ1hDWTFSeEdoWGtDaDdTa01tR19jaWZlNDd4Z1dSTGNiWjFBcm5WMEZMYjNOaEZkMnRtaWdxMmJ6OWppWUd3TkE5Y05Eb25mWjBLNGc5VlB5c0VMQ3V6VjV6RzdUdzVSZk1MVkotY2xMY3dUdnVjdDlsVkhRS3A4bUJiamhfcy00QnR2ZnhnU1BGYXdjVkdmWS1weGJTT3Vrdno5Q1VxZklMLWxqNXRZdG5iVlNQUUtIQkVDTllXNDJDRnliajQtZmJuVWpGT0k2TFUxMkFMUnZpZVJCNXRqbTVZZTd6LTZwSFpQTVNTcllvUS0wRlhFanZRT2pPbDN3VXA3ZGpHaW9UZjV4d0lkaU5EbkZXRXpLYk0?oc=5)
-
-## 【低】台南新市廟會遶境驚見「廟會蟑螂」？送2顆糖討錢 竟叫店家先撈起芝麻球
-- 類別：蟑螂及室內害蟲；地區：未註明
-- 摘要：台南新市廟會遶境驚見「廟會蟑螂」？送2顆糖討錢 竟叫店家先撈起芝麻球
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[newsdaily.tw](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZLWhwY2tIMTRlY2k0WDdaNXBWemI3eXA5eTdaMUFlNGxPVndmWXBoY19OUl9YTVZMUlZwNl9XaV9WRDFtY0xMUzZTc1R3Zw?oc=5)
 
 ## 【低】Padma Shri 'Nariyal Amma' used jaggery for pest control. How South Andaman's Class 6-educated farmer devel
 - 類別：技術及藥劑；地區：未註明
