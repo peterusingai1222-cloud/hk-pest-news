@@ -1,6 +1,13 @@
 # 香港蟲害管理新聞每日摘要（2026-12-31）
 
-過去24小時共 6 個事件；高關注 2 個。
+過去24小時共 7 個事件；高關注 2 個。
+
+## 【高】獨家｜登革熱噴藥「強行開鎖入屋」 住戶錯愕！衛生局認漏貼公告致歉
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：獨家｜登革熱噴藥「強行開鎖入屋」 住戶錯愕！衛生局認漏貼公告致歉
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTFBaaXZKcl9oQVlyM3pkZm9WZ3ZCYkY3MVJHQVQ4OXNqSGhMX1NNVFB1ZXNjTFhoMmtCOXY5YWxmbUxfQzJxNWFhalMxRG9odm9zVndlc2RKd0Jhb0JFeVB1bHlESnA3LTVmWDJVYjFLYllLNmdOQXVXYTlYZWxCUQ?oc=5)
 
 ## 【高】登革熱患者曾訪澳 4風險區將滅蚊
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -9,19 +16,26 @@
 - 狀態：已發布
 - 來源：[TDM](https://news.google.com/rss/articles/CBMigwFBVV95cUxNX1lPT2pZWUJyLTAtU3F3a3BqRVVGNzFZel9rSExETzhwemFReWlpUlhkdzNOcFdzQXlkX2h4d2RRVGMtN0s2V2FVcFR6ajBWNEwzaHJaWmtpMmJCd3Q2VW9mVS04M24waGFxOUNLVTUxSHRTZTFzdV8tdE5xNGNwQkxCUQ?oc=5)
 
-## 【高】高雄登革熱清消爆命案！獨居男倒臥垃圾堆「化成白骨」...身份曝光
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：高雄登革熱清消爆命案！獨居男倒臥垃圾堆「化成白骨」...身份曝光
+## 【中】食安中心公布十一月份食物安全報告
+- 類別：技術及藥劑、政府政策及執法；地區：未註明
+- 摘要：食物環境衞生署食物安全中心（中心）今日（十二月三十一日）公布上月食物安全報告，結果顯示在約六千九百個檢測的食物樣本中（包括網購食品），除較早前公布的十一個樣本外，其餘樣本全部通過檢測，整體合格率為百分之九十九點八。 …
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[Yahoo新聞](https://news.google.com/rss/articles/CBMijwNBVV95cUxNOHppOFkxZ3R4ellfa3FxSXhvQjQwZXgzU3hJamw2N0VOYzQyT3lYdGlHajE2dU5EaE5KNlJtQ3RaSE1zU0xwVHgtLVdwVkFDT2E3UlhGLUoxNFU5TmhBSGc4dFczVFJqZC1YT05WZXpsUG5ZeWJoRjZja0FtTzZMRkRUcWZpWFZpb0xMYzQzVXVyQVlRckV5d0tSSHJEZFNHY0p4N1hLSHJmRlJ5WkNQeDA3VV83eGNkSHJWdFlpRXBacXdjSG9KWkVfOXg0R3RwWThmZkxEbnhPRnBiUVh0cjNvS2xFSk9XdGNNajJycDEwZXR5Z0ZNS3RaNTc2SkJ5d2pFaXFCdm5JNURyU3U1UkFVLTdSS3VUeDgxZlBwbFFrWnRYUExaVXJKblRxZEpnZmgwVmRlMWUyY1RrRXdlWXpLek5rVjBDWEIxbmhWdkhmQTlKUXh2X010T29qdlFxcjdKSTJ2Smt3NW15YWJJeFNvZHpubm1jNndxSHFLX0h2Ykt1Xy01VlY2ZllyY3c?oc=5)
+- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/31/P2026123100458.htm)
 
-## 【低】DAISO「曱甴家族」公仔現身分店 網民反應兩極
-- 類別：蟑螂及室內害蟲；地區：未註明
-- 摘要：DAISO「曱甴家族」公仔現身分店 網民反應兩極
+## 【低】Dengue Surge - Reducing The Severity And Speeding The Recovery
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：Dengue Surge - Reducing The Severity And Speeding The Recovery
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[新假期](https://news.google.com/rss/articles/CBMixwJBVV95cUxOcEFBR1B2a3JGX1lVT2pJNFNqTG9jSmdXR0RXSFJERVJFdVA1bkRqUzhDQjBZcUtfLTdkWGxYS2hhcWJNRjRPRXVRT3dOb3Z6Tl9aYldzdm5aUUlnbUVLcU40a2oxdW5xeEhHa3FzdWsyVk55eS1aVkhQeXFtRzdlVFdoc21hbVBxY1k3UmVBX01vQ21EZFMzeE1JMVAwdnFvMFdxb3JDOGZDSXptS2d0ZlJxdGFGUkUzQWtFWG1WQldoZ2lQWFAtVnNDWmVYV01iYS1DMEliNDUyenUwaUY4T0kydThTV3NOU285M01ZdnhXMmdiVm9ZQ2tEY3pWZmJ1cmFRbi0xUjcxc0F5am1SQTNNaUJRQkM1WnlVREVlM0xGdGZTVDNPOFZVUzI4aEdiSUhhdDJ5YUhkMkswZWFpNUhHRlE5SnM?oc=5)
+- 來源：[Outlook Business](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ2MtTTBLUVNobW14ZGd4OTJiVThJRmlYSkNXYlNsanF0NXFBbWZhS29HNENPcV82TDVNb1NDai0wUURJR1lTYmdKNFZ1MzhVb1Q5c3Q1SWY2VW16WHZKWWxqTGplNWhPeWIzZDJ4RDF5TW9DdVczc19YSDQ1YUxRQkpvclFFN1BRMFZnLXk5TFJyWWtYcnNtZnBSMWg0Y0V0VDQ3Ykg3djNtU2ZaNS040gG8AUFVX3lxTE9LV0RrLVVpbGd0d1BSMlhSd3hCRl9nZ3FFa1AzLXc3SFpKX2k3Z0NZcklZV3d6QnlRWG5IU1cySko4OENhVHdpYTNxMHBPLUw5Z0JWMWNQbUlzS0RoOFFwcUZkM0RhZVVQUmxMUTVxX0ZhOXFJWk1QRGQtbXhCaV9Dc2JrcTBlaWNVWU9Vakd0QmxQcTVjbXJRVU9VRGZjdTd6OGMxX2J1Z2lJdnlNcVpUZF95N0NIYjVLeHFr?oc=5)
+
+## 【低】美國女童餵烏鴉意外獲「回禮」 竟引鼠患遭鄰居入稟 終限餵8年
+- 類別：鼠患；地區：未註明
+- 摘要：美國女童餵烏鴉意外獲「回禮」 竟引鼠患遭鄰居入稟 終限餵8年
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[香港01](https://news.google.com/rss/articles/CBMipwNBVV95cUxOVEtVRWQ4ZkJaMzIyUVM3WmVyejlqcVpTeHJ5dkFTZ0xmaG5BN0lpa3pqRE1BTzVseEhIVzk1M2dNMjlRdm1oMnJST2Y2T29laGxQbEhhcFZfNTV0MTJ3cElNbUhpbVhyeHJyR3lSbVl5VEpkZGpIeFY0SGg2a1d3MndNQTZoVzdDcTBzZ041X1FmbXNVZ1hDWTFSeEdoWGtDaDdTa01tR19jaWZlNDd4Z1dSTGNiWjFBcm5WMEZMYjNOaEZkMnRtaWdxMmJ6OWppWUd3TkE5Y05Eb25mWjBLNGc5VlB5c0VMQ3V6VjV6RzdUdzVSZk1MVkotY2xMY3dUdnVjdDlsVkhRS3A4bUJiamhfcy00QnR2ZnhnU1BGYXdjVkdmWS1weGJTT3Vrdno5Q1VxZklMLWxqNXRZdG5iVlNQUUtIQkVDTllXNDJDRnliajQtZmJuVWpGT0k2TFUxMkFMUnZpZVJCNXRqbTVZZTd6LTZwSFpQTVNTcllvUS0wRlhFanZRT2pPbDN3VXA3ZGpHaW9UZjV4d0lkaU5EbkZXRXpLYk0?oc=5)
 
 ## 【低】台南新市廟會遶境驚見「廟會蟑螂」？送2顆糖討錢 竟叫店家先撈起芝麻球
 - 類別：蟑螂及室內害蟲；地區：未註明
@@ -29,13 +43,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[newsdaily.tw](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZLWhwY2tIMTRlY2k0WDdaNXBWemI3eXA5eTdaMUFlNGxPVndmWXBoY19OUl9YTVZMUlZwNl9XaV9WRDFtY0xMUzZTc1R3Zw?oc=5)
-
-## 【低】網上熱話｜DAISO驚見「曱甴家族」 網民爭相入手笑稱心理治療減輕恐懼
-- 類別：蟑螂及室內害蟲；地區：未註明
-- 摘要：網上熱話｜DAISO驚見「曱甴家族」 網民爭相入手笑稱心理治療減輕恐懼
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[am730](https://news.google.com/rss/articles/CBMipANBVV95cUxNVU1ha2NHZDV6Y2dYbWdPeHZKYmMyeVktN1NpeTlyVDRnWmIzd0ExN0xWOWg2REVVNDEzRnRjNFpBZk4zZmZOcTliV1hBbW95Ym9PNm5IY3duSUF6QWtWYkQtay1ZV2N4Q1UxTjZvOGtIQ2lfTkZPZ3M2WHF0X3MzR0RfNS1TeE90UEw5VE5Ca3B5NzVGWVBaeHdBU0Zna3dVbTh0eXJIZDlHU1VMeGN2VV9BMDlnTXp1cWRKZEFESWZIQ2tncUh4d2ZoTkJ4aG0wbFI2OXVBSHdLVnRPV0NZdXlhWTRJYTNZMTBYQ0FrOV84SXdUckhZSkp5V3lWMDExQTcwQU1kNG9BZE5ZT0tUTGJFWEFJVUxGVlBaZTV6SE83SFV6S2MwSzBDay01Y0cwUHA3YjQyLWd6al90ZU1tVk9tdWp2VnFmV0kxN19KY0tFVzlvaEc0S2M4dkp5dEpacE14bVRKUGNfX0I5Tmc4OERIY0x4UnJmOGtEdjJnVnF0eHVnNEhGSXFZN29RVkNaUm1PVDRuSjBWTENBdHRicXZwREg?oc=5)
 
 ## 【低】Padma Shri 'Nariyal Amma' used jaggery for pest control. How South Andaman's Class 6-educated farmer devel
 - 類別：技術及藥劑；地區：未註明
