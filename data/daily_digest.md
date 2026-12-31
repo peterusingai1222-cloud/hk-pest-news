@@ -2,19 +2,19 @@
 
 過去24小時共 6 個事件；高關注 2 個。
 
+## 【高】登革熱患者曾訪澳 4風險區將滅蚊
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：登革熱患者曾訪澳 4風險區將滅蚊
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[TDM](https://news.google.com/rss/articles/CBMigwFBVV95cUxNX1lPT2pZWUJyLTAtU3F3a3BqRVVGNzFZel9rSExETzhwemFReWlpUlhkdzNOcFdzQXlkX2h4d2RRVGMtN0s2V2FVcFR6ajBWNEwzaHJaWmtpMmJCd3Q2VW9mVS04M24waGFxOUNLVTUxSHRTZTFzdV8tdE5xNGNwQkxCUQ?oc=5)
+
 ## 【高】高雄登革熱清消爆命案！獨居男倒臥垃圾堆「化成白骨」...身份曝光
 - 類別：蚊患及病媒疾病；地區：未註明
 - 摘要：高雄登革熱清消爆命案！獨居男倒臥垃圾堆「化成白骨」...身份曝光
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[Yahoo新聞](https://news.google.com/rss/articles/CBMijwNBVV95cUxNOHppOFkxZ3R4ellfa3FxSXhvQjQwZXgzU3hJamw2N0VOYzQyT3lYdGlHajE2dU5EaE5KNlJtQ3RaSE1zU0xwVHgtLVdwVkFDT2E3UlhGLUoxNFU5TmhBSGc4dFczVFJqZC1YT05WZXpsUG5ZeWJoRjZja0FtTzZMRkRUcWZpWFZpb0xMYzQzVXVyQVlRckV5d0tSSHJEZFNHY0p4N1hLSHJmRlJ5WkNQeDA3VV83eGNkSHJWdFlpRXBacXdjSG9KWkVfOXg0R3RwWThmZkxEbnhPRnBiUVh0cjNvS2xFSk9XdGNNajJycDEwZXR5Z0ZNS3RaNTc2SkJ5d2pFaXFCdm5JNURyU3U1UkFVLTdSS3VUeDgxZlBwbFFrWnRYUExaVXJKblRxZEpnZmgwVmRlMWUyY1RrRXdlWXpLek5rVjBDWEIxbmhWdkhmQTlKUXh2X010T29qdlFxcjdKSTJ2Smt3NW15YWJJeFNvZHpubm1jNndxSHFLX0h2Ykt1Xy01VlY2ZllyY3c?oc=5)
-
-## 【高】議員批登革熱噴藥未公告賴瑞隆：已要求落實通知| 地方
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：議員批登革熱噴藥未公告賴瑞隆：已要求落實通知| 地方
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[中央社 CNA](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SYWgzU0NqYmJlUkE2ZmN0LTQzQ2gtRFZhOTVGQTdQemc2NTRKdDFBbGtaX0NVN0NMLS1VVG5lUk9QZFdRSElwMzlFNGxuNllGUVdIb29tZnBZdEI5aXEw?oc=5)
 
 ## 【低】DAISO「曱甴家族」公仔現身分店 網民反應兩極
 - 類別：蟑螂及室內害蟲；地區：未註明

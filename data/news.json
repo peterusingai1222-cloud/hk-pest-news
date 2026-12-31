@@ -1,7 +1,30 @@
 {
-  "generated": "2026-12-30T18:09:48.260086+00:00",
-  "count": 213,
+  "generated": "2026-12-31T02:21:45.816938+00:00",
+  "count": 210,
   "items": [
+    {
+      "id": "82d443006fc6",
+      "title": "登革熱患者曾訪澳 4風險區將滅蚊",
+      "summary": "登革熱患者曾訪澳 4風險區將滅蚊",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱",
+      "districts": [],
+      "first_seen": "2026-12-30T15:23:43+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "登革熱患者曾訪澳 4風險區將滅蚊",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNX1lPT2pZWUJyLTAtU3F3a3BqRVVGNzFZel9rSExETzhwemFReWlpUlhkdzNOcFdzQXlkX2h4d2RRVGMtN0s2V2FVcFR6ajBWNEwzaHJaWmtpMmJCd3Q2VW9mVS04M24waGFxOUNLVTUxSHRTZTFzdV8tdE5xNGNwQkxCUQ?oc=5",
+          "media": "TDM",
+          "published": "2026-12-30T15:23:43+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "2f3a947fdd3c",
       "title": "DAISO「曱甴家族」公仔現身分店 網民反應兩極",
@@ -5134,111 +5157,6 @@
           "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPTUlEeDUxSEpTYTh2ZDNlR2tEYWp5YzBKNXdicFM0TTNYS2Z4c21xWnhNcE03Ym1wV0s1aDNvd0R4TzMyQ0I3REhwa0lGdjVZLUxlZ1N1ZDhXX2pTN3NXSHVwQ29PWUF0Ukk5QWFCNS1nU3c1N0Z6NE9ERFNTdlJjRkc4WUtxbTR5WUVtR0hDUU9xX2JQcUMtOTNUVGR6NG5oRlloSEttbTZ3S0Y4ZzdjNXZUTndLaTAwYm1oWVB2dkRhZ19mbzVGcjhwMFJlSkw0djlIZWNGWW1GMVN2ZFF0SXhyLVhfaW5DNzFaZ2JTZmtvbkV2RS1hQ1ptMFRaREQ4SExGRmRJdVM3bGg4a180ZFU2OWZvbHFqbmJab3EzWEc5YXJZb3NyUkNiWnF5a1pJNUt4VXc4NDdra2p1b1BJczNEak1NLWVrdHBOVmJtU3A2b1otclQxa3Vvc0pPcm50WDUtUkJNMTUzTXRUSnlBY09PMUpMSDZrLTg2eG92OTZydjkxRktocTBIQ2s2WmRCZWZWUnRuUWY5UQ?oc=5",
           "media": "香港01",
           "published": "2026-12-01T03:19:07+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "1995dd7ee9f1",
-      "title": "黃大仙下邨老鼠沿外牆水渠 極速爬行潛入開窗單位 網民：瞓覺記得關好窗",
-      "summary": "黃大仙下邨老鼠沿外牆水渠 極速爬行潛入開窗單位 網民：瞓覺記得關好窗",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [
-        "黃大仙"
-      ],
-      "first_seen": "2026-12-01T01:45:00+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "黃大仙下邨老鼠沿外牆水渠 極速爬行潛入開窗單位 網民：瞓覺記得關好窗",
-          "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxONzdGNERCdXp4MklNc01WQTZGb0VZQmVOUHJGeXQ4SzJrT3dzVHo0N08tZDFGOWZyeEpha3dHQWo1MUJqdlB3TG9RMEtDei1EcHJNamRsbERRTzNZRTR0OVFqTEdyR0JSdDdnbVZwdm1yMEZFU0tOWnR3X0IwenlKaDR5OG52V2owMy1saGJPb1FwRUFNbWszRFVsOVI5VGFFanIzTzR5RmdVT3IzdndWTFhtVnRTSmNELW1BZmU3ZE11WGlqOVo2eFVWLUlXNjlMajZ5VGptMnFlLTRoTDNrQ3BYckprRjlPRVlpVjNNUHoteWxDNm5hdUtfNk9mUVJWWlNockFteEhXNDZCNkE1RkFlTE54VWJrSER4X1IzLXZuLW9sT0hnTDlZcDl3WEwwblM4WFlmaXU4elU3VEk0YkVZeVJxV1ZLR2Q3QkdQVzJEUC1tdWJBREkxVDlJWXhmaWhSQzd2YUFsLWNCZDJmam41TDNUeDRvdGZDMGJ0RjFJWHgtUmMxNmNpdDRJUWpldWRQblppQlR2dy1CMnhUZ1ByemwxT3FZQWRSVUI0eF9WNHBpVzRvLWVfMA?oc=5",
-          "media": "TVB",
-          "published": "2026-12-01T01:45:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "0165a10a6a49",
-      "title": "黃大仙下邨老鼠爬水渠跳窗入屋 網民驚呼：嚇死人！",
-      "summary": "黃大仙下邨老鼠爬水渠跳窗入屋 網民驚呼：嚇死人！",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [
-        "黃大仙"
-      ],
-      "first_seen": "2026-12-01T01:31:21+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "黃大仙下邨老鼠爬水渠跳窗入屋 網民驚呼：嚇死人！",
-          "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPc05wVG9aSkwycWZZaHNRQlN4eXlrcVRvYS1OeVM1ZlpXZktnYnQ1ODc4eVFjRVUybVBxWXV5bVA3a1p6cXJ3NkMySFJYZXhvVEdad3VSZ1VFRC1fVlczWnZRNmV6bXNCaXJUbHVjU3FGLXdUWGZvbW9Odm10MnpMQTBKTXZHcEloQTlnSzkya3BiWEVJYzFwNFowZWdabW0wSUNwRmRSUHU1cW9OZmJ1SjhKbk5sVWhhdm5wVjRJaHVwTTNkRGRUeFZJOUlFcmcydC1BRkR0cUFUNjVEaFJFSXRKa21BZEF6UmJ0bnd0NW95ZTJOSzJVdlhwSWlQcjVOal9BV3QzMFpONUUwN2R6cjNVakJDMVRkTV8zbHVSSVNyU0RzOThRZVRCbDk3VjUyQzI4cm1falpWVXJ4dVdmQVN0amhlQXNOaWc1OGhheFI?oc=5",
-          "media": "TVB",
-          "published": "2026-12-01T01:31:21+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "7da9e6057df0",
-      "title": "黃大仙下邨老鼠爬渠入屋 街坊嚇到唔敢開窗",
-      "summary": "黃大仙下邨老鼠爬渠入屋 街坊嚇到唔敢開窗",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [
-        "黃大仙"
-      ],
-      "first_seen": "2026-12-01T00:45:13+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "黃大仙下邨老鼠爬渠入屋 街坊嚇到唔敢開窗",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSmx6b0g0Z2lpQVNJRnlLYnVpS3c4OHZaZnA2ZDRrTnJtazkzVVpDMGViWXNsNlBNcHRiTFlyWVlNRGpUOExvckM4b3dhdHpDWFNkN1dEV1pKMUJaV1JPZ1ZNb1dKUjNyRW5kYi02VzZLLWlEVjA2cWl4N01UWjRhODB6Y29aYnhpVER3?oc=5",
-          "media": "on.cc東網",
-          "published": "2026-12-01T00:45:13+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "5e1cdf775753",
-      "title": "京城外望｜黃樂是「燕子」還是「白蟻」？",
-      "summary": "京城外望｜黃樂是「燕子」還是「白蟻」？（共 2 個來源報道）",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "白蟻及木材害蟲"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-12-01T00:00:53+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "京城外望｜黃樂是「燕子」還是「白蟻」？",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mX0JJT2cyakIwTWJndG1xaEl6M0tOMlhRWi0zYVBNek5ya1hWbkliRnJnNkVFSlk5UXhadjdtSWZPampMcjdJU3pyU3hYT0NKcmdoSWFfRQ?oc=5",
-          "media": "追光者 Pulse HK News",
-          "published": "2026-12-01T00:00:53+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "程翔：黃樂是「燕子」還是「白蟻」？",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rNzdwRmRkZHlKVWlmN2hWQWFDX2JtLVFWNXBSM19YNnNVNUxoRUhjRmZGSU5IdHQ3bnVKRWM0TUdrX1d3Snk1dTZDTENIUWRyV3lKcUpuMG1VV1VzZzdLVmx6Y1hFMDdvWlAtZWVucw?oc=5",
-          "media": "新世纪NewCenturyNet",
-          "published": "2026-12-02T07:31:00+00:00",
           "tier": "media"
         }
       ]
