@@ -1,7 +1,266 @@
 {
-  "generated": "2027-01-01T02:33:52.296156+00:00",
-  "count": 204,
+  "generated": "2027-01-01T13:28:24.783021+00:00",
+  "count": 211,
   "items": [
+    {
+      "id": "d9fdd2cdc803",
+      "title": "深圳紅嶺萬象匯新開張！聯乘《貓和老鼠》打造百米打卡街",
+      "summary": "深圳紅嶺萬象匯新開張！聯乘《貓和老鼠》打造百米打卡街",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2027-01-01T11:08:48+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "深圳紅嶺萬象匯新開張！聯乘《貓和老鼠》打造百米打卡街",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HbkpoeEhDMDYxMTY3a2NWdDNmcENudzhhdnFhekRYQktCYlcyV3Y1QWktbzZKbXJRcXhBa1VIRXhINDdPbVl3a0d2QUNxcERnVDVHQlgwYVlIakgxZmxiY3BxVkl0QzdrNkt1emZ0NnJkdW14T2pzMm1WeVlqQQ?oc=5",
+          "media": "www.5news.com.hk",
+          "published": "2027-01-01T11:08:48+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "07da24c033e5",
+      "title": "盧偉國履新樓宇維修局主席：審慎制訂預審名單驅逐「老鼠屎」",
+      "summary": "盧偉國履新樓宇維修局主席：審慎制訂預審名單驅逐「老鼠屎」",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2027-01-01T09:30:04+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "盧偉國履新樓宇維修局主席：審慎制訂預審名單驅逐「老鼠屎」",
+          "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQd3JJZkwtbVV2bE5ORzU3WUQ0NDlRcGRLOUVVYWlMUTBUSDUxc0JOOWlCODdKNXVuRGtuZnJ4X0tjQ2NIMTE4TlIyckJrVTREQlJtSzVxSHYxYkx5emZuTEdPd1IyNjhVZEhZdkR1ZXRXRUxON3FwOTJlRzZHd0YxYi1tU3ZoOWdYbjlySnFWaXE3OWhxaV9kbXRoT0hUMmlkMmdSMDVGa0ZNSFlqVU9kSFQxRkhuWFJvWHMycVZKTEpfRVh0Q2lzb3A5cVJqUklQRVBCM01IaGdaNzhwd3VyVzJaa0o3dnc3SlpGTjZRdkdrMUc5Y2hEUVY2MVpjNHZiMVJ6RVFGTWpXM1ZSYUpaSlRMQWF2N005SjlORnFCOE9KVF9uSTZzcmY4TTdZakVDZTk3MVlzcVFtZUZVUjZHcjBMaHZ6UzhaZmpGX05nT0M2Z1ZteTBvTzBQMEgwX3RLRkVHVGJ0dDFUN05tMWV1aVZUT2NLd3dpclBqUXBXYXFCYVUtM3JKakhvMjQ?oc=5",
+          "media": "香港01",
+          "published": "2027-01-01T09:30:04+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "7da8d621bef3",
+      "title": "5人由海外染登革熱回港 多數曾到泰國",
+      "summary": "5人由海外染登革熱回港 多數曾到泰國",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱",
+      "districts": [],
+      "first_seen": "2027-01-01T07:53:51+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "5人由海外染登革熱回港 多數曾到泰國",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIeHBFRzZnNE9BbEVWZ3ZZUXpwNzdUS1VjaFNQMDgxOXdraXI4cGdRRVpjeGFTYzFZNjJhMVlrRml6aGhPbVZqLTZWd0xObHRmbVB1eXNXek00bXV0MlU4eUlnQXN6QXFGOVRYdVpzQWE?oc=5",
+          "media": "www.5news.com.hk",
+          "published": "2027-01-01T07:53:51+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "d3f869c07444",
+      "title": "增4宗外地傳入登革熱 2026年共錄55宗",
+      "summary": "增4宗外地傳入登革熱 2026年共錄55宗",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱",
+      "districts": [],
+      "first_seen": "2027-01-01T07:33:19+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "增4宗外地傳入登革熱 2026年共錄55宗",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU055SFo3QW0zZExiUzJTVFhVSE1rem15NmREd2NBVmE5Q0gtR2VsMm04YmRnZFZtM2otczZVTl81SEF4WWh2RnFaVTNyaUxacVRDc1IxazVaWXFBMXNwWGRLTF9TdV9qa2FJTGQ3N0xSMEtCMkgwemNlSTRaX2RUbk5Qd3R1SlZ6dXhR?oc=5",
+          "media": "on.cc東網",
+          "published": "2027-01-01T07:33:19+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "d720574da8e2",
+      "title": "本港錄5宗外地傳入登革熱個案 患者曾到泰國、越南、馬爾代夫",
+      "summary": "本港錄5宗外地傳入登革熱個案 患者曾到泰國、越南、馬爾代夫（共 2 個來源報道）",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱",
+      "districts": [],
+      "first_seen": "2027-01-01T06:42:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "本港錄5宗外地傳入登革熱個案 患者曾到泰國、越南、馬爾代夫",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5N0x5cDlXZ1JxVy1lRHE3LWlmV3pLdmlrNk5jTi1ydlE3bDA0SVF5QVhlY21XbTZXWElKam12TWduZl9IV3hSdnQ3TUJOaVBkbm40RnRFd3dpQTlxTDhQYXNRZV9XUk92eXMxRTJYUQ?oc=5",
+          "media": "香港電台新聞網",
+          "published": "2027-01-01T06:42:00+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "新增5 宗外地傳入登革熱患者曾赴泰國越南馬爾代夫",
+          "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPOHZpUDZOZ1Z6ektXcTZzWHVSUm1CSVlnYklyd2ZyVURoblpWS192bGxPNGRtUW8zMU1jckdsLURYeFZPOTR0WkdoOGEway1qd1drU2ZROFp1S3gwU19GWjhUcGttdG1RSkdkYXBRNmFKbDBlM19mSkp2S0dlcU1KRnRkMVVTdUdiVkoxTzdPYWFJaUszWEp3OGlyTVlGVTQ5SlNIM1RtSm9YaDhPQmFxVlg4bnY3NDRLczRJSVRFdm5meWJNdWJrNGJuc2JlUjhSb09IdVU1STByRmZZUTQzeHdGcVJYMnZVSktEYzhERWRKYlB2RlhWczVFMEV2OElaSFZNb0E1Vkx0UVpRQ040N3pncy1SVkRoNWlLeVZrRUJNa2NQc05EZ3l3UzZzTFgzdVdaY1Q0dUtyU21HbVBJUlVJU2FzUzJFdk5QelhzWm8zOE5uOFJGLUJoS2I4eWtSck03blFXQzZtNHZrdHdTZw?oc=5",
+          "media": "巴士的報",
+          "published": "2027-01-01T07:46:20+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "3bb162e9a7d6",
+      "title": "Hong Kong logs five imported dengue cases, global incidence remains high",
+      "summary": "Hong Kong logs five imported dengue cases, global incidence remains high",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2027-01-01T06:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "Hong Kong logs five imported dengue cases, global incidence remains high",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVThKQS14NGZWTno0em4xWnBla2ttZXNrUlBsSm4yYTN2MXNuTHY0dEZFR2hmcWVjNlVkaXRTaExuWXN3QVpSbDJQOC1ib19JQ09aSVZ3VlNSWWV5LWt5bzNqeXRYQk1LeWEwNy1xd0VBNTVJQ1hadk5mTlhMb29KOHh6YzhqT3pET0Z6dzIwTGk0NGZ2ZmctbDhHYlNRQkJw?oc=5",
+          "media": "China Labour Bulletin",
+          "published": "2027-01-01T06:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "fa14af50c8cb",
+      "title": "CHP Warns of Dengue and Chikungunya Risks Amid Travel Season and Favorable Mosquito Conditions",
+      "summary": "CHP Warns of Dengue and Chikungunya Risks Amid Travel Season and Favorable Mosquito Conditions",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2027-01-01T06:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "CHP Warns of Dengue and Chikungunya Risks Amid Travel Season and Favorable Mosquito Conditions",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNckxHbVFkaXY3M1dHbUhhLWV1OEJRR29taDNrbzRSRm1fOVJJNVdPcnJpNl9CSjhGbC1HTl93QU9WOXI1RHF2WW9RMkZMUFl6QXo4WnpuUFEtZGNCT1pKTGRyZUVIdHhKSlJOak1IbVFibE1mTk00ZE1OdkRXUldJbG9XTzg1c2JHbmp3Z2R0Mlplem96T3NzbkIzUk9EZ0dDZUJFS1k1M3ZtZUJmSk9tTUpkdXpZZ3hRWHh6UFFoQVZYTFRRS3RrWnRqMEpXM3d4Z3VtMVAtVXRIbC1tYkxF?oc=5",
+          "media": "巴士的報",
+          "published": "2027-01-01T06:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "8d99d1709ab0",
+      "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+      "summary": "衞生署衞生防護中心（中心）今日（一月一日）公布登革熱和基孔肯雅熱的最新情況。中心提醒市民，雖然正值冬季，但有時氣温仍然溫和，間中亦有驟雨，令蚊子有機會滋生。另外，長假期期間，不少市民會前往東南亞等蚊傳疾病流行的地點旅…（共 2 個來源報道）",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病",
+        "政府政策及執法"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱、基孔肯雅熱、本地個案",
+      "districts": [],
+      "first_seen": "2027-01-01T06:00:00+00:00",
+      "tier": "official",
+      "sources": [
+        {
+          "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+          "url": "https://www.info.gov.hk/gia/general/202701/01/P2026123100577.htm",
+          "media": "政府新聞公報 RSS",
+          "published": "2027-01-01T06:00:00+00:00",
+          "tier": "official"
+        },
+        {
+          "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xQWlRT3o3YTRoM3BLamFkYkJnV3VJdF9rWmpwY083a2ZkVS01eERfNnVZRmNHa296Rjh1bDZoS1lLRm5URXo3eU50bXBIMnptRzVra2Q0eHg3M05Fa2Zpd3pibTNXcGswOVhweko1c2RRWGM?oc=5",
+          "media": "www.info.gov.hk",
+          "published": "2027-01-01T06:12:25+00:00",
+          "tier": "official"
+        }
+      ]
+    },
+    {
+      "id": "e9b7e6d088db",
+      "title": "樓宇維修局本月召開首次董事局會議 盧偉國：業界存在一班老鼠屎",
+      "summary": "樓宇維修局本月召開首次董事局會議 盧偉國：業界存在一班老鼠屎",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2027-01-01T05:22:19+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "樓宇維修局本月召開首次董事局會議 盧偉國：業界存在一班老鼠屎",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHhNdjM3LVlVTDNWcmx6cVpNZjJOQmZfa1A3UzR4WEVqNDIzbi1jcjBCV0NYZXJUSHRJZkVvZi1SRWlxV1ZPQXhQdHA2MWx1b0RzcE5TTnlCSFdoTWd1djhpMVdQbkpNXzdheWpkUl9faFhTSDBHemVHT3ROaGpCZnJtVWdvZFViMW9j?oc=5",
+          "media": "on.cc東網",
+          "published": "2027-01-01T05:22:19+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "63d677719b6b",
+      "title": "樓宇維修支援及服務局董事局履職 盧偉國：會審慎預審、剔除「老鼠屎」",
+      "summary": "樓宇維修支援及服務局董事局履職 盧偉國：會審慎預審、剔除「老鼠屎」（共 3 個來源報道）",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2027-01-01T04:25:37+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "樓宇維修支援及服務局董事局履職 盧偉國：會審慎預審、剔除「老鼠屎」",
+          "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPVzcybEE2OFRsN3NzRzh1VDBHdTNlX3p4U1dybW9xMktpVjBuTi1mWnNOVWF4YVNKNUJaeGVlZ1dwNGM3R3o4QUxPbG9DOWl6RkhXNzd6MHpNaWRsYTEzTHFjZnhTV2lrUWxTT0tCSE5lOEkzLWE1Y3IzdzhYUUlQT0d6aFlFazNNUDdLS2dyTWlOTlB5VGZrNmVGbWVJMGt3a2NsOGpRUHNFNTQtYWdMNHBZcjlvcWFGZUt4N01yaFNTY25RVGZrSWhIVnY1YTZ2WWF2R18wUUt2UjFlLWtyLXJJRy1KN2s4ODBVMnJyLTdqbkRQbzZEOGJPTjBqUjQ5TWRaRHBVaENvQjdpNDN3SFB4NzRLOTR3REtlVjlhWkZLRWRxUEZJeDZUVXhZQlF4aGRNNGpKMXVFdTRLcGE2MC1CTnFGZk90STF3UUdZcUhlYVNfLVpKaWhZVUJpeTBLLUJzTDZmcUFQQQ?oc=5",
+          "media": "i-CABLE",
+          "published": "2027-01-01T04:25:37+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "樓宇維修支援及服務局｜盧偉國：預審名單剔除「老鼠屎」 強調新局絕不會成「無牙老虎」",
+          "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxPaGk5TmpNOVNGX1BkM05qbDUydTVIMkhRSHhqMXV1QjhUVm1EeVRYX0hzdC1pMGpOZ2s2RUJ3RTVnUy1ZZ0U0SW9LUmFXZGNleFp3RDlEZERhOWMwUTNfQjR0Q3QyWG5WalVIOXBwZ3BHbFNEUmF4ejI0Smc3eE5OblJIb1JQU1BneC13a2NoR3RYUXJxQS1EZWZ0QTByYnp1QkEtYm1OUXh4NkxDUG1PcERSd05iZHRRaTNnSWdyU3l4ckRpZkJWLW42al9reXM5Ulc0djRfTHEyUXd2YmwyVGRGVFcxOEU5bUZQcHNoWlBNRE5KQ3l5NzhWUTBuM2hWSEpwZEMwTmQtNS1YVEgwb1c1Z09xblJzekQ3MFBnLUJRWTYzYl9QbmNWM3V5aVBkSVJYVDNEOGtfMnhEMnpiSHNxRHRadzM1ZWZOMk4yZE02OFVWcWpYSVRVZ2l0VFZ1S2dyZnNqSG94aUVGOUl2Um5tTF82Qy1QYTFCR3FlOVlIUk54R3g2YUxmaWtvVnZ0UFZES1phVC1sQTlLZUZHeGl2Z3cyZGNZMUlsVVkyaXBzSjlsQ1d4WUVWOG02V0dkMU02VURFdjdjUFUyRllwOC1SN3lTV3JmeEFBYS1fZG5hTlNGbUwteGJ3Z3lzdTA?oc=5",
+          "media": "星島頭條",
+          "published": "2027-01-01T05:01:31+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "樓宇維修支援及服務局｜盧偉國：預審名單剔除「老鼠屎」 強調新局絕不會成「無牙老虎」",
+          "url": "https://news.google.com/rss/articles/CBMivgRBVV95cUxPaVAxUmR4ckp6RVl5TV9MUnhCY010UE50VmU0MmFiaV9jQUhPWFJheWpYZHd3dXhZZUZTbXoyZms3QzJpR0ZRcDFXNVBUT3hUUTFTTEtHWEhWeVRTWHcyWldzWVNKeE04a3JKSGw4UEduMUVneDlfd2tuYldwU0o4QlQ2NDVkcFMwSElCdmlteFRIemNrcUdXVW1TYjl3YWNFZ01HR0UyVkh6a21ITnA1OXRLaTdsdUFyX1FyNG1ZaEpoNnh6RUhOZGNBaHd0aFFQRWV2X19OSDlvckluVU1tVXhEcHRfYkNUc3E3TGFDSDlweVdLRlJ2VklaZTNJZHR1d3cxclAxbDhBaWpGTEIyclZHdjBNcU9CUk9pYW9HR3UzcHZEV2dZdkhIcS02U2UwMlh6R0ItTUs2UHV1Tld3RW82aGtPZ3BHdk41UThlMUVEYnlxekdxQ2RrMTVLdnc1dkRJZjBTZHdhTlcyRUxESDFMYTh3RllTem9XNmFIc1dDT2J1LU81UnRoNlZxYjdZeDFhTVhkSHl3THQzcVNhSVV5UWl3anZmMG8yV2lxak1EQ0gwNFRqb1FKenpJRWUwOVRxd0hMSTBpYTZoQmtraDB1d3pyb3pwV2dhYkNSZnhkcnZ2UW42aThaeUk1X1R1dFRLWl93LWhCZ0pFanUzOHpXaWFwd0U5QXpVbEd4Skc3OUgxazY3OHg1VGg0UFZMLS16WU1Fd0VIZ2VKTXg3Q2IwLWctSmRYZDR0eVJB0gGKAUFVX3lxTE8xakpuX1Y1cFlXeW5fTW9oT3hOWHBvZnlHdG44NXhseFR0WEZ5MmhlT2FHNnJ1SWZLME8tNGhYMUQ3SmxlWkJPVDFfUWtYU1FRRERscUoycjVaOTVaVDV2NVRFYTFIM0Y3MTJnS0wzSkhDVzN5TWpWMXU1Ym1hNHppTUFLaUJzR3UwZw?oc=5",
+          "media": "singtao.ca",
+          "published": "2027-01-01T06:44:46+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "c04da674d237",
       "title": "Suthra Punjab Agency launches cleanliness, smog and dengue awareness campaign in Gujar Khan",
@@ -4939,78 +5198,6 @@
           "media": "LINE TODAY",
           "published": "2026-12-03T00:39:20+00:00",
           "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "b86bbb39b806",
-      "title": "立法會主席、民政及文化體育和衞生事務委員會主席就前廳交流會的發言（只有中文）（附圖）",
-      "summary": "下稿代立法會秘書處發出： 以下是立法會主席李慧琼博士、民政及文化體育事務委員會主席鄧家彪和衞生事務委員會主席林哲玄醫生今日（十二月二日）就前廳交流會，於立法會綜合大樓會見傳媒的發言： 立法會主席李慧琼博士：各位傳媒朋…",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患",
-        "政府政策及執法"
-      ],
-      "priority": "高",
-      "priority_reason": "學校",
-      "districts": [],
-      "first_seen": "2026-12-02T10:45:00+00:00",
-      "tier": "official",
-      "sources": [
-        {
-          "title": "立法會主席、民政及文化體育和衞生事務委員會主席就前廳交流會的發言（只有中文）（附圖）",
-          "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200637.htm",
-          "media": "政府新聞公報 RSS",
-          "published": "2026-12-02T10:45:00+00:00",
-          "tier": "official"
-        }
-      ]
-    },
-    {
-      "id": "791815abe9af",
-      "title": "高雄鼓山登革熱群聚再增1例 累計12例防疫人員也染疫",
-      "summary": "高雄鼓山登革熱群聚再增1例 累計12例防疫人員也染疫",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "蚊患及病媒疾病"
-      ],
-      "priority": "高",
-      "priority_reason": "登革熱",
-      "districts": [],
-      "first_seen": "2026-12-02T09:38:00+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "高雄鼓山登革熱群聚再增1例 累計12例防疫人員也染疫",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOOGh6akF3U0pEcGVLT0c2d2ZPMk1LVEZmdUNSdzhiMm91YlZxQlB0aUZKb2l6ZGVjN01pd3I2THNNUUp1YlpVZ1RuXzhjcXJYTTZmZGJaal9YVkFLLWtwUDFjSFlVWnIzZkRBM21uMm4wVUE1b0VkX3k0YWRYWG8?oc=5",
-          "media": "壹蘋新聞網",
-          "published": "2026-12-02T09:38:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "b09312af3c4b",
-      "title": "政務司副司長主持地區治理專組第十四次會議（附圖）",
-      "summary": "政務司副司長卓永興今日（十二月二日）主持「地區治理專組」第十四次會議，按照「地區治理領導委員會」交付的工作，統籌各部門就地區關注的議題制定具體落實措施，並持續檢視工作進度和績效。 卓永興表示：「在『領導委員會』及『專…",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "高",
-      "priority_reason": "街市",
-      "districts": [
-        "中西區"
-      ],
-      "first_seen": "2026-12-02T08:52:00+00:00",
-      "tier": "official",
-      "sources": [
-        {
-          "title": "政務司副司長主持地區治理專組第十四次會議（附圖）",
-          "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200408.htm",
-          "media": "政府新聞公報 RSS",
-          "published": "2026-12-02T08:52:00+00:00",
-          "tier": "official"
         }
       ]
     }

@@ -1,20 +1,76 @@
 # 香港蟲害管理新聞每日摘要（2027-01-01）
 
-過去24小時共 5 個事件；高關注 1 個。
+過去24小時共 11 個事件；高關注 4 個。
 
-## 【高】獨家｜登革熱噴藥「強行開鎖入屋」 住戶錯愕！衛生局認漏貼公告致歉
+## 【高】本港錄5宗外地傳入登革熱個案 患者曾到泰國、越南、馬爾代夫
 - 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：獨家｜登革熱噴藥「強行開鎖入屋」 住戶錯愕！衛生局認漏貼公告致歉
+- 摘要：本港錄5宗外地傳入登革熱個案 患者曾到泰國、越南、馬爾代夫（共 2 個來源報道）
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTFBaaXZKcl9oQVlyM3pkZm9WZ3ZCYkY3MVJHQVQ4OXNqSGhMX1NNVFB1ZXNjTFhoMmtCOXY5YWxmbUxfQzJxNWFhalMxRG9odm9zVndlc2RKd0Jhb0JFeVB1bHlESnA3LTVmWDJVYjFLYllLNmdOQXVXYTlYZWxCUQ?oc=5)
+- 來源：[香港電台新聞網](https://news.google.com/rss/articles/CBMib0FVX3lxTFB5N0x5cDlXZ1JxVy1lRHE3LWlmV3pLdmlrNk5jTi1ydlE3bDA0SVF5QVhlY21XbTZXWElKam12TWduZl9IV3hSdnQ3TUJOaVBkbm40RnRFd3dpQTlxTDhQYXNRZV9XUk92eXMxRTJYUQ?oc=5)；[巴士的報](https://news.google.com/rss/articles/CBMi8AJBVV95cUxPOHZpUDZOZ1Z6ektXcTZzWHVSUm1CSVlnYklyd2ZyVURoblpWS192bGxPNGRtUW8zMU1jckdsLURYeFZPOTR0WkdoOGEway1qd1drU2ZROFp1S3gwU19GWjhUcGttdG1RSkdkYXBRNmFKbDBlM19mSkp2S0dlcU1KRnRkMVVTdUdiVkoxTzdPYWFJaUszWEp3OGlyTVlGVTQ5SlNIM1RtSm9YaDhPQmFxVlg4bnY3NDRLczRJSVRFdm5meWJNdWJrNGJuc2JlUjhSb09IdVU1STByRmZZUTQzeHdGcVJYMnZVSktEYzhERWRKYlB2RlhWczVFMEV2OElaSFZNb0E1Vkx0UVpRQ040N3pncy1SVkRoNWlLeVZrRUJNa2NQc05EZ3l3UzZzTFgzdVdaY1Q0dUtyU21HbVBJUlVJU2FzUzJFdk5QelhzWm8zOE5uOFJGLUJoS2I4eWtSck03blFXQzZtNHZrdHdTZw?oc=5)
 
-## 【中】食安中心公布十一月份食物安全報告
-- 類別：技術及藥劑、政府政策及執法；地區：未註明
-- 摘要：食物環境衞生署食物安全中心（中心）今日（十二月三十一日）公布上月食物安全報告，結果顯示在約六千九百個檢測的食物樣本中（包括網購食品），除較早前公布的十一個樣本外，其餘樣本全部通過檢測，整體合格率為百分之九十九點八。 …
+## 【高】蚊傳疾病登革熱和基孔肯雅熱的最新情況
+- 類別：蚊患及病媒疾病、政府政策及執法；地區：未註明
+- 摘要：衞生署衞生防護中心（中心）今日（一月一日）公布登革熱和基孔肯雅熱的最新情況。中心提醒市民，雖然正值冬季，但有時氣温仍然溫和，間中亦有驟雨，令蚊子有機會滋生。另外，長假期期間，不少市民會前往東南亞等蚊傳疾病流行的地點旅…（共 2 個來源報道）
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/31/P2026123100458.htm)
+- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202701/01/P2026123100577.htm)；[www.info.gov.hk](https://news.google.com/rss/articles/CBMic0FVX3lxTE1xQWlRT3o3YTRoM3BLamFkYkJnV3VJdF9rWmpwY083a2ZkVS01eERfNnVZRmNHa296Rjh1bDZoS1lLRm5URXo3eU50bXBIMnptRzVra2Q0eHg3M05Fa2Zpd3pibTNXcGswOVhweko1c2RRWGM?oc=5)
+
+## 【高】5人由海外染登革熱回港 多數曾到泰國
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：5人由海外染登革熱回港 多數曾到泰國
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[www.5news.com.hk](https://news.google.com/rss/articles/CBMicEFVX3lxTFBIeHBFRzZnNE9BbEVWZ3ZZUXpwNzdUS1VjaFNQMDgxOXdraXI4cGdRRVpjeGFTYzFZNjJhMVlrRml6aGhPbVZqLTZWd0xObHRmbVB1eXNXek00bXV0MlU4eUlnQXN6QXFGOVRYdVpzQWE?oc=5)
+
+## 【高】增4宗外地傳入登革熱 2026年共錄55宗
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：增4宗外地傳入登革熱 2026年共錄55宗
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU055SFo3QW0zZExiUzJTVFhVSE1rem15NmREd2NBVmE5Q0gtR2VsMm04YmRnZFZtM2otczZVTl81SEF4WWh2RnFaVTNyaUxacVRDc1IxazVaWXFBMXNwWGRLTF9TdV9qa2FJTGQ3N0xSMEtCMkgwemNlSTRaX2RUbk5Qd3R1SlZ6dXhR?oc=5)
+
+## 【低】樓宇維修支援及服務局董事局履職 盧偉國：會審慎預審、剔除「老鼠屎」
+- 類別：鼠患；地區：未註明
+- 摘要：樓宇維修支援及服務局董事局履職 盧偉國：會審慎預審、剔除「老鼠屎」（共 3 個來源報道）
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[i-CABLE](https://news.google.com/rss/articles/CBMi6gJBVV95cUxPVzcybEE2OFRsN3NzRzh1VDBHdTNlX3p4U1dybW9xMktpVjBuTi1mWnNOVWF4YVNKNUJaeGVlZ1dwNGM3R3o4QUxPbG9DOWl6RkhXNzd6MHpNaWRsYTEzTHFjZnhTV2lrUWxTT0tCSE5lOEkzLWE1Y3IzdzhYUUlQT0d6aFlFazNNUDdLS2dyTWlOTlB5VGZrNmVGbWVJMGt3a2NsOGpRUHNFNTQtYWdMNHBZcjlvcWFGZUt4N01yaFNTY25RVGZrSWhIVnY1YTZ2WWF2R18wUUt2UjFlLWtyLXJJRy1KN2s4ODBVMnJyLTdqbkRQbzZEOGJPTjBqUjQ5TWRaRHBVaENvQjdpNDN3SFB4NzRLOTR3REtlVjlhWkZLRWRxUEZJeDZUVXhZQlF4aGRNNGpKMXVFdTRLcGE2MC1CTnFGZk90STF3UUdZcUhlYVNfLVpKaWhZVUJpeTBLLUJzTDZmcUFQQQ?oc=5)；[星島頭條](https://news.google.com/rss/articles/CBMi7wNBVV95cUxPaGk5TmpNOVNGX1BkM05qbDUydTVIMkhRSHhqMXV1QjhUVm1EeVRYX0hzdC1pMGpOZ2s2RUJ3RTVnUy1ZZ0U0SW9LUmFXZGNleFp3RDlEZERhOWMwUTNfQjR0Q3QyWG5WalVIOXBwZ3BHbFNEUmF4ejI0Smc3eE5OblJIb1JQU1BneC13a2NoR3RYUXJxQS1EZWZ0QTByYnp1QkEtYm1OUXh4NkxDUG1PcERSd05iZHRRaTNnSWdyU3l4ckRpZkJWLW42al9reXM5Ulc0djRfTHEyUXd2YmwyVGRGVFcxOEU5bUZQcHNoWlBNRE5KQ3l5NzhWUTBuM2hWSEpwZEMwTmQtNS1YVEgwb1c1Z09xblJzekQ3MFBnLUJRWTYzYl9QbmNWM3V5aVBkSVJYVDNEOGtfMnhEMnpiSHNxRHRadzM1ZWZOMk4yZE02OFVWcWpYSVRVZ2l0VFZ1S2dyZnNqSG94aUVGOUl2Um5tTF82Qy1QYTFCR3FlOVlIUk54R3g2YUxmaWtvVnZ0UFZES1phVC1sQTlLZUZHeGl2Z3cyZGNZMUlsVVkyaXBzSjlsQ1d4WUVWOG02V0dkMU02VURFdjdjUFUyRllwOC1SN3lTV3JmeEFBYS1fZG5hTlNGbUwteGJ3Z3lzdTA?oc=5)；[singtao.ca](https://news.google.com/rss/articles/CBMivgRBVV95cUxPaVAxUmR4ckp6RVl5TV9MUnhCY010UE50VmU0MmFiaV9jQUhPWFJheWpYZHd3dXhZZUZTbXoyZms3QzJpR0ZRcDFXNVBUT3hUUTFTTEtHWEhWeVRTWHcyWldzWVNKeE04a3JKSGw4UEduMUVneDlfd2tuYldwU0o4QlQ2NDVkcFMwSElCdmlteFRIemNrcUdXVW1TYjl3YWNFZ01HR0UyVkh6a21ITnA1OXRLaTdsdUFyX1FyNG1ZaEpoNnh6RUhOZGNBaHd0aFFQRWV2X19OSDlvckluVU1tVXhEcHRfYkNUc3E3TGFDSDlweVdLRlJ2VklaZTNJZHR1d3cxclAxbDhBaWpGTEIyclZHdjBNcU9CUk9pYW9HR3UzcHZEV2dZdkhIcS02U2UwMlh6R0ItTUs2UHV1Tld3RW82aGtPZ3BHdk41UThlMUVEYnlxekdxQ2RrMTVLdnc1dkRJZjBTZHdhTlcyRUxESDFMYTh3RllTem9XNmFIc1dDT2J1LU81UnRoNlZxYjdZeDFhTVhkSHl3THQzcVNhSVV5UWl3anZmMG8yV2lxak1EQ0gwNFRqb1FKenpJRWUwOVRxd0hMSTBpYTZoQmtraDB1d3pyb3pwV2dhYkNSZnhkcnZ2UW42aThaeUk1X1R1dFRLWl93LWhCZ0pFanUzOHpXaWFwd0U5QXpVbEd4Skc3OUgxazY3OHg1VGg0UFZMLS16WU1Fd0VIZ2VKTXg3Q2IwLWctSmRYZDR0eVJB0gGKAUFVX3lxTE8xakpuX1Y1cFlXeW5fTW9oT3hOWHBvZnlHdG44NXhseFR0WEZ5MmhlT2FHNnJ1SWZLME8tNGhYMUQ3SmxlWkJPVDFfUWtYU1FRRERscUoycjVaOTVaVDV2NVRFYTFIM0Y3MTJnS0wzSkhDVzN5TWpWMXU1Ym1hNHppTUFLaUJzR3UwZw?oc=5)
+
+## 【低】深圳紅嶺萬象匯新開張！聯乘《貓和老鼠》打造百米打卡街
+- 類別：鼠患；地區：未註明
+- 摘要：深圳紅嶺萬象匯新開張！聯乘《貓和老鼠》打造百米打卡街
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[www.5news.com.hk](https://news.google.com/rss/articles/CBMifkFVX3lxTE1HbkpoeEhDMDYxMTY3a2NWdDNmcENudzhhdnFhekRYQktCYlcyV3Y1QWktbzZKbXJRcXhBa1VIRXhINDdPbVl3a0d2QUNxcERnVDVHQlgwYVlIakgxZmxiY3BxVkl0QzdrNkt1emZ0NnJkdW14T2pzMm1WeVlqQQ?oc=5)
+
+## 【低】盧偉國履新樓宇維修局主席：審慎制訂預審名單驅逐「老鼠屎」
+- 類別：鼠患；地區：未註明
+- 摘要：盧偉國履新樓宇維修局主席：審慎制訂預審名單驅逐「老鼠屎」
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[香港01](https://news.google.com/rss/articles/CBMijANBVV95cUxQd3JJZkwtbVV2bE5ORzU3WUQ0NDlRcGRLOUVVYWlMUTBUSDUxc0JOOWlCODdKNXVuRGtuZnJ4X0tjQ2NIMTE4TlIyckJrVTREQlJtSzVxSHYxYkx5emZuTEdPd1IyNjhVZEhZdkR1ZXRXRUxON3FwOTJlRzZHd0YxYi1tU3ZoOWdYbjlySnFWaXE3OWhxaV9kbXRoT0hUMmlkMmdSMDVGa0ZNSFlqVU9kSFQxRkhuWFJvWHMycVZKTEpfRVh0Q2lzb3A5cVJqUklQRVBCM01IaGdaNzhwd3VyVzJaa0o3dnc3SlpGTjZRdkdrMUc5Y2hEUVY2MVpjNHZiMVJ6RVFGTWpXM1ZSYUpaSlRMQWF2N005SjlORnFCOE9KVF9uSTZzcmY4TTdZakVDZTk3MVlzcVFtZUZVUjZHcjBMaHZ6UzhaZmpGX05nT0M2Z1ZteTBvTzBQMEgwX3RLRkVHVGJ0dDFUN05tMWV1aVZUT2NLd3dpclBqUXBXYXFCYVUtM3JKakhvMjQ?oc=5)
+
+## 【低】Hong Kong logs five imported dengue cases, global incidence remains high
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：Hong Kong logs five imported dengue cases, global incidence remains high
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[China Labour Bulletin](https://news.google.com/rss/articles/CBMioAFBVV95cUxQVThKQS14NGZWTno0em4xWnBla2ttZXNrUlBsSm4yYTN2MXNuTHY0dEZFR2hmcWVjNlVkaXRTaExuWXN3QVpSbDJQOC1ib19JQ09aSVZ3VlNSWWV5LWt5bzNqeXRYQk1LeWEwNy1xd0VBNTVJQ1hadk5mTlhMb29KOHh6YzhqT3pET0Z6dzIwTGk0NGZ2ZmctbDhHYlNRQkJw?oc=5)
+
+## 【低】CHP Warns of Dengue and Chikungunya Risks Amid Travel Season and Favorable Mosquito Conditions
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：CHP Warns of Dengue and Chikungunya Risks Amid Travel Season and Favorable Mosquito Conditions
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[巴士的報](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNckxHbVFkaXY3M1dHbUhhLWV1OEJRR29taDNrbzRSRm1fOVJJNVdPcnJpNl9CSjhGbC1HTl93QU9WOXI1RHF2WW9RMkZMUFl6QXo4WnpuUFEtZGNCT1pKTGRyZUVIdHhKSlJOak1IbVFibE1mTk00ZE1OdkRXUldJbG9XTzg1c2JHbmp3Z2R0Mlplem96T3NzbkIzUk9EZ0dDZUJFS1k1M3ZtZUJmSk9tTUpkdXpZZ3hRWHh6UFFoQVZYTFRRS3RrWnRqMEpXM3d4Z3VtMVAtVXRIbC1tYkxF?oc=5)
+
+## 【低】樓宇維修局本月召開首次董事局會議 盧偉國：業界存在一班老鼠屎
+- 類別：鼠患；地區：未註明
+- 摘要：樓宇維修局本月召開首次董事局會議 盧偉國：業界存在一班老鼠屎
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHhNdjM3LVlVTDNWcmx6cVpNZjJOQmZfa1A3UzR4WEVqNDIzbi1jcjBCV0NYZXJUSHRJZkVvZi1SRWlxV1ZPQXhQdHA2MWx1b0RzcE5TTnlCSFdoTWd1djhpMVdQbkpNXzdheWpkUl9faFhTSDBHemVHT3ROaGpCZnJtVWdvZFViMW9j?oc=5)
 
 ## 【低】Suthra Punjab Agency launches cleanliness, smog and dengue awareness campaign in Gujar Khan
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -22,17 +78,3 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[UrduPoint](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdUlsS0dVRGRGMV8zemtsY0c1eTUzSWdQQjJFalFka3Nka255SmpjRDBrVHlYcWkxY3RINnBaOHJFZzRrMDk3WGlQa3NfMDJVcXJCVHcwemVJWEpySkZVSEg3bjN3bWxaZWNhRTdiWm1rOWR1enVEbDBxU05BUzY0dFlXdmpWdWFIc2VUbkV6RVV0NUh5TlJIZkU3Ykk?oc=5)
-
-## 【低】Dengue Surge - Reducing The Severity And Speeding The Recovery
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：Dengue Surge - Reducing The Severity And Speeding The Recovery
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[Outlook Business](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ2MtTTBLUVNobW14ZGd4OTJiVThJRmlYSkNXYlNsanF0NXFBbWZhS29HNENPcV82TDVNb1NDai0wUURJR1lTYmdKNFZ1MzhVb1Q5c3Q1SWY2VW16WHZKWWxqTGplNWhPeWIzZDJ4RDF5TW9DdVczc19YSDQ1YUxRQkpvclFFN1BRMFZnLXk5TFJyWWtYcnNtZnBSMWg0Y0V0VDQ3Ykg3djNtU2ZaNS040gG8AUFVX3lxTE9LV0RrLVVpbGd0d1BSMlhSd3hCRl9nZ3FFa1AzLXc3SFpKX2k3Z0NZcklZV3d6QnlRWG5IU1cySko4OENhVHdpYTNxMHBPLUw5Z0JWMWNQbUlzS0RoOFFwcUZkM0RhZVVQUmxMUTVxX0ZhOXFJWk1QRGQtbXhCaV9Dc2JrcTBlaWNVWU9Vakd0QmxQcTVjbXJRVU9VRGZjdTd6OGMxX2J1Z2lJdnlNcVpUZF95N0NIYjVLeHFr?oc=5)
-
-## 【低】美國女童餵烏鴉意外獲「回禮」 竟引鼠患遭鄰居入稟 終限餵8年
-- 類別：鼠患；地區：未註明
-- 摘要：美國女童餵烏鴉意外獲「回禮」 竟引鼠患遭鄰居入稟 終限餵8年
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[香港01](https://news.google.com/rss/articles/CBMipwNBVV95cUxOVEtVRWQ4ZkJaMzIyUVM3WmVyejlqcVpTeHJ5dkFTZ0xmaG5BN0lpa3pqRE1BTzVseEhIVzk1M2dNMjlRdm1oMnJST2Y2T29laGxQbEhhcFZfNTV0MTJ3cElNbUhpbVhyeHJyR3lSbVl5VEpkZGpIeFY0SGg2a1d3MndNQTZoVzdDcTBzZ041X1FmbXNVZ1hDWTFSeEdoWGtDaDdTa01tR19jaWZlNDd4Z1dSTGNiWjFBcm5WMEZMYjNOaEZkMnRtaWdxMmJ6OWppWUd3TkE5Y05Eb25mWjBLNGc5VlB5c0VMQ3V6VjV6RzdUdzVSZk1MVkotY2xMY3dUdnVjdDlsVkhRS3A4bUJiamhfcy00QnR2ZnhnU1BGYXdjVkdmWS1weGJTT3Vrdno5Q1VxZklMLWxqNXRZdG5iVlNQUUtIQkVDTllXNDJDRnliajQtZmJuVWpGT0k2TFUxMkFMUnZpZVJCNXRqbTVZZTd6LTZwSFpQTVNTcllvUS0wRlhFanZRT2pPbDN3VXA3ZGpHaW9UZjV4d0lkaU5EbkZXRXpLYk0?oc=5)
