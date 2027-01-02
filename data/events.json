@@ -41,6 +41,13 @@
         "media": "香港01",
         "published": "2027-01-01T09:30:04+00:00",
         "tier": "media"
+      },
+      {
+        "title": "樓宇維修局設預審名單剔「老鼠屎」",
+        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOYk5UWS1mbXUzWWZ2dE1DdVNPMGlaMVVSbDl2SXdhMTFDQVRRM2Y3YlhzbzUzT1hfNWdxaWJvX21LdWtqVVRrVXk3Zy1DcWhVV3hOVzBzZ1FoRjZ2dERpbW81UDdDM1Fqd2V6a051Yl9WSHJhVzJJX1E1U1V1Umh5c1dndm1JR05tcFAxLTNMdTVPZEc3Y2lYckw1cTFXbmUyOVhhMlhXWlF6eW5ZRDRYQjJkdGI0azctWTBrUmZkVnZ0Mm41YlY0SV90NWI5dXhDWExhejk4dzhoazJwRk5EWFB0OGFuRkVOX25BNzNvZWRJZXJtZHlCVC1vQ3JHajMxTWExVmVjbw?oc=5",
+        "media": "星島頭條",
+        "published": "2027-01-01T19:00:00+00:00",
+        "tier": "media"
       }
     ],
     "needs_resummary": false,
@@ -51,11 +58,11 @@
     "districts": [],
     "priority": "低",
     "priority_reason": "一般資訊",
-    "summary": "盧偉國履新樓宇維修局主席：審慎制訂預審名單驅逐「老鼠屎」",
+    "summary": "盧偉國履新樓宇維修局主席：審慎制訂預審名單驅逐「老鼠屎」（共 2 個來源報道）",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2027-01-01T13:28:24.783021+00:00"
+    "updated": "2027-01-02T02:31:58.224549+00:00"
   },
   {
     "id": "7da8d621bef3",
@@ -6459,35 +6466,6 @@
     "priority": "低",
     "priority_reason": "一般資訊",
     "summary": "女子街頭逐個坑渠蓋放火龍果疑餵老鼠 網笑：等佢哋可以屙靚屎！",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-12-03T07:22:55.768827+00:00"
-  },
-  {
-    "id": "4c4cdeed56d3",
-    "title": "全球登革熱病例暴增12倍！台灣恐成下一個疫情熱區？專家揭境外移入風險 | 信傳媒",
-    "description": "",
-    "first_seen": "2026-12-03T00:39:20+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "全球登革熱病例暴增12倍！台灣恐成下一個疫情熱區？專家揭境外移入風險 | 信傳媒",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xLWpNVHU0ZVQxZWZzOEgybzdfb1lVRGNKWGdHZHBRajJrazI2SXdnSFpQa0tjM1BrV2N6UDFkTFpGWGhNRVhPMlkyQWxwMGxwVWE4ZlZn?oc=5",
-        "media": "LINE TODAY",
-        "published": "2026-12-03T00:39:20+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "categories": [
-      "蚊患及病媒疾病"
-    ],
-    "districts": [],
-    "priority": "高",
-    "priority_reason": "登革熱",
-    "summary": "全球登革熱病例暴增12倍！台灣恐成下一個疫情熱區？專家揭境外移入風險 | 信傳媒",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",

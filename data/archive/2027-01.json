@@ -184,5 +184,34 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-02T12:51:27.803393+00:00"
+  },
+  {
+    "id": "4c4cdeed56d3",
+    "title": "全球登革熱病例暴增12倍！台灣恐成下一個疫情熱區？專家揭境外移入風險 | 信傳媒",
+    "description": "",
+    "first_seen": "2026-12-03T00:39:20+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "全球登革熱病例暴增12倍！台灣恐成下一個疫情熱區？專家揭境外移入風險 | 信傳媒",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xLWpNVHU0ZVQxZWZzOEgybzdfb1lVRGNKWGdHZHBRajJrazI2SXdnSFpQa0tjM1BrV2N6UDFkTFpGWGhNRVhPMlkyQWxwMGxwVWE4ZlZn?oc=5",
+        "media": "LINE TODAY",
+        "published": "2026-12-03T00:39:20+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "categories": [
+      "蚊患及病媒疾病"
+    ],
+    "districts": [],
+    "priority": "高",
+    "priority_reason": "登革熱",
+    "summary": "全球登革熱病例暴增12倍！台灣恐成下一個疫情熱區？專家揭境外移入風險 | 信傳媒",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-03T07:22:55.768827+00:00"
   }
 ]
